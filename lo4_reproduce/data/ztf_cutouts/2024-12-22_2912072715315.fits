@@ -1,0 +1,4108 @@
+SIMPLE  =                    T / file does conform to FITS standard             BITPIX  =                  -32                                                  NAXIS   =                    2                                                  NAXIS1  =                  119                                                  NAXIS2  =                  119                                                  BUNIT   = 'Data Value'                                                          ORIGIN  = 'Zwicky Transient Facility' / Data origin                             OBSERVER= 'ZTF Robotic Observing Software' / Observer                           ROBOSOFT= '1.15 November 25, 2024' / Robotic software version                   FITSSOFT= '1.15 November 25, 2024' / FITS software version                      INSTRUME= 'ZTF/MOSAIC'         / Instrument name                                DETECTOR= '        '           / Detector controller                            DETSOFT = '        '           / Detector software version                      DETFIRM = '        '           / Detector firmware version                      IMGTYPE = 'object  '           / Image type                                     EXPOSURE=                  30. / Total Exposure Time (s)                        EXPTIME =                  30. / Requested Exposure Time (s)                    MODE_NUM=                    0 / Mode identifying key                           CCDSUM  = '1 1     '           / CCD binning                                    PIXSCALE=                1.012 / Pixel scale, in arcsec per pixel               FILENAME= 'ztf_20241222072708_000387_zr_c14_o.fits' / File name                 ORIGNAME= 'ztf_20241222072708_000387_zr_c14_o.fits' / Original file name        FRAMENUM=                   64 / Detector frame number                          HEADTEMP=              169.973 / Cryo cooler cold head temp (K)                 DEWPRESS=               -9999. / Dewar pressure (milli-torr)                    DETHEAT =                  7.2 / Detector focal plane heater power (%)          CCDTMP01=              175.849 / CCD temperature 01 (K)                         CCDTMP02=              173.919 / CCD temperature 02 (K)                         CCDTMP03=              173.004 / CCD temperature 03 (K)                         CCDTMP04=              181.385 / CCD temperature 04 (K)                         CCDTMP05=             -516.843 / CCD temperature 05 (K)                         CCDTMP06=              171.798 / CCD temperature 06 (K)                         CCDTMP07=              173.622 / CCD temperature 07 (K)                         CCDTMP08=              173.218 / CCD temperature 08 (K)                         CCDTMP09=              174.005 / CCD temperature 09 (K)                         CCDTMP10=             -1268.93 / CCD temperature 10 (K)                         CCDTMP11=              171.927 / CCD temperature 11 (K)                         CCDTMP12=              173.276 / CCD temperature 12 (K)                         CCDTMP13=              175.152 / CCD temperature 13 (K)                         CCDTMP14=              173.918 / CCD temperature 14 (K)                         CCDTMP15=               173.89 / CCD temperature 15 (K)                         CCDTMP16=              174.317 / CCD temperature 16 (K)                         INST_X  =          1.33003E-06 / Hexapod X (RA) axis position (mm)              INST_Y  =         -4.48434E-06 / Hexapod Y (Dec) axis position (mm)             FOCUSPOS=              1.56369 / Hexapod Z (Focus) axis position (mm)           THETA_X =              0.31607 / Hexapod rotation about INST_X (deg)            THETA_Y =              0.29622 / Hexapod rotation about INST_Y (deg)            INST_ROT=         -1.70967E-07 / Hexapod rotation about Z axis (deg)            FIELDID =                  387 / ZTF field ID number                            OBJRA   = '+20h07m1.96s'       / Queue object right ascension                   OBJDEC  = '-09d51m00s'         / Queue object declination                       OBJRAD  =              301.758 / Object right ascension (deg)                   OBJDECD =                -9.85 / Object declination (deg)                       EQUINOX =   2.000000000000E+03 / Equinox                                        RA_RATE =                   0. / RA tracking rate ("/hr)                        DEC_RATE=                   0. / Dec tracking rate ("/hr)                       PROGRMPI= 'Prince  '           / Queue program PI                               REQUSTID=                    2 / Queue request ID                               QCOMMENT= 'Partnership_Twilight' / Queue comment                                TEMPTURE=                 13.5 / Outside air temperature (C)                    WINDSPD =                  2.6 / Outside wind speed                             WINDDIR =                 244. / Outside wind direction (deg)                   DEWPOINT=                 37.3 / Dewpoint (C)                                   WETNESS =                   0. / Wetness sensor reading                         HUMIDITY=                   5. / Humidity (%)                                   PRESSURE=               -9999. / Atmospheric pressure, millibars                CLOUDS  =               -9999. / Cloud sensor reading                           SUNAZ   =              249.938 / Sun azimuth (deg)                              SUNALT  =             -12.3729 / Sun altitude (deg)                             MOONRA  =              172.584 / Moon J2000.0 R.A. (deg)                        MOONDEC =               3.7192 / Moon J2000.0 Dec. (deg)                        MOONALT =             -52.1875 / Moon altitude (deg)                            MOONILLF=            -0.582378 / Moon illuminated fraction (frac)               MOONPHAS=              279.483 / Moon phase angle (deg)                         MOONESB =                   0. / Moon excess in sky brightness V-band           PROGRMID=                    2 / Queue program ID                               FILTERID=                    2 / Filter ID code                                 FILTER  = 'ZTF_r   '           / Filter name                                    FILTPOS =                    2 / Filter position                                OBSJD   =      2460666.5727199 / Julian day corresponds to UTC-OBS (day)        OBSMJD  =        60666.0727199 / MJD corresponds to UTC-OBS (day)               HJD     =      2460666.5727199 / Heliocentric Julian Day (days)                 OBLST   = '+00:01:53.2'        / Local Sidereal Time                            HOURANG = '+03:53:30.72'       / Hour angle                                     HOURANGD=              3.89187 / Hour angle (deg)                               RA      = '+20:07:1.96'        / Requested right ascension                      DEC     = '-09:51:00'          / Requested declination                          RAD     =              301.758 / Requested right ascension (deg)                DECD    =                -9.85 / Requested declination (deg)                    TELRA   = '+20:07:1.92'        / Telescope right ascension                      TELDEC  = '-09:50:59.9'        / Telescope declination                          TELRAD  =              301.758 / Telescope right ascension (deg)                TELDECD =             -9.84997 / Telescope declination (deg)                    AZIMUTH =               243.23 / Telescope azimuth (deg)                        ELVATION=                19.91 / Telescope elevation (deg)                      TRACKRA =                   0. / TCS RA non-sidereal tracking rate ("/hr)       TRACKDEC=                   0. / TCS Dec non-sidereal tracking rate ("/hr)      AIRMASS =                2.916 / Airmass (Hardie)                               DOME_AZ =                243.1 / Dome azimuth (deg)                             WINDSCAL=                   0. / Windscreen elevation (deg)                     OBSERVAT= 'Palomar Observatory' / Observatory                                   TELESCOP= 'Palomar 48-inch'    / Observatory telescope                          OBSLON  =            -116.8598 / Observatory longitude (deg)                    OBSLAT  =              33.3573 / Observatory latitude (deg E)                   OBSALT  =                1668. / Observatory altitude (m)                       DOMESTAT= 'Open    '           / Dome status at beginning of exposure           SHUTOPEN= '2024-12-22T01:44:43.630' / Shutter open time                         SHUTCLSD= '2024-12-22T01:45:13.633' / Shutter close time                        CDS0    = '#eval RGsettleT'    / No comment                                     CDS1    = '#eval PixelT'       / 2 - 1                                          CDS2    = '#eval PixelT'       / 2 - 1 + SWsettleT                              CDS3    = '#eval PixelT - 2'   / No comment                                     PIXSCALX=                1.012 / Pixel scale in X                               PIXSCALY=                1.012 / Pixel scale in Y                               NFRAMES =                    8 / number of frames in FITS file                  PCOUNT  =                    0 / required keyword; must = 0                     GCOUNT  =                    1 / required keyword; must = 1                     EXTNAME = '2       '                                                            HDUVERS =                    1                                                  CCD_ID  =                   14 / ID value of CCD detector                       CCDNAME = 'S14     '           / Detector name or serial number                 AMP_ID  =                    1 / ID value of CCD amplifier                      AMP_NAME= 'G       '           / Name of CCD amplifier                          GAIN    =                  6.1 / Gain e-/adu                                    READNOI =                  9.3 / Read noise e-                                  DARKCUR =                   1. / Dark current e-/s @ 150 K                      WCSVERS = '2.1     '           / WCS version number                             WCSAXES =                    2 / Number of WCS axes                             WCSNAME = 'ZTF     '           / Name of the WCS coordinate system              RADESYS = 'ICRS    '           / Coordinate reference system                    CTYPE1  = 'RA---TPV'           / Name of coord X axis                           CTYPE2  = 'DEC--TPV'           / Name of coord Y axis                           CRPIX1  = -6.965000000000000E+02 / Coord system X ref pixel                     CRPIX2  = -3.455000000000000E+02 / Coord system Y ref pixel                     CRVAL1  =   3.022721384511E+02 / Coord system value at CRPIX1                   CRVAL2  =  -6.522543376824E+00 / Coord system value at CRPIX2                   CUNIT1  = 'deg     '           / Coordinate units for X axis                    CUNIT2  = 'deg     '           / Coordinate units for Y axis                    CD1_1   =  -2.814137426709E-04 / WCS matrix                                     CD1_2   =  -8.464013126148E-07 / WCS matrix                                     CD2_1   =   8.186594042120E-07 / WCS matrix                                     CD2_2   =  -2.815093176827E-04 / WCS matrix                                     HISTORY executed CorrectFloatingBias at 2024-12-21T17:47:52                     HISTORY executed instrphotcal.pl at 2024-12-21T17:48:52                         CCD_ROT =                   0. / CCD rotation angle                             HISTORY   Astrometric solution by SCAMP version 2.0.4 (2018-09-05)              COMMENT   (c) 2010-2013 IAP/CNRS/UPMC                                           COMMENT                                                                         PV1_0   =   1.393567413309E-05 / Projection distortion parameter                PV1_1   =   1.000063401995E+00 / Projection distortion parameter                PV1_2   =   6.834503333810E-04 / Projection distortion parameter                PV1_4   =   3.997239252559E-04 / Projection distortion parameter                PV1_5   =  -5.546544138488E-04 / Projection distortion parameter                PV1_6   =   2.065799098812E-04 / Projection distortion parameter                PV1_7   =  -1.230985293515E-04 / Projection distortion parameter                PV1_8   =   3.194961231049E-04 / Projection distortion parameter                PV1_9   =  -9.334341745644E-05 / Projection distortion parameter                PV1_10  =   8.135891682325E-05 / Projection distortion parameter                PV1_12  =   5.283451108459E-04 / Projection distortion parameter                PV1_13  =   1.900597423596E-03 / Projection distortion parameter                PV1_14  =  -1.720328496964E-04 / Projection distortion parameter                PV1_15  =  -3.304686681883E-04 / Projection distortion parameter                PV1_16  =  -5.572814840144E-04 / Projection distortion parameter                PV2_0   =   1.532951138619E-05 / Projection distortion parameter                PV2_1   =   9.997537701139E-01 / Projection distortion parameter                PV2_2   =   6.612865344305E-04 / Projection distortion parameter                PV2_4   =  -7.185546060826E-05 / Projection distortion parameter                PV2_5   =   5.510244427362E-04 / Projection distortion parameter                PV2_6   =  -1.130430667451E-04 / Projection distortion parameter                PV2_7   =   1.481591040121E-04 / Projection distortion parameter                PV2_8   =  -1.570737708156E-04 / Projection distortion parameter                PV2_9   =   1.487421259364E-04 / Projection distortion parameter                PV2_10  =   3.317287166578E-04 / Projection distortion parameter                PV2_12  =   1.479856717323E-04 / Projection distortion parameter                PV2_13  =  -1.216663996919E-03 / Projection distortion parameter                PV2_14  =  -3.933104081128E-04 / Projection distortion parameter                PV2_15  =  -4.996572565571E-04 / Projection distortion parameter                PV2_16  =   6.463474410651E-04 / Projection distortion parameter                FGROUPNO=                    1 / SCAMP field group label                        ASTIRMS1=   0.000000000000E+00 / Astrom. dispersion RMS (intern., high S/N)     ASTIRMS2=   0.000000000000E+00 / Astrom. dispersion RMS (intern., high S/N)     ASTRRMS1=   2.137692210229E-05 / Astrom. dispersion RMS (ref., high S/N)        ASTRRMS2=   2.405386778785E-05 / Astrom. dispersion RMS (ref., high S/N)        ASTINST =                    1 / SCAMP astrometric instrument label             FLXSCALE=   0.000000000000E+00 / SCAMP relative flux scale                      MAGZEROP=   0.000000000000E+00 / SCAMP zero-point                               PHOTIRMS=   0.000000000000E+00 / mag dispersion RMS (internal, high S/N)        PHOTINST=                    1 / SCAMP photometric instrument label             PHOTLINK=                    F / True if linked to a photometric field          ASTROMN =                 5501                                                  ASTCHI2 =    12.78059959411621                                                  SCAMPFIL= 'gaia_000387_c14_q2.fits'                                             SCAMPPTH= '/ztf/ops/static/rc53/astrom'                                         CALNOTE1= '*** photometric-calibration keywords below are from PSF-fitting:'    CALNOTE2= '*** will also be applicable to aperture measurements on point'       CALNOTE3= '*** sources using psf_mag-aper_mag corrections below (if available)' NMATCHES=                 2085 / Number of photometric calibrators used         MAGZP   =            26.087545 / Magnitude zero point for PSF-photometry [mag]  MAGZPUNC=         0.0000147041 / Magnitude zero point uncertainty [mag]         MAGZPRMS=             0.041513 / Magnitude zero point RMS deviation [mag]       CLRCOEFF=             0.063979 / Color coefficient from linear fit              CLRCOUNC=         0.0000453939 / Color coefficient uncertainty from linear fit  ZPCLRCOV=          -0.00002510 / Covariance in MAGZP and CLRCOEFF [mag^2]       PCOLOR  = 'g - R   '           / Calibrator color used for PSF-fit calibration  SATURATE=            59187.473 / Saturation value in final science image [DN]   ZPMED   =            26.127001 / Mag zero point from median of mag diffs [mag]  ZPAVG   =            26.122920 / Mag zero point from average of mag diffs [mag] ZPRMSALL=             0.042401 / Mag zero point RMS from all mag diffs [mag]    CLRMED  =                0.516 / Median calibrator color [mag]                  CLRAVG  =                0.553 / Average calibrator color [mag]                 CLRRMS  =             0.134936 / RMS in calibrator color [mag]                  FIXAPERS= '2,3,4,6,10,14'      / fixed aperture diameters used [pixels]         APCOR1  =          -1.35714746 / PSF_mag - AP_mag for AP.diam= 2.0 pix.         APCORUN1=         0.0034671918 / Uncertainty in APCOR1 [mag]                    APCOR2  =          -0.76190400 / PSF_mag - AP_mag for AP.diam= 3.0 pix.         APCORUN2=         0.0021926631 / Uncertainty in APCOR2 [mag]                    APCOR3  =          -0.45279500 / PSF_mag - AP_mag for AP.diam= 4.0 pix.         APCORUN3=         0.0013001978 / Uncertainty in APCOR3 [mag]                    APCOR4  =          -0.16988000 / PSF_mag - AP_mag for AP.diam= 6.0 pix.         APCORUN4=         0.0010119761 / Uncertainty in APCOR4 [mag]                    APCOR5  =          -0.02192300 / PSF_mag - AP_mag for AP.diam=10.0 pix.         APCORUN5=         0.0014360558 / Uncertainty in APCOR5 [mag]                    APCOR6  =           0.01099400 / PSF_mag - AP_mag for AP.diam=14.0 pix.         APCORUN6=         0.0016647546 / Uncertainty in APCOR6 [mag]                    CCDID   =                   14                                                  QID     =                    2                                                  RCID    =                   53                                                  EXPID   =            291207271                                                  INFOBITS=                    0 / infoBits string; bit(s) = null                 SEEING  =                2.350 / seeing FWHM [pixels]                           CIDPMASK=            199753021 / calibration DB ID for pmask image input        CIDBIAS =            291253002 / calibration DB ID for bias image input         CIDHIFLT=            290953024 / calibration DB ID for hi-nu flat image input   CIDLOFLT=                53025 / calibration DB ID for low-nu flat image input  MAGLIM  =                19.19 / 5-sigma mag-limit in PSF-fit catalog [mag]     BIT00   =                    0 / MEDIAN BACKGROUND LEVEL is >  4000.0 DN        BIT01   =                    1 / ROBUST PIXEL NOISE (RMS) is > 100.0 DN         BIT02   =                    2 / PERCENT OF SATURATED PIXELS is > 50.0%         BIT03   =                    3 / IMAGE SEEING (FWHM) is > 5.0"                  BIT04   =                    4 / MAGLIM FROM PSF CATALOG UNCERTS is < 17.5 mag  BIT05   =                    5 / MAGLIM FROM EMPIRICAL FORMULA is < 17.5 mag    BIT06   =                    6 / NUMBER OF PSF CATALOG SOURCES is < 10          BIT07   =                    7 / NUMBER OF SEXTRACTOR CAT SOURCES is < 20       BIT08   =                    8 / PHOTOMETRIC CALIBRATION NOT POSSIBLE           BIT09   =                    9 / NUMBER OF PHOTOMETRIC CALIBRATORS is < 30      BIT10   =                   10 / NUMBER OF MATCHES FOR PHOTOMETRIC CAL < 5      BIT11   =                   11 / RMS in PHOTCAL RESIDUALS (ZPs) is > 0.2 mag    BIT12   =                   12 / ASTROMETRIC CALIBRATION NOT POSSIBLE           BIT13   =                   13 / PCT OF REF-CAT MATCHES FOR ASTROM is < 0%      BIT14   =                   14 / NUMBER OF MATCHES FOR ASTROM CAL is < 100      BIT15   =                   15 / MIN NUM OF IN-GRID MATCHES FOR ASTROM is < 5   BIT16   =                   16 / REL-PIXEL SCALE OUT OF RANGE: -0.20% - 2.00%   BIT17   =                   17 / PCT CHANGE IN SCAMP CHI-SQUARE is > 0.0%       BIT18   =                   18 / CHI-SQUARE FROM SECOND PASS SCAMP is > 55      BIT19   =                   19 / MAX IN-GRID MEDIAN ASTROM RESID is > 0.7"      BIT20   =                   20 / PSF CREATION (HENCE PSF-FIT PHOT) NOT POSSIBLE BIT21   =                   21 / PCT OF DETECTED MATCHES FOR ASTROM is < 50%    BIT22   =                   22 / PCT OF PIXELS MASKED AS A TRACK is > 0.53%     BIT25   =                   25 / PROBABLY UNUSABLE DUE TO PHOTOMETRIC QUALITY   BIT26   =                   26 / BAD FRAME BY CUT OF ANDREW DRAKE               STATUS  =                    1 / overall processing flag: 0 = bad; 1 = usable   CREATED = '2024-12-21T17:50:27' / File creation date/time (Pacific Time)        DBPID   =        2912072715315 / Database processed-image ID                    PROCVSN =                    1 / Processing version                             DBFIELD =                  387 / Database field                                 DBNID   =                 2912 / Database night ID                              DBEXPID =            291207271 / Database exposure ID                           DBRID   =          29120727153 / Database raw-image ID                          DBRCID  =                   53 / Database readout-channel ID                    DBFID   =                    2 / Database filter ID                             DBPIPEID=                   15 / Database pipeline ID                           END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             E.òE
+@ŒE	âE§ªEE[
+E	q¢E
+oE	`ËE	F[E
+ÿèEd9E¨lE	çoE	z/E	‰£E”E	—EòèE
+ÐE	›àE	
+éE
+-ÈE	ENEÇTEŠ½E
+¾|EgEÿ=E	N;E
+µYE	åÍEU«E	^zEù“E ÝE	½EÉkE¤ÃEG,E	«vE	…•EC$E
+æ¶E19EšEj5E	;9E7)E
+ÏE
+¨éE[oE
+ÛE;“E	ÃE
+¼‡E	ÄE	 %E
+•ÂEúÎEÈE
+š	EµEï5E	ÞsEPËE	°EÃEûsE	(E	ìëE
+çE	G_E	÷FE
+©|E—\E
+@ EüE
+‰3E	)ØE	Ú&E	ÍE-ãE
+©ÚE	ŸEÉ˜E
+UdE	7šE	’EE
+èE	¬E6ûEEE¿)EE	ïLE‘E
+E
+üE®E	•°E
+4ÂE
+þäE
+üE	­E…œE
+E
+ÍE¶oEC¢E~\E7–pESü5EJ>E+üüEßtEñE
+…sEÞEâ„E
+Ÿ E	†ÔE
+4Eß¬E	|E
+lÐEœUE
+p×EŸ×E	-RE	ØÇE
+)ØEDâE
+]UEƒ}EºüE	þE_´E
+ÖjE	/E
+cæE	šEôæE	 ûE	H¶E	˜·E@±E:ýE€E
+„ÙE
+EE«nE„;E	æjE
+`$E{oE
+É°EYzE¾…Eß3E
+0E	­|EðKEZåE×—EMCE&ŸE×TE¶E/:E	e¢E	K|E}ÜE1E
+xgE·=E
+zºE
+üjE
+NÉE	ÔEÐE
+Õ8EE
+s°EìïE	¨E	«øE
+$E	ÿ#E
+A_E¤sE	M“E	é›EpUEE
+¿E
+¿@E	ZçE
+¼,E	cJE
+ÁE?XE	ƒzE)ƒE
+xE	â=E
+ËÔE	èYE”¦Eà2E:\E—BE¹ìE’ŽE	õÊE	Y´E	1EEçE«E	PŽE®£E	WbEÈ‚E	|ÜEd(E	Û´E’°EÓE4SE1wExRE¹—E­·E\÷E BOEŸTE¶ØE	föEUjE
+ÚnE«®E
+4E	2\E~ÄE$ E	7ÃE	ÍôEƒŽE	{E	3
+EnE
+ÄÕEÍÎE	|“E€#Eñ<E
+÷*E	ôE
+ZEutE®zE\EN3E
+:­EJÀE‹E
+^E
+œÚE	×µE
+)`E{¿E
+L+EfEeEK E	£PE	žEE	!E´åE
+±ÒE	†E<ïE
+ýEIEñÄE
+KQE
+«ÑE	!¨E
+ºÑE*üEî„EtÛEEàE
+íOE	²üE	2ÃEÿNE²¼EfE
+’èE
+TÊE
+k`E‚ENkE	kÄEZèE°E/ºEÆ+E	ÁóE|åE
+zˆE
+ïyE	tvE	Ô~E*8E
+ÚE
+`CE	ÆÆElUE
+LEë‰E		Ef`E EÊyE½·EÂCEŸE9E‚DE
+Ó/E²ÒEu@EiE02EÃ®E	é¡EöµE
+ VEèÕE	?sEE%'E	•vEeERïE1pËE„•EÙÇpEÛ–×E€ß¾E(ö7Ek1EXêEAëE
+_©E,EŸÀE	î½E	ÍÓE	IÃE
+Ž¹E
+éE¢IE	¤eE	éKE	¡E
+ÝÚE	hÚE	E	\êE¬CE…pEkªE	-ŽEþ4E
+eÆE	jFE
+ÅEMäEÚŒE
+}rE
+õE	¯üE
+Q¼EüE¢SE	½dEˆUE
+E	TùE	¤E	jôE´˜E	Š0Ek8EÇ‰E
+öGE	ÐE.)E	q\EïE
+¼†EÕ˜E	iòE¬E
+¢‹E•ÇEò EÆ·E
+BÛE TE	…%E
+D-EÀÍE
+"EÃæE
+SÛEŽ4E¦ E
+Ø*E
+XE
+Y<E	¦E
+ñDEÐÎE
+ZPEÌ·E¯)E
+ÈèE²E•uEYÙE	–ÑE	.†E½hE
+b6E
+û@E	guE
+±ƒE
+9cE
+úÉE	o«EKjE«ªE‘pE”E›PE	ÒïE@1E
+jÕE¤áE
+RïE
+vÃE	2ŽEbEw*E
+'üEnÍE	‡—E
+÷CEòsE¸ExÆEE' ŽEXÙEŽsPE‘3E_)E'ÜžE¨EcEúEîƒEñDE	ªšE	KjE
+ƒ¸Ei_ECaE
+¼àEW±E	¹¤E	§ÒEEuHE.E	 =E
+?ëEy!E
+š²E,gE	Ó,E’ZE
+ä8EA(E	vAE4E	Ò¶E4ÌEç»E
+dûE	ûEJ²E
+!_E	ËEÇ¥E	¹—E
+'EÏrE
+IhE
+-$EIQE	|ªE
+È E	³NE	ËME	r¦EIÆEÞÚE	vžE
+J/EæE	1©E
+ßE`!EÁnEbE
+z¾EcßE	úEu¹E;`E
+sE
+ÏQE
+¥÷E²E&ïE
+à×E
+ëE
+—fE	huE	ÝºE
+½UE˜’E%“EËZE	ª¢E©ME	!¦E	n±E}E
+¿—E	«E
+†EEE	ØEÈE	“NE
+p‚EµÍE
+,dEzÅE
+_›EO¹E	ÏXE.¢E
+ˆE0ÀE|E"dEME
+¯äE
+5(E	¸E
+öòE
+RüE	h˜E™–E
+ê¹E	ú4E…EO.E_E0•TEE‹7EJyŠE:÷TE$IÁE8E
+üxEc·EysE§E
+“EåÀE	&ÜE
+šÙEŽ`E[ÁE2âE-E	r”EÖE«EE	ÌLEúDEuªE	Æ;E#ûEfE
+ˆyEöE.E	pØE	€VE[qE	ƒE	«E1<EXE…&EEE	EëE	²FE
+9E-EÜE
+ìBE	ˆ2E
+j°E¾ÉE
+
+ýES2E
+ƒ£E.aEòEE	nôE•´E	+~EþEžXE	ÞŠE”XE
+xãE©vEhcE	ºE2žE
+"£E{TE
+–‹Eí½E	Ý?E
+ãE	¤{EÜE
+ˆƒE	ì«E	æ+E
++E
+ìÌE	KÍEª³E
+úËELçEIZE	bE	dE
+ü£EØIE_“E
+œE=.E
+²ÓE
+ E	}<E
+5£E	ôE[êE
+b E
+ã·EWME'ÔE
+àE†E™ÌEÛE¦7E==E‰‘Eó¶EEE	,EžöE
+PæEílE»ÐEðòE¥ÊE5ÂEžÝE&GdE%Ç E!wÍE•ùEy+Ep¢ER4Eð’E'E‘ÞE?E
+pçEÜéERÚE	C=E¼ªE	Ð”E
+&ZE•E˜¤E
+‚æE±.Ep¤EƒžE	JE
+UE
+­E	$vECžEB÷E|ÍEQ®E	Ü¦E…\E	¡³E	~BEmÃEúE	 ]E	ÂUE2E	Ù:Eå%E	JÿE1EøéE	“E
+ ¦EÝžE
+Ð^E†ËE
+BðE$ E	)iE	\_Ej‰E
+ÓEiE	ÍäE	ÖFE	/SE6E	KE
+{_E9]Ec‘E`çE
+KóE
+gÛE	–KEòØEJYEvuE	öðE»´E	Ä…E	É£E
+ˆÄE›gE	“ÊE
+„E§{E
+×pEîüE	ÅIE
+eME7uE'ÄE	„îEWîEùFEŸuE	0E
+@ðE	ÂÜE­ßE	 wE
++E±¿E
+z¦E…XEóéE¨‡EõXE\E¦õE¶+E¸EnBEE	pƒE
+—wE	j-E
+—Eƒ°EpEˆùE.EKE]E§€EaöEï:EHÈEFZEHÌE
+¦lE	š0E	¹[E	wƒE	 SEÿàEþ¡E
+^ôE	¹(E	håE
+\E	§XE.™EZžE©!ETõE	~ŽEévE”äE®E
+<E	`EÃÛE
+ÆE/E•iEÇE	våE	é–E
+$ùERE	›³EÎE
+g*E
+AE
+E	”E
+äQEÝÍE	~E	6vES¤EëE	ŸÌEóšE	?\E	[7E	0E	 oE¡4EoÇE	Â6E}E	\E7<EZE	^}EY6EXÏE@oE
+‡E	ü£E	“E
+®üE
+‰E	:`E
+ä"E
+u#E
+2‰E
+F¼E}EH”E½»E
+SE	˜E	ª«EiE
+?ˆE’vEžE
+RæE	hbE
+ªE
+DEL&EëE
+ÚÔE	MEûhE
+ŽE
+¿gE
+BšEäE.ëEÖ…E/E!s£E4ßE;‡ÛE,-•EÄE›EŠE›ÃE
+1†E	.kE•9E³E	TEVE
+®wEî'E›ÉEÏEçÿE_æEÝÿE LE»RE
++IE	èHE	Ü´EÅQE[E
+NŒE	ÞŸE	‡¦E
+1“E—Eg£E¹*E	6²E°E	:ÂEÃÛE
+÷øE¶HE	¾EU9E
+ñ]E
+.Eq~E
+Ê4E
+÷E½E
+?æEmìE	À²EDTE
+¿E	ÜE	µ¶EZ¼E
+§IE	 ÛEüELEãüEÊ·E
+r^E	½EUE	TE
+$íE
+ZE	ëKE	"gE
+\:E†HE	¿:E	ú!E
+Ç9Eý‡E
+-dE	€œE
+¯¡E	®0E
+
+òE	2ÛEæ ETÙE
+8E
+ÉõE
+áE	Ê˜E«ZE
+ô•EâxE	”E>=E­ÏE	àEWE	œE÷E
+àÇEŽ¾EnEø„EoENkE
+‰E(úE½E	EEME
+É`E
+ã•EHõEE ðE
+¯YE¦EvE p¶EHÐ,EîéE¥µ…E€³E3iuEÏÑE)ŸEðE
+‡%E	éE	è*E
+d,E
+€—E
+%9E
+ešE
+Æ1ED¦E8ˆE1+E]E
+Ç¦Er…E[E	lðE
+»tE
+ME	‰JE	!EíJE
+%#EîŽE	ª E	äaE
+<™E.ŒE?EîuE­EÐûE	'~E	Z:EaîE	AyE
+ÎzE
+-oEª
+Eb¯EHE	£rE	ôÑEâ©E»´E
+ÐèE	¡0E
+hŽEÕ{E
+)mE	úóE
+³E»E
+[šEhÊEs/EÁEWCE¶«E	óE
+ohE	à·E’õE0÷EoaEìòE‰`E
+cEfE
+MŸEÒeE	·7E
+|†E
+ðEê´EfE	Ê+E
+EÉE
+hÌE	{¥EBEº E
+ÙE	ÂÍE
+FõE	íE	K2E %E	Û3Ed“EXzE
+FE	­¼E†òE	Û[EyýE	¯ƒE
+-‹E
+‰¸E
+`E£TE0~E	E
+ùºE	aÌE
+)E;RE	ÿ®E	ãöE´°EæGE(6GEnâE×"lFzZEÖpÀE\±“E ñàE™iEfiEò…E
+=E	çÜE
+M,E
+åzEôE	›E
+t²E
+O‹E	ïqExSEîðE
+:E‘¬E
+™vE
+Ô=E
+R²E“E	íjE
+•ºEâ­E„*E¥ùE	ZßEwúE
+ÃE9ÀE	snE1üEìöE
+ E
+˜E
+úÒEE
+ÂæE	ºÄE}£E¡E
+0dE…%E	¯Eî‡E
+…õE–E	V{EsÑEÎ+E
+x~EEGâEƒ8E
+gÆECØEº—E
+VNEbæE	‡tEÿE
+§ÊE˜E	‰oE8]E	ÉE	ë}E
+êE
+ÇCE	žñE	ºùE
+L‰EåE~
+ExÙE}E
+3…E<EªME
+lFEfkEô"E¦\E
+(FE
+M¾E
+Ù5E)ÚE	°,E	æE
+ÓÂEÓdE	;'E‹	EIJE	ÔjEUíEdøE
+EÐE
+”`EÑEÑ+EgBEò1EÄ›E
+ñLE½wE‘¢E¤òEkEÔEòEÙþEÕE&¶…Ea™?EºcFGµEÚ!rEi@E%WEeEE
+V_E	±bE
+äNE	åÁEó€E'lE´‡E
+a6E	VJE
+À²E
+ä½E	ƒ E÷eE
+™ÁEÀE¦$E_pE	ê&EV÷E¯8E	ûE	ú®EÇ–EÞEgE	>êE@¼E	Ý±E
+-æE	ßE	QhE	ÛjE¾E
+”ôE
+›ìEÊmE
+Ï\E(1EçàEÍEÅÇEñ½E	CEoºE	ÂdEVÑEë¹E^IE
+Î\E	ÅE
+œE	7^EÏžE	E
+æVE
+@`Eo’EJµEºæEPrE$~E
+²Eð¹E
+)TE	&E	€TE²øEùMEJE
+©êE	¬E²úE	É¯Eþ±E	¦ûE	6ÃE
+ ‹E
+ý»E	ôE
+NEÙNE
+¿ºE\*E
+~=Ek¦E
+T,EªÄED…EøµE
+ü:E	è¹ElÞEàTEQµEOE
+p E	OIEòEÐ¯E	u$E
+ÿE	ÚµE
+Š¡Eé¢E>›E
+<oEtlE
+½—EòE²½Eã=E@5îE}ÆE–ReEŠwFEVÚ6E#ÀèErËE›wE?‘E	?TE
+°ÁE	b‚E	T)EÜùEpEüzE‘òE—ÇEÍEBwE¾»Eò÷E
+·öE‹’E
+žE†ÐE
+—ŒE
+cHE
+`E
+ RE#E!-E|KEE{E{@E	YE
+¢ñE
+øE	¹E
+5-E>hE	€ E
+öÅE
+;mEITE	ÇDE	]“E	³JE	9E
+©´E	ùUE
+qEE:nE`E	ºiEt¶E‰éEêEC›E
+
+xE	.uE	s7E	²#EÉñE¸¦E
+oE§½E
+4ÈE
+õŒE`èE	‘ÁEi–E
+³®EôbE>bEEò„EíçE
+e"Eü›ExÁE	æûE
+ªEfE øE
+¶žEb’E	é¨E	‚;E	|ÂEWÙE	ŒêEÈ.E
+BRE$©E	oqEm0E¹ÝE
+D\EXèE
+IçE	¿ÅEg’EÍEÆE	ãE	àÈE
+¹E	ç¸E˜E	Ò+E×AE
+iIE	´6E
+3­EIÆE
+7EhhEV¬E';E>ÂhEMhNEL†aE7	½EV'EÎExE
+ÏBE¼EE	¬E	oE
+4E
+‰:E	«3E
+QEþ™E	®Em E
+<]E’kE~œE	èE
+ƒ&E
+¤FE
+Ù©E‚EÑþE
+^ßE	_EšçE(E	ëE	¾Eç²E	»EãE
+¹“E
+iÒE	éE‚IEpÑE
+` E
+ŒE	_	E	£èE"sEcIE	ˆ`E ME
+öDEý;Et0E]ÚE
+FxE
+šƒE	äAE›þEý1E
+ÇðE	ŠØE	ô+E
+óWE	ÈäE
+ŒkEõE	"áE	ØxE
+ÇE
+‹¾E³hEÓßE	:E	Ë±E	åEGE
+ªåE	µœE	ƒàE¶@E	ÿÊE÷®E	æÑE
+>úE
+ÌE	¹¿E
+’ºE	¯|E
+—…E
+AE
+ºE
+ê´E	ÛcE	s—E8ñEøWE
+E ÁE	b¸E	’²E[½EömEÂûE	É™EUÿE
+ÚE,…EÙ]ELEdE/—E"WE
+}„EŠ‘E
+LEöøE*"EAEÒØE$-VE%¨#E'ªPE!{qEì
+ESEE@jEdYEE
+øàEFEæEŸdE
+ccEQXE	ËÏE
+ÒDEý½E	³|Eh1EtÏE
+ÏLE	¹EÆE	ÀE
++öE
+ÑEäáE
+‰„Ez0E
+ÆEaýE	ÕƒEºÑE	^#E³òE÷®Eä!E·éE	ÐnE
+_äE
+ìüE
+èE	\çE	ÅfE
+ÁEnìE
+å"E
+BŒEÏ5E
+ÔìE
+–_E€àEuºE`<EŸ‡EEPÍE
+]%E¸QEÌE	†[E	nÂE
+ÐE§†E7‹Es­E	@bE&¿E–‹E
+|9EôgE
+íEÎE	©ÐEŽE	³ÄE	ºrE.ËEÆE
+1E
+õ›E
+j-E:EÇæEXXE	ÜÓEDôE	z&E¾¡EåÜE	GE	ßE	à@EœýEBpEb°E	ÁEÝØE$E*E>TE	ÃE
+ýøE9&EE
+ÜÝEZwE	á–E	¤‰E	5E
+^E#ÿEÇÅE™E
+9çE‰…E3ÈE]øEàEnÔEIÔE_1Eç@E
+÷)E
+›~E°E	ôTE6Ey¨E	áâE
+ £E
+YvE§ZE
+©+E	zÒE
+$E
+kªE
+IÀE	i§E	½E	E	›zEðEE	¤E[VE	;,E	ÝõE
+Ä²E
+5]E
+ÉýEŠŸE
+LˆE	É.E	óëE	ªJE	(ELUE£dE	øôE
+E	ÎEY<E	ŠE	©*E
+nWE	·E	ìÒE
+êñE£ØE½E¥E
+µ®E
+9äE€RE˜ðE'©E	ªE][E
+Š6E
+XE	IE	tE
+|êE
+>	E
+¹:E
+Ï!E	áPE1ÿE	F«E
+ü÷EçíEl‹E–PE	ù
+E	•ÌE	ä‘Eî[E
+†eEZáE
+v9E
+VÌE
+¬7E
+­,EE	õ‡E³E	»7E
+^ÁE¯EôUEÔ8E
+‡)E
+•ÎE
+¤!E	:¶E|¿E	 EDE
+AEt®E	íáEb®EjôE	Ì—E	EmE³OE
+k-E	Ù±E		E
+UÝE	w8E[7E¥E¡E;»EéxEø@ES¡E bEÌE EC½EƒE
+pŒE
+lYE<E	XE	ƒÄE``EøE
+ð/E	ÀQE
+îïE;ŽEÛREÓBE#¯EÍEHžEÇEDøE
+È7E
+O|E–E7¹E
+ &E
+QxE	kwEê»E
+T©E	ð¼E
+#6EüóEŠ”E
+]EIE	f~EDHEhWE	VoE	'›EÐ$E
+aµE°E˜,E	\ÜE
+}ïEi.E
+ÇiE=.E#EÊ^E"ŒE	ÂƒE
+ŒÏE	TÿE¨5E'€EDE
+{E
+¡—E	ËÌE	]E
+EãÑE
+¸îE	ªŒE	$E	~ëEKE	
+ûEòàErE	ÎùE	/eE'7E	÷$E	E	ZE	öE
+ [EÒ„EØ›E
+ÞºEÉE
+˜E	‘ŠE
+r"E	­fE§aEX×E
+ZõE
+˜áE
+ÊE˜EÔE
+©hEŽ±E*iEç\E	…EûôE	ëE"TE	¢Eî¬E÷ÄE	”hE´÷EtiE	.>EÏ%EE	”¯EºuEávE&rE÷E
+|ÍENlE¿FE
+ý#EŽÓE
+ûAE½EíæE“ÏEDXE	‚›EàE¸E'¦E­E	LE+Ee`E	‹sE
+˜E	˜hEò|E
+6EñE	€E	ƒîEà§E
+ÖEÛTE	ç;E	£ E
+ì–E	]EÝýE	sE
+E
+pE=ÛE
+÷>E
+èE
+kÀEUƒE	%QE—E
+€3E	%5E
+‹šE	³ÕE	ÅíE	Å°E	{E	dE€,EÍE
+jÝE
+êE	æÈEItE	NËE	´9E	à6EélE•5EPE	)PE	ý+E,ØEBYEpE
+ªE
+ÀE	.ëE	JE	 ÔE“E
+_…E	*fE	2ÏE	5EßEE
+ëðEŽûEŸ‡E
+gÐEþ”E
+ME
+¯E
+ßlE	®?EäEíE¶‚E
+@E“E
+²|E†ÓE
+&žE	£ E
+¡šE	„ÑE­yEvEtJE
+•–EvlEÞ±E	ïµEÃ E	îºEë/EQEzE
+Ò³E·ÆE	‡þE²(E¶²E	êñE_¿EHÔE:ñE	ºxEåEËE
+::E”XE7E6E
+BQEúîE
+`ŸE8õE¹EÔTE$cE+¨EÚ%E»wEME	™¢E
+þ‚E
+WÊE
+sYE	LAE?E	ê©E
+·¿E
+JE
+˜—E	ºáE
+ŸÒE	-…E	`;EŸ¶ErÕEÐ#EE
+~ùEìsE¶kE	$oE¨|E
+¿WE
+x^E	¼ÇE	wßEÏþE`ÑE	5[E@æE	ÑEËGE
+™ûEvìE
+íÓE	ŠoEû¿E
+ã'E
+á"E
+ßLEàrE
+áåEÈE
+_êE	}WE	êÚE%#E¤E	Æ;EÅE	\ªEÊtE}ÚE	ÀEl®EÎ\EE
+¿pE	àmEâ!E
+e¡E	ø¿E	žØE«>E
+õE
+ß1E
+¦óEªE
+qÆE
+™EnE	ŠE•úE	ØE	­†EÝEEs¯EOeE~ÎEÛE
+°E’ÈE’hE>Eê¦EugE
+jvE	·žE<E×E
+éËEšE
+=³E
+ìEYsE"]EÂLE	“(E
+ÂŸEE
+çÇEêÏE
+0E„ºEE
+tNEc½E
+¶E	žAEšºEëE	ƒoE¿¨E?¶E<pEE+tE	%9EEwE	ƒ†E
+™7E	‹E	³ÏE	¨?E
+‡E
+€ÂEìJE	Ä]EnÇE¾5EU*E	ÖHE
+º_EûWE	VAE
+jòE
+ŒØE	 EE!–E®%E	x Eè¦E
+ô[EŠõE
+&E	}ÃEøøE	›E	ÛýEgþE	ŒEl¶Eß¦EöYEÆâEFTE_5E
+:ˆE	EbÍE
+SiE
+ˆE¦Ei¯E	EE²E
+ÐÔE	äžE
+ª9E	[Ei3E
+ZèEÃªE»ùE	kµE
+QÕESiEKµE	ãÁEzE	_¶E¬E	¡´EŸØEæyEÚ[E
+ÚE	Ã9E•EâE	b»E	z½E	£EDkE XEôxE	gDEÇ¾Ei,E
+5àEcùE	ÁEõEßõE	’ÓE	ÒñEëƒEYE
+K9E	¯¬E	;÷EÝéEŒEŠ\E‡ŒE`EìðE
+M¹E	2UE
+ÿEÇ=EÛ•E¿ìE
+1êE	­wE	ÍuEOsE	~E€EÚEÚEúEÁ:E|iE
+HŸE
+PïE	eáE
+/öE
+´úE
+VBE	ªE	ä	ET…E
+üZE	-lE
+µÁEê6E
+~ÒE	ëEkE
+BE°FEŸëE³¿EEéE
+ìUEpE{ÈEÀE¿ÅE
+E³âE	Š>E	í·E$ñE	)E
+RšE
+lÕE
+}E8¯E
+špE	å(ER«E
+ÀÍE	ÀElšE:ZE	;•EîÇE
+NER¤E	˜YE	¢E	€=E	<QE.¬E
+0ªEQÇEn@E	E	…E
+Ä°Ec
+Eª›E%RE4E
+M8E
+…\E
+ë_E[ÊEËÐEEZEØ EìðE‘ÿE
+Æ÷E
+]}E
+²ZE÷EÆòEf#E
+nqEÂYE	}ÝEÛüEr¹EùµEkWE	_E	]ZE
+áHEîaE	ß En˜EÆ'EMÉE	Ã7E
+(•E
+ImEÕE	çèEºøE
+¿²Eý'EhE
+»ÆE	ØÌE>E EE‡Eg~E
+eaE
+<FEUE
+ïE
+|E	Å)E
+k¶EÁEE¤ÔE®ôE	ýÜE
+®6E
+[EØeEüÿE+KE«E	åsETEE	cE	a¯E
+ÍiE	ô0E
+K›E
+Ø¿E	ÄEÙE
+@³E
+Ã†Er+E†ÎE	Œ¼E
+ê±E	¯jEý=E
+UREòTE
+¬ÃE	ÔTE	1Eà½EzE	³*EkîE
+ÜE8êE	7ÓE
+NE	WÙE	_¼E	Ï÷E 5EêE'¶E5?E7"E	heEE¡:E
+-,E
+K^ENE	smE
+qÂE
+å.E	ÏEÏE
+l6E	¥rE
+? E
+`E
+G—E	
+àEþýE7ÙEg÷E
+nÏEßEN‘E½:E
+¬«EkÆE
+ygE	ÙDEuOEÄÒE$]EBEv.E¡@E
+…9E
+Z@EHxE¯E
+Ã­EÖªE	ÛØE	æ¶E
+ÉêEÅ<E	jÌE
+ŽE
+¶³ELE’©E
+-äE	UÔE	;«EêÄE	µfEdƒEDŒE	‚2E	ÛCEµ¿E’E’ŸE
+[‚E©ÁE
+€EŸE	E`ØE	FfE[¨EÇ¦E
+Ê=E
+jEIâE
+ˆ€EßE	|áEsÐEÆUEE
+šÞE8E˜E
+&€E
+¤
+EšE2gEš»E	nýE	ñÅE
+ØWE¦óE
+óòEE"E	ßöE
+ÁäE
+.sEÒE
+åE	Î0EA±E	E
+U„Eî`E
+@“EÂÖE	ûE
+·E
+^E2üE
+@E(ºE	8{E	j³E	ö‘E
+ÉÛE	!*E1E
+ÚÞE	’,E
+M[E	E|dE
+JEÈÎE	;¶EäE	ªEøæE	Þ³E	©E	ÜŠE	ŠZE	Q‰EüÁE	³|E7ÑEÇ|E
+z}E
+£œE	ÐØEÍ9E	ÒE	ZEÖEÏµE
+];E
+ÅTE
+†ñE	¿;E
+ÀDE	•úE%:EÏÎE	äÛEè"EQE	6EÄ&EKîE
+	³E	*iEF÷E*ÝE	Î(E	BâE¶ØEÖ¸E
+ÑE¾E	E[ðE
+æYEÅžE
+ý	E]EÂE	 òE¡ÁE
+í²E³çEž>EeºE
+ÕE?ÚE	Û¢E
+¤E
+œwEME
+ÖõE
+ûHE
+æÎE
+²¨E	×¨Eâ]EÒFE
+’,E	A`EûWEüWE	E	yE
+(1E	Õ_E
+î÷E
+ ÌE
+úfE	d
+Eè,E	—ýE
+*ÉEPE	d”Eè„E	„E	VpEg7E
+ÌEµEBÆE|ÊEÎEdªEƒE¬÷E_8E²{E	|E	‰¢E	*6Eƒ«EAŒEêüEd–E	ËšEö²E
+¨ñE	/.ExHE	eêE	‹‹E	©qEJEô¼E	E	0ßEO÷E¶çEÊ*E
+7E	ËE
+šE¶E	HSE
+õÙE	>õE	øˆEG”EÅýE
+ýEú<EgÆE
+2ÅE
+MEE
+£)E
+6ÑE	–ÕEÔcE	ÖBE	OõE
+³wE
+•ªE!FEzE
+lßE
+5vE,ÁE$E
+Ž¹E§òEýêE	‹#E
+g½E%¿E
+À{EÂE«æEx+E
+óóE	&—E
+µäEM*E
+9øE	*çE
+_ºE
+æE
+ü$EÚ—EnbE	§BE	þTE7ŒE	\ØE	{kE	t1E	™ÔE	æ E
+é0EÄE	E
+ežE	i5E	I!E
+‘ØE	
+üE	FE
+¼ˆE
+åE	7øE-„E
+WÂE
+Ç÷E	|E
+¬›EV E
+•EAwE
+PE
+¡"E
+
+†E	LÉE	ÊE
+`WE	å`E›ÐEˆÑE	øE	ÙNE
+k EfE	ÝêEVE
+#E	¥ïE
+ÌEE	š©E¶E	æE	‚+E
+÷E­E
+>«E ]E	ýEÃ6E
+E
+bÿE	É±ED‚E	å…EÂgE	³ºE
+¾|E
+ŒCE
+aaE
+EE	ÒßE‡&E
+CæElE
+²lE°{E	ìxE)GE
+ÖòE	ò3E	,›E
+~“EE	oÝE	Í?E	5±E_E
+†öE	xÑE
+(E
+·±E¡	Eð$Eb½E	¯õEæëE
+±ÐE	zE
+õÁE99E
+êºE	[E
+sEVSE
+[›E¹‰E	ì~E
+“`E	'Eµ{E	oE€E	Z6EéÂEÞ´E	Õ¶EõE
+SE¦€E¯EsžEÌE	ÛE		ÏE	ÊýE
+~ÜE&ìE7EV±E
+V E¸£E
+ÐlEæiE+_EÝ5E&~E
+kbEÁ EòAE
+]ÆE
+ìÂE	S‚ECºE
+jcE	ÿsE
+iVE
+\3E	VòE] E	VçE	þEi¯E E
+
+.E
+†¦E
+àµE	ëœE­ãEýEK–Ec¿E	Ô3E
+““E
+@bEÙ¨E	Š•E­E/uEºßE
+>WE	p¦E GE$PE
+ÑE
+E¢ØE	ãEŽ+E	ƒÇE
+¹E
+ QE	oŽEâæE—ÍE	†E	DóE
+êE	ÕŠE
+¨­E	8‘E	ÔE
+†pE
+ÁÉET)Eâ/E
+É{E	ß E
+—ÁE	vøE	eEE	#ÆE
+ìE	ñòEýÑE·²E
+	éErÒE	zÄE¬E
+éúE
+xÆEEù5E	ûxEë÷E
+¡E
+_bE	ÇE
+gqE<QE
+o*EÁE	»pE
+Ï\E	‰¦E	¸kE.úE
+E
+vºE>¸E
+FE
+7E	Õ­E	¿ E
+gÊE |E
+éÍEÐE	±ÕE^ëE
+EXE	œÊE	iEòE
+ØBE	F£E“XE
+7øE
+]9EãÏE	¹×E	é E
+vµE	A­E
+lFE3ÅE	Â
+E
+¸.E6›E
+BE21E
+VbE
+Ç!EúÅEóÉE
+öE¾E¤jE
+gŽEØ‹E°vEòsE	ó1EUE	©UE)Et0E	<êEŸ¬E1™E;fE	Ž@E	<E
+8òEìE	(E	p®E®E
+QE€TE
+NME)EsE	‘¾E	µ>EŸ E	ŽïE3ºE	/ÐE	½Eú»E	ÊxE
+¤<E
+©1E
+z¯E	—VE/ÈE	±'E
+(_E	œýE’:E
+E	áOE„SE
+ƒwE	ŠcE	#6E
+ÊæE	ÌÒE
+}ÜE	œ¡E.EçcE
+²E	üÆE
+:˜EàEløEx+E—EÕ{E
+]¼E
+ÔwE	÷E	«³E	/ÀE	ÏEŠÜEã)E1JE¥E
+kE	vÞE	¡E	VE wE
+ –E	¿ÕE	¢ E	¥AE
+¨ÙE¡ãE	=6E
+UE	ùEm³E	®ÎElŽE
+ÚE
+kÖE
+sE	éE	EíE
+]E,EqtE
+ŒE	¨>E
+ÉE
+öE	AËE	}ªE	âvE‡XE
+;ÚE	ð¢EÁ5E
+0©E,iE
+2»EºE
+éuE
+69E
+¥¹EõÔE¶EUEE
+¥OE3ÿE¸E
+U§E	ï²E
+“;E
+Y§E
+»³E
+"­E	Ý¥E
+óÎE
+æÓEÊ)EBaE	 €E
+Y&E6EÓE
+ÀÕE
+ÅE	‚õE	…E	UE
+Ï$E	\öE%EZwE
+àŽE
+ü¢EºWEæŠE	'%EXJE	ðåE	.ÓE*,Eâ™EÑEÁôE	^EYLE
+TÙE
+RhE	&E	“[Eu	E¦E	4Eÿ¸Ed>E	RKE{åENREÏóE	E5ÆE‡E	(ŸE	ŒšE
+ŽÅEMÔE	Ø.EŠÃE;ôEG%EŒ,E	üEÐE	„SE'9E	tôE-!EûÄEú}EÔªE'CE	>'E
+.EÍéE	êŸEûrE	´ŠE
+6!E
+E
+AErÙEâE	¶¯E
+EñÜE
+ÆëE#=E	ª^E	Q8E
+\E
+7»E	pxEfüEÄ”E
+$²E	îµEk”E	Q%EÔE
+àÑE	+EƒÆE	£ÀEm\EvE:÷EiEPEßŒE7ËE
+à¶E¢‘E
+:¾E	î5E
+2ME	¢"Eú»E9EãE†E	ÈãE!õE	ýE
+vçE	à~E
+DE+E/çE	KDEÐmE	ÍÏE
+ ÄE
+oE	ºEEE8çE	oàE	ÞÎE	üE,EÏoE´E	xÏE
+ÎßE	zE
+¬ÑE
+d2E
+\E
+ÛüE
+Ô£E	ï	E!ŒE<VEý›E
+íE
+s]E	5:EE
+D?E
+©>E	 §E
+?õEqE	­¦E
+¦E	¶PE	Ÿ;E	A^E¼@E	%XE	–tE
+žqE
+ôÒEjŠE
+¢%EœÀE	™üE
+÷E
+÷'E	~ØE²ªE	§FE·Eœ¯E	‡^E§´E	«zE
+pØE
+óER:E
+|‚E	ç„E
+‰ E‰ŠEZE¯›E
+ÒE<gE	¿#E
+µMEz
+EffE
+{µE
+BDEßmEß™E
+%bE	2#E…rE	ÔÄE	ÇâE
+ùÂE	T‹EDpE
+ÐqE
+aE	ûYE	%¯EžÅE	˜ E	0mE
+DuE
+HME	§¤E5/ELîE	ÒÁE59EáE
+>åE
+™}E
+E¨ÉE‘E
+¶|E
+€öEßVEŸýE	ÃE	ÛGE
+N×E^}E
+šÖEáEÎE
+•±EU—EQñE	X½EFE	FsE×$EÄE	{ÿE¢íE	(]Eí¿E	/jE
+E7E	Ä×E	fâE)=E	mE
+ E
+lEeãE	*ÍEäE	çãEàE
+ÅE	±ªE‡EÜRE
+XE	ûPE
+Ÿ=E]£E	1ÕE	I¸E«FEÄE	'åEl E
+ÑEZ$E'ªE
+†OE’gEnE*
+EE•E
+q8E
++æE	ð™E,$E
+—ºE
+>÷E
+YE³îE½ÒEÚ|E
+åCE
+|EüoE	ŽèE$hE
+íBE
+ËE
+ÀE
+EÊE
+¨E
+ÅE	W.E	p#E	HQE›E	³"E	5)E
+ÓLE
+êE
+LeES+E	sªEœ—E	™qE«†E	†rE
+ÞE­¼E	E{E6ýE
++E
+A­EèÅE
+sÒE$EZE	rëE
+!žEWE	CEÑE§œE¹@EE
+>ÕE	|¸E
+;©E
+ÇjE
+Æ­E	z€E	€¿E²E§TE2RE
+®E
+E
+hEòE
+%LE	Ñ½E	À¦E	hKE	§VE
+_EmE
+•ýE	QbEÜÐE	YaE#ƒETçE	ÊÏE
+ïEt\E	÷mE 'E	å¸E|ŒEÀBE$mEtEEnE·œE
+ƒ­EwîE
+¼XEvøE
+ãëE
+BAE	CE
+Æ|E	IÛE
+O{E
+%WE
+­ýE}[E
+`AE	ÈEÝE	ÐEt‘E	'2E
+eÒE9eE
+B·EÁE	??EµE	á}E
+ÆE	ãDE
+çäE	$•E
+n E
+çE	y^E¸vE
+s†E
+E
+ÇÉE	5RE
+9'EˆéE
+à
+Eë=E
+E	‡KEsuE
+mxE—E0ÆEš¦E	ÔÏE
+3NE
+µEƒ:E	nüE	¿ÁE
+/—Ej
+E	#žE
+ÃƒE	žiEÕÊE#ïEŸéE
+€*E	E
+hEòÈEÐ¥EôÑEqE
+¶<E
+ƒE	<pE
+KúE	aE
+IïE	CsEí©E 0E	{åE
+€yE	À!E	£kE
+zE	VÐE
+UüE
+Ï†E	ÉE	±øE	=ZE
+ÐHE
+ ùE	µ«E
+&éE
+®¾E¦E	0‡E
+ÞE	©E
+š!E	Ð!E
+‘EÚŸEÈE
+ãMEY€E	HmE
+oE	ºBE)E
+$EíFEE	rE	ÿ³E
+Z“EéNE’QE
+3E²çE	“‰Es&E E
+q˜E~KEÃE	;E×EdcE	ÌøEÿ‰E	þ¡E
+ÙcE
+”…E	qIE	¬|E
+·ÊE7E
+ •E	qôEËE
+lÊE3¢E¶·E&½E§úE	?E	R§EW2EZE³®E	!{E	fE	ÁêE
+”EšE	¹ûE	ÞDEöëE	!¾EGÝE
+ME	ž.EEšE
+‚kE	‰E	|E
+ÝE	÷sE	Ë÷EãìEÀ4E
+ôæE	û)EbE\zE	§E	n¯EyE;qE
+wE	²¯E	àUEißEïŒE
+]EÔE
+Q‘E	“EE
+ºîE	Þ¿E7<E	¢‰EEE	aOE	-E	QWE
+r;EázEs´E	¢ƒE
++EÖYEÏ&E(HEE±E	mrE	¹kE{‡E	?E
+''EébE	ìE
+µ§E
+;­E	 
+E¾ÂE
+ @EiµE
+ªE	ÙE	Í£E	Š8E
+tE™ÖE
+¢+E	ýgE	ÓE	ðÄE	ÐTE
+±ŒE
+¹àE
+¢ E	q{E:E
+Ù»E	 ,Eç¢E
+aéE	‹üEOE	h	EgE	Ø-E	ÐHE	1CE;ãE
+ÌnEZ×EN²E
+ ŠE
+\(E E	£°EÛ'E
+šÊE
+±—EÎ E	Ü÷E
+Ü<E4GE7E
+~ÔEškE	î\E
+1ƒE
+\vEéAE
+®íE7EJ|E	{„E	 EŠ­E
+löE³¿E
+˜E
+(½EìˆEvE
+
+šEö¨E	ð	E	QE	^ÀE
+é]E
+Eâ^E[E/GE‹Ek-E	ïâE ÞEGE‹üE	\’E
+Ô>E
+ý.E
+]
+EI:E{ÿEÓáES(E
+#ýEƒlE	DE
+)`E	$E	Z	E¿¥E
+ùME“E	êHE
+ŸÕE
+KE	r™E£(E4lEÚiEfÒE	¨‰E
+°E	e^EžhEE26E+¡E
++¿EšE¢Eù—E‹ÏE	d¬E	3E	ŠÛEVÇE¡ÔE
+ëiE’E	ØE	_ˆE	’;E	‰E	üE—FE
+îÊEƒSE	ÌÎEÂñE
+¢wEJ(ERIE¡PE
+ŽEð¹E
+0E
+ÜáE	;gE
+ZcE	åE	%E	ïTE	ÃE	2vEXE	›`E	0‡E
+°EC«E‡ÂE	ª¢E	D¾E	îXE ÃE	JÖE	Y:E	JE
+üE	”TE½ÂEÓ…E	8²EE
+ì½E“E ×EE	¦‡EíxE
+¹HE	‘Eñ~E‘,E
+_ÍEEHE
+eE	ÏüE
+TÊE	º¾EE
+E
+h…E#ËEŸ`E
+æE	P/E	°EUýE.ÕE+E
+Z„Eé8EYšE	£„E
+Š÷E7.E ÌEEÆE
+ÐOE
+êBEnÈEõE	øEuoE
+²Eâ÷E…E
+¶EÙtE
+3§E
+	ÑE
+ò4E#‚EŒ@E	µEÿzEŸ4E
+üŒE	ÇÄEàiE	F¥E
+dìEDåE	ëZEÂ×ER¡E©EëEËmE\]E¿+E	 REÃ­EÁDElºE	3NE"ÂE1™E	®°EE	6ÛEKôE	Û×E’E
+é¼E	V7E
+"äE	ø/E
+~¼E	ŽÎE{×E	:ŽE	ÛpE	”äE	›+EE™E
+ÌEJE
+°‰EXE
+<E	tûE	çE	kE	ªšE
+ÛEg:EtEL¯E
+ØžE
+QE	ÙwE
+iE#°E
+UE
+4çE	·.E
+ÀE1…EmlE“ÚEXqE‚žE
+q×E	¦pE	6×EžÚE
+~¶EÏËE}*E	¥E
+šE
+ÿÕE0jEužE–«E}5EÇÌE?|E
+:E	ë(E«–E
++NE	ó@EèE	`ÙElñEUÜE*³E
+À8E
+¬‚E	ö‘E
+‚ŽEîðEƒÖEùüEk	E	uæE
+UªE"E
+%ÏEëE	‹™E	ˆÆE
+j±E
+[ŒE
+vvE	ÕNE<5E	SE	RÿE
+IþE	³_E
+E
+(qEÙ‡E
+y\E•E	-E‹ˆE*E
+<ZE	ò!E1RE	üEã;E×ÜE›E¦iEúÊE	[EaÓE¨›E¡¯E
+Q"E
+ŠÿE
+ÑËEüE
+úKE
+ªËE½E
+ê<E@!E.ÿE£AEÁŒE	EMEi©E	déE
+&E
++ãE
+ý~E
+¾GE
+% EƒFE
+#¾E
+8¯EY…E
+íÒE­äEÐïEÆ¬EéEE
+À÷E	‘ØE	J%E
+ÆE	ÍtERŸE	HUE
+!¡ESEÑE
+YBE
+/’E
+¸E
+ÅwENdE	@ÈE	{E
++ñE	»E	oEðÿE	\=E	ÐêE-9E¾×E	5E	¯E¾E
+(tEpLE	Ê3E	‡õE
+QËE
+‚FE²(E	…´E
+E‰E
+ÌEåýE
+ËdEÔaE	Ò˜E	m¼E	:‰E
+É¼E	}DE2ELE
+P¡EEE‡-EÚ=E
+oÝE¦öE	IbEq4E
+·EüWE	ÌQE
+~ÀEÊE	¢¶EÝ4E	ßœEªeE
+¶ËEPrEÀ¢E§ÖEDcE	¡›E®?E
+låE	ìÞE
+°8E
+üE
+Q6EWíEç E
+$ðEZEUErKErEÖ§E
+ÇûE	ƒ»EôE	ÜëEUE“ÔEZE mE	ÃëE—°EéEŒÜE
+ÁE
++E	ÿ9E+E
+uÛEYEL¾EÆ™E
+ÜbE
+å9E´ËE
+`VE™•E	àE	CEŸ^E
+U|E	«E	—Ey.E
+ÇVE	35E
+÷E	Í8E
+ƒE.“E	üþE
+°¯EcÊEöãE
+Ç„E¸½E	AƒE
+S|E	¥1E
+õE	{>EÈE	)£EðEþE	¸”E
+‹EÎgE
+¿)E	¸ðE
+45E	ØëE
+™æE	…‹E	¤­E°E±’E	 DEòÏEZ'E	äZEEÍ­ElúEEµWE
+èñE
+[E¢ìEžE
+êREÌÑEÊ@E
+ÉEXëEv×E4ÅE
+zE	QÉE
+5¢EN²E
+¥ËEè×EÊÌE
+ÓíE
+¨E
+¸,E
+ rEùðE2¡Eí}EPþE	E
+0*E	Á»E
+™ŠE¸šEJˆE/¬E9¤Eõ,E
+‚ÒE
+¤E
+ EC8EÓÛE	«OE FE<„E¼jEIXE	a;E)ÊE
+ˆ•EåØE6äEü‚E	B®E
+ú`E	Ë¿E	aýEE	jpEBºE
+jGE	$‚E·E
+"”EYÿE
+çE
+¥‹E
+hE	ÎE
+9ØE©œE!²E	ˆaE	¿E	ÚkE	ŸvE	T}E+ŽEmøE	±#E
+‚–E%;E
+]„EîèE
+E°qE
+eE
+@,EÌE
++1E
+ËÂE	°lE¡úE$,E	›oE
+åÊE	î¶E
+ÈßE	¤=E tE	±ME	¯UE
+EH@E	íCE
+ÄE	ìÉE	ànE×E
+E
+_`E
+4E	I•E˜ElE	qEE…™EÒYEÉÖE
+NKEZaE	ä£E	¹ªEuDE
+éE	 uE·E	|ýE	×E¨_EÀ—E	æE	_‡E
+CEFøEàoE‹E
+¥E€8E
+E	ÎEÖâE	§HE	¼%E¤îE	¬E	_DE¥EšNEcEŸ¬E
+8E2E
+™ZE!ÐE'·E	£E	¥ÀE	¸hE	}ðE
+§E7¼E
+6·E	¬vE
+µE£EnÛEW¸EIDE	ÏªEÐE
+f÷E	Ÿ°E	(âE	º¶E
+ùE)fE	Á E
+ÕõE	E	×¶EÈIE
+MME£E
+)UE
+Š²EhE´E
+~õEÔ-E>E
+ÒßEàÌE
+ öE	xuE§•E	†úE	,E	¿'E÷úE
+„¹EN¿EÐ¾E	cêEíÂEÆRE
+E·E§ŽEÅºE
+ÒåE	õE
+hÒE»óE	 E:E	¾çEÛˆE
+xEjœE	ü
+E
+ÎE
+¯“EÓíE	±E
+ÄEÑ¿E­jE[ÉE
+×mE	gÂE
+°ùE	çVEwyE¿E1™E
+¾‹E>“Eå8E	*EE
+60E	¹üE8HE¦LE£‘E
+à¾EžÇEÓíE£5E
+ÍkElæE%¢E
+­ E	¸éE	LEÔE
+Ú'E
+ (E%¾E
+2ÇE
+|E	/(E%–E	v[E0?E
+ÉEhbEkE	å¿E¯œE	ýE	ß2EéÄE'E	wE	VEh­Eð°E*AE#XE¤ÀE»ÈE E	BE-QEÑéE
+\uE
+²wEÁ¹E	%IEã­E	<ÏE	¨êEÇoE
+
+›E	ÎõE
+ÏªE
+oQE	³EŸÉE
+ËE	džE
+×E¯iE	Ò?E
+	{EÏ,E	0íE	–)E
+ªE
+…EÂzE~?E«cEáE
+eVEÉfEÿîEøžE	ÃE	aE
+ª(E
+®”E€UE	æEbQE	)EfE	FþE[eE—E÷¯EÒ—E
+	ÒE–`EÒE
+‘E
+±_E	 ›E
+0ïE
+½ðEæÌE E[Eî0E-ÙE	Ý¥E	ÔÌE	úÚE
+€E
+æ,E
+B®EüÚE	šHE	hEd€EùpE
+Ñ8E
+Û]Eæ¶E
+šFEWìE	|EñiE81EèE	í¼E	æ
+E
+³5E
+«ÁE
+r£E›‘EG+E .E
+)ÅE	eE!îE	‚[E
+ÌÇEø!E$ÜE³‡E	_E	÷¹Eõ•E`E	¦ÔE'¥E¹ZE	½4E	
+ðE	jƒE
+©µE
+]@E
+²ÃE	[€E*EKE$·EE
+&E
+pEE
+òƒE
+]gEJ¾E
+1ÞE	ÁòE
+aÛE\$E	¨£E
+EEî%E
+I	E
+™íE
+¢GE
+UÅE	©€E
+˜€E
+â²EÕ½E
+½®E
+äQE*úE
+®ŒE
+´
+E	z4EZ¬E	¢ƒE	l¡E	C?E	tEtE#dE	Â»E	‚ÀEY~E	jE	mœEè†E)5Ek=E
+YhEf[E
+ªÿE	ÈWEq˜E
+ï²E	Ã E
+²øE
+ØAE	]ŽE
+mKE
+#E
+YE	ÀVE	ƒëEµlE
+Ö‡E	sEîšE	ºßEAõEoÓE
+PLE	LE­E
+ XE
+«úE	qœEp	E
+;)E
+$EÔÚE@	E€E=ŒEÊE	SÔEú`E
+˜£E
+E	E	áAE
+îÄE	øÁE
+Ô0ERE	cØE
+#E
+yNE
+6TEöŒE
+yúEDE«vEz¼E	…vEšQE ·E	MûE
+N¦E	É“E	tE	ëE&,E
+œE	ìtE
+ÃãE	³™E	©E
+£ÉE	.·E
+‘	Eþ¬EhaEª¾E-ÐE
+«E+-E
+{E‚/E	æ)E
+©E		aE	œE	èØE¡¢E	ßùE	›4EiaEÐOE
+aªE‹zE÷ÄE	4!E
+8ÇE
+Z’E$=EÊgEÍÉE
+0EöòEûEÏeE
+ÔE
+$E	pxEÜÖE'EIBE¦œEÑ{E
+—2E
+…E
+RÆEAàE
+JuE}<E
+[èEß}E¨éE/E	ÜµE	'›Eƒ+E	ºçEÅ•E
+
+{E	K‰E
+’]E
+üKE	g‡E"E	ývE
+¶«E	ÒEÑáE	ÚE…+E
+6ÜE^E
+cïE
+dE
+=LEØE¬Eã7Eõ[E	/]E	%ÁE
+ÁÆE	NÓE	WrE	È„E	½ìE	fPE
+¤ŒE
+m3E
+Ç(E		E#ÞEàOE
+‡EäE
+PÕE6AE
+#}E	…uE
+›$E
+«ÚE
+LàE	WlEûÓE
+ÑÍE	5úE	È»E
+U*EJE
+‚E
+mEëaE	BÎE	¥~E çE {E
+KsE
+UE‡èE#4E
+!ÕEwjE
+£GE	CþE	ôE”E)EGSE	²EÌíE
+÷ïEÆTE
+B$E
+!E	
+¨E
+nE
+¬»E	³^E
+g½E	ŒÝE
+Æ«E
+Ç#E
+E˜E	kE
+•ÃE[ÀEOE>JE
+
+E
+ÉêE
+K«E
+FE1mE
+EÑ*EëEyE
+°ÇE		EñðE
+ðE4˜E§E	Þ…E
+0E;ìE{äEEòÂE*E
+(×E	ÑkEþ…E
+U<ElE
+L×EyUE¹%EE¾E
+6…E
+EiE™EšûE@ÐE'hE	pE
+OÁEªLEoðE
+‡®E	­"E1”EµÔE	®0EýäE
+¥0E	ÄÀE	>‰E
+LDE	9nEÛØE	ŽúE	ŸXES‘E	ü÷E	~´E
+¿E	ÖþE
+°‘EuDEEžƒEôNE	Y¦E
+’EØLEw¼E	gHE…ÝE	é•E2aE·ZEdRE
+ÉEd¹E
+­wE
+×¤EE ªE	°´E
+mïE	ú¹EVêE
+iàE
+LE	?5E.E	Ë²E	I%E	×bE
+yÄEª§E(ÒE'“E
+ÎÆE	}éEÉE
+GKE
+IEVE
+kCE
+iE"Eâ²E
+jGEE
+Q’E
+‹ EÅÆE˜E	À³E	~E
+UE¾ëE
+ËkE
+IE%”EšE1úE úE
+ûæE	‹ÒE	NÆE
+8¤Es«EoÚE
+0•EuéE3³EÝŽE	Y\E	ÈE	gE	‚E	 ýE	Ä/E’+EâˆE]'ES˜E	A4E	uiE	¸E
+Z‹EÏŸE)kE	³‰E	kšE~EŒüE	C5EadEïE	ØBE
+<ÐE
+–äE	á’EÔNE
+oÃE[RE ¶E
+ë™E	ÖÑE	HÚE\FE
+h9E
+=jE
+}ÑE
+ëE
+·½EŒ#ENÍE	5ñE	}E
+!E	¼´E	µ¼E„|E
+mÅE	üGEb]E
+©˜E
+UÁE
+A"E….E	xÝE
+^¿E")E	XsE	¹üEüîE	àE
+þìE
+ñE¯ÇE,ÖEžE	FE	[¿E
+8æE
+E#E	í¯E	1yE5‘E	‚ÙE	œE	XÙE	=‹E
+vCE	þE
+«E]E%E`E‡¹EHE
+3˜E°ÁE	99E
+IùE
+ïúE	Ä¬EuE	˜E4ŽE
+;ùE)çE
+ŽÙE8†E	·¹EônE%E
+[E	®íEbEfZE	´EDFE	¸žE
+BÿE
+ÿ£E÷EàE
+ÜÀE
+b E
+æìE	ñ\E
+vE
+&ÄE
+$ËE
+ÜvE
+³{EOBExYE	øHE¯E	ÄE
+ûxEŒŸEnûE
+IçEîsE>7E	µ«EE
+JŸE
+¬ÊE	ÜvEíöE
+àgE	ùuE
+8+E}±E
+E
+HðEª+EjE	¯9E
+þ«EýñE
+ß®E	ê&E
+èE
+[wE¬¦E
+´ýE	ÈÞE	‘CE™ZEøE§E	KÄEE	¢3Eá/E%ÑEixE:EØÒE	e¶EÞÁE
+yôEJKE
+y«E
+AˆE
+oNE
+ÏE
+5LERÀE
+À·E©œE
+sEQE”ÚEÐ«E
+DE®E+æE
+ƒFE
+ÒEFETE
+%E	ÒêE¿ÛE¾EúÙE	Ð EÓpEå}E	YE	¦E
+÷lE¼îE	Ö`E	öE
+ëEôÌE	ÍE
+dóEÓ¯E
+B?E·ÔE	E†¨E
+GE
+oƒE
+dTE	£ŒE>EkfE
+›ÀE	Æ×E
+G?E
+éÖE	¯QEZÃE÷E
+j£E
+‰8E
+.åE	ÜE)ŽEÀ|E
+ž"EvÓE²‰E	ËHE	¡Eî]E
+aE
+7E
+Ö×E{ÔE	E
+ŸûE@YEåÁE	¿E	5}E8IE
++,E
+îÀE
+ÄñEIùE¾GEÊRE	ÕE
+‘
+E
+êEJE
+LE
+IE,‰EŠXE	|;E
+ŽœE	ÕEïEEéE±¹E	äˆE
+“WE
+µšE
+èlE
+š‘E
+ë]E	dÎE
+E
+µ;E®ÇE	ÈEE
+_ûE÷¯E
+†hE]E	¸øE
+-EEiE
+ÛÒE%4E+cE	ÌâEú/E
+vtE^E	àžEÁKEŸ·EEùEz#EêElmEˆ$EU™EEUE
+!E
+#ßE	ÚäE(äEìsE	ÀžE6SE& E
+³;EçE	î)E
+É†E	6%E
+£×EŽEd‹Ex[E(eEëfE‚ßE	|ŽE
+ÔE	gaE»E
+²áE	¹.E
+Á‚Eà+E
+ú¬EØ°E
+:CE	÷EBDE	Ï¿E¡áE‚âEÓ¥E
+¹-E9aE	ÄE
+n*E
+¿ˆE	/ðE	j”E
+PÄE	¾ºE	i“EdRE	æ<EDEˆÀEbSEzsE	 pE£¬E#¨E
+ÎqEy3E
+›ÙE3’EëE2"Eþ
+EÉE5?Eÿ‰E
+&‘E
+ÝøE
+S£E3£E	þ¹E¹7E
+³;E
+XKE·$E3LE“šE<kEÂÉEfEŠE
+ÒÇE
+	œEÇéE
+ç¨E
+W+E
+#˜EqDE”ÁE5âE	ÒKE
+YÏE	WvE
+/EŸ³E	ËE	ÖPE	»=EÉ¥E™ÈE
+÷=E	?#E¸ÒE	ñ?E»Ew÷EnE.çEMÇE¾JEávE[nEé2EïÔE½®E§Eô“E
+{»E
+!8E
+ƒyE	¥ÐE
+é¨E¨(E³6EƒE
+ZçE
+ñéEî'E
+/ÃE
+~¹E	³OE	§øE	œþE
+Û×EKõEwAEn°E
+ú^E	ÄæE
+CTE	ž“EýE·E
+­ùE
+a>EE‰E	}SEýÊE	É0E
+'žE ‡E	6ƒE	©E£€E…ZE¢ãE
+œ8EëE
+E	ý”E
+RXEÐE
+ÉeE	ð¹E
+¥µEäoE	×EŒéE
+ïBE	ËE
+ý¾EµœE
+ E
+†NE= E	E
+®yE
+›EõE	ˆÊEýãE	bQE
+‚ÌE÷ÏE	nE
+ºcE	Ô9E;…E$ÍE:ŸEáëEç¨E
+×¾E90E
+É}E	™†E­E	úE	ZÃE	ÒNE	š¾E
+Ð>E
+ôIE	óEÕ”Eæ]E	hE¬:EyE?ïEƒ†E
+î°EEéEÜýEÌjE	çªE	£E
+(>E
+-E
+‚
+E	Â”EûåEæE
+1iE	]èE¤EÄÙE#üE1aIE0üšEåEh/E
+{EtÉE
+žDEP&EÁE
+zELöEXíE
+Â|EE
+á´ERóE
+¥’E¡E	tƒE	ý}EçÛE	ÿE	ÎiE	Ä»E
+‹&E	ñÇEÒÅEçwEYE	üëE	t“E	f'ElkE
+	QEäNE	B*E
+ßöE
+C¬E	¿ÊE	aE~E¿õE
+¿ëE
+ÏDE
+
+E
+“üE
+
+ÎE	»IEiÕE/EÚ]E
+ÓÂE
+yrE: E…"E	¡EdvE¢…E³#E	­HE	Þ×E
+íE	#&E
+®˜E	“þE@fE
+EEïøE
+Ã`E
+,)E	—E	RåE¬ãEnEÓ»E
+{E
+‘ûE¯=E	ëE
+2JE	OrE	~–E
+RŒE
+@qE
+tñE
+0•EABE
+H–EÓ“E7EºET€E
+8ñE
+gÔEíE
+—äE	,—E˜ÓE
+“!EÁ¸E
+Ä‡E	öºEÅ›E
+?E	øEtòE
+DEðÅE
+ÐE	éÿE	•>EÃ…E
+È8E	‰E	¥$EvíEwE!ñ>ERi7EŒ}ÆEˆ“EGDÆE.%E±^E
+ ‡EßõE	6=E
+)E¦›EîE™E
+rÑE¨ŒE
+¾E÷BE
+	¬EâÑE	S­EzvEÕE
+2ŸE
+ìHEŠ¸E	|E
+dÐEƒ}E÷›E
+ïÓE
+-LE	üEX]ES=ENE	ž@E	ÌfESÔE
+†EÄˆE
+¨ÙE	nE	ÀE	AUE
+vQE	ý=E	GÜE
+[=E»âEE¨E!UE˜ýE
+‰µE	o
+E¯tE[`Eê¸E	gE¶¾E	ªéE«žE	~{E
+E	&ŽE	RE
+5ÇE	ncE\E	…üEÉE[E
+“ÑE	T'EDHEºÖE	š#EÎ†E˜E»ˆE	‡®E=E	õgE
+µE	°gE
+³TEaËE¥XE
+d¨E²¡E	AŸEëÃE
+âE›UE'¨E	õÊE	EŸ	E¡›EÍEŽDE
+_–E›E
+$XE
+«(E¹…EñÇEÀDE##E
+ž)E4E
+Â{E	ŠwE	ÆE	ÇE	µ[E˜yE†³EŠE*³^EsOEÀ8£EÃOEoÖNE$iEEîêEåáE	-EŽJE	­~E‚EÐE
+4%E
+u¦EEºE&7EÝ"EE§EgÅE	1NEÁûEÒ¾Ea·E:óEuE	X,E
+GçE
+pEoEÑE	WÃE„VE[…E
+«õE
+£EÈE|ETE	G~EY‹E„qE	þñE	ËmEÍEwÝE
+#ÖE,EfãE
+$#E
+tïEÿàEýTE	a¸EÓ{E
+¢øE	ÀQEÿïEû†EG(E°ˆEó‹EI‡E	ª3E
+»YE
+‡E¬E	µÛE	k'E
+$.E¡êE	n	Eâ+E§¼E	ÚEh0E‡óEåñE	·kE¤*E58E	Æ¹EÂLE
+Ï	E
+5E
+ çE	h­EæÈE	FUE1ÏEéE	t·E.›E	€DE
+‡²E	†{E
+!öESžE
+ƒEý¢E	©E
+"EE‹E9µEN^E	ÊZE	`%E	½=EEE_E	!µE	ÌxE
+˜ÖEÙéE?ÀE¼EfE%ü/EQì­EïxE™FlE^ÙÁE(õUE©E¦”EEE©E
+ƒE
+‚3E
+…(E	î™E	h=E
+‰…EáÄE	´0E	:ÜEJE
+Ú}E	°{E	¶wE­þE
+lXE
+ÝE
+òÍE	xE	êsE=ÏE	1.E
+ÂE`úEHEÆ)EaE
+`¥EïáEVEIáE!+E›E
+m E
+»E
+\ÀE‘WE
+¦yE
+uÖE
+DE	‹•E
+þ˜EñâE	z¼E ÌE¥ E
+E	}}E
+ÚJE¾eEãÖE	ìÒEE’ñEE
+ÂáEhE%ÖE	çÂE
+ÌàE
+O$E	>ÂE	ªE
+oSE
+|®E	ˆE	RE	çëE	oE	ñ¨E	hE	ÍE2fE	úœEñÖE	lqE
+]
+E
+³E	UTEëÙEcEõ>E	¦	E
+9E
+ÔšEtEsœE	ÜEòBEö¿EÑiE	Ë‹E	i¹Eþ¨EÿZE
+tEáhE	Ô0E
+|HEf=E³ÞE
+½\E’E9BE	5×E‰ E[~E)qEÅëERcE\§E,²*EEˆEJŸ~E;ÄÍE!Ð¡E=ûE§E‘E“ÉEUÊE
+§×EƒŒEŽ`EiE
+HE”†EZ]EOEuƒE
+¤þE¤)E—E
+£oE1E	éE†éE	‰ŒE
+gtEâíE
+YE	+‚E
+]EbEO‚EP…E
+gÜEEFÇE^DEl¦ErE#E
+KdE	m‡EÕ«E„HE×E'gE’E	KE
+Â‘E	àE	®èE	r5E
+zE]ÊE	_	EÅ¨EÙýEüE3½E!áE	Ñ¡E
+¶EµE5jE½E?E	çEE
+KE
+|¤E¡GE
+³E
+ªEŒÂE	»mE­E	ÐE	%E
+û½EœEø-E	yåE‡ØE	 ›E
+»E	ÚõE	wE
+çE	“E
+CàE:rE	#>E
+•0E	¥SE
+›ÈE	¶°E
+§™E
+‘GE‡ÂEô“E	MFE	m<ERžEXoE|¼EÓìE
+‚eE
+1ÆE
+énEŒNE		öEx;E	´4Eû†EÛE{çEÝÏE¼	E¥lE%ÐPE%‰"E °8E^¦E¡E
+ÇE
+z¡E	_ÀE	Å@EWPE`¦E
+YÇE	úÒEÐE
+AŸEtEÈE	‚E
+>E
+¢EÇäEVæE
+ÞàEd•E	©ÁE
+ˆXEÝE	µ‹E
+Q¦EöEô:EYqE	‰êE	0”E[vE
+ª<EëöE
+ª¾ECEÁE6GEÈE:aE´œE
+ô²E¤E
+ì<E	ü©E	¼€E	›|E
+-ŽE
+òëE
+ rE
+üE	)E	±/E
+àEêÊEÆ™Eð%E¼ŽE
+ZÓE	ÍEUGE#òEšÀE«E	1¼E	pE
+´mEQŽE™)EÐE	¦šE	óÕE	 EGÃE	h±E
+gæE
+© E	« E
+ÏEz¼E	©pE
+…¯E	äEÊ!E
+ú”E*žE	Æ¥Eù¸EE
+hŽE	ü£EˆãE	 EweE	×¨E	ð\E
+ß7E	ÝùE
+ÔÚEKüE
+Ó”EEE
+áfE
+1ÐE	Z´EAÛE
+4E	VoE	ñ–E	³!E
+·ÉE
+~bEkÙE‘`EåEþÑEþE#°E”lE2E0E5YEùE×|E	ÌÚE
+ìWE
+o•EÐEÂE
+JCE	¥‰E	âxExtED…E	|<E
+ÛšEùfE	sE
+ê{E$ÿEù?EDE
+s7Eñ~E	6¥E¡úE	50E	*ÁEƒE	$@E	ÞÒEìûE¢èE"óEòhE¨E	PHE
+šgE@´EƒEXkE	fHE	LE	óÍE#vE	ßËE
+~HE«#E	¬’E
+ÿEÕÁE
+™E	gE
+¦E
+ˆôE0žE
+cE	—E
+ìEzÐE
+pE!ÎERE
+‰E
+i´E0ÒE	ÇeE	Ê_E
+ž˜E0öELELE	¤åEîE	‡‘E	AåEêuE
+¨QEæE	ºëE	¸EN¯E
+1èE	1ÊE	8öE
+‰³E
+þLEÎÎE		bEëE
+4rE›E
+]jE
+9ÄE	ú¼E
+†E
+a'EjEŒ-E	!ûE
+—ìE	µ'E
+EàE
+©•E
+ð°EK¦E²òE
+dˆE	ð½E¹E‹Eô+E´"EïEÑ_E¦™EÔóEÍÃEKšELûE×ùE
+VEÔOE	ÆE
+Ô„E	_E
+KÓE
+iEÚfE
+úE	«8E	FàEGdE‚bE
+7¸E
+7E1NE
+'îE	Ü³E
+OµEW”Es	E
+E	¡E	ÇvE	T’E
+õE
+1†E¸E
+þ»EËÓE¼E–NEi½E	©Ep™E1-E
+XuE	VE+E	M]E	G+E
+2%E³‰E	‚E
+MÑE
+3àEûaEZßEÁcE
+7E
+µE1œE	»E	ë/E	iaE
+I
+E]E­EœBE
+ÛÔE	œ}E†IEÛE	4»E
+REfnE	â¢E
+°ˆE46E
+—óE	âÓE	õ>E	ö(E_ëE
+AöE
+—íE‚[E	#›E	iÊE	<¼E
+hE	)‹EºzE	CÓE
+£ˆEì°E	6ÖE	î[E	èíE	¾±E:†E	î¨E
+eèE	w-E	¼ˆE
+àHE®E
+)E
+«E@E		`E	 E4mE	SE”éE[;E
+Ø¸E	îE	ÐE
+·ªEv EÄbEÏÆECEõÝE¢sE_[EOºEoE
+~$ELiEˆEEn›E
+GE
+jE
+ˆ‘E	·E
+HÙE
+(VE÷ÜE
+¶¢E	ýtE
+À]E
+¸<E£EÀjE`^E[EçÕEn²E—øE
+E:jE
+SÎE
+vE
+ækEí×EtME?HE‘­E¿’EcME{=E
+!ME
+7AE	ðçE}E)8EOÇEVE	AñE
+¯:E˜¤E	cäE
+Ô@E
+àE
+ZÆE	ÞEÝ÷E
+/íE	™E
+ƒ,E
+0×E
+wÀE
+ÏE
+|˜EñEE™FE
+9óE	òûE·E	µ:Ej–E
+~E(`E
+Z6E
+¼>E±‚ELE!ÒE	BÔEÔE
+…âE	È8E	däE
+L`E
+—ˆEÅ3E
+0ÀE(E	F“E
+¡!EZEiÑE	A[E	"˜E4E	NE
+¡ÏE	ë‡E‚¾E
+é˜EBDE	)E	Â$E
+*E_8E	ÍAEÔEpôE	Ü­E
+AE	ÈdE
+[)E
+ßPE	]YE
+ü*E˜EEÞ²E;FE
+0E}÷E|íE	úkE»?EkEåÓE‡E
+þIE
+bE	âEu?EY–E	(DEøE3ËE	RôEÆE¤GE
+låEø­EE
+}‡E
+ÞbE
+ÜE
+Ý¾EDEI(E	”åE	M–E
+FàE£>E	ESEnEô´E5?E*%»E>¬bE/JzEOEÙ=E
+j˜E
+š´E
+ë!E·E	)EE*ØE	q¢EŸõEýŠEÂóE¬ñEH¤EGøE	ÄE	¥NE
+aÛE
+óµE
+\]E	œŠE
+&“E	†rEjðEßèE
+SgE°EG¥EHdE
+»^E	ã-E	¢¥E
+û…E
+S E¨æE
+¿»E	ÉpE
+òuE
+tƒE(æEÝE
+!E »E
+`°E	rªE	†«E	‘WE
+Ä|E#"E	ß¨EŠE
+ûEúÍE	äE	Â5E
+~SEùQEÝËEúœE‰ÙE	°›E
+E
+¤ÈE	ù©E	ÉaE™YE	ÒìE
+CŸEÿ1Eˆ\EÍÉE	Ç¼E
+/†EaEÆ!E ‰E
+SñEgiEpE<•EuŠE	°¤E
+ÊE
+ðEpÄE]ÎEkmEÎEE	Š†E=ÕE
+AE
+ÊèE„2E›E	Ì¤E
+£¨EB
+E
+£‚Ez¨E	³îE	gïEWEC“EÒE_JE
+~E”wE	°E#²E‹ãEa‡EdERåE½vE&9E>’«E15¨EžÍE4*E	ùE{‘E	;hE	àE	E
+Å~EX,E.!E	]¬Eò;E	ÂëE
+	€E£BE	­ìE?OENÞE
+êE
+fSE	²E
+ó{Eß¦E	ÛLE
+<E
+ÐSE
+·E	¯ÃE	žçE
+[E,‚E	îE
+ªE¹#EÌqE	Â©E
+n:E
+žE	o¦E
+»¿ECGE
+§¹E	}£E|”E	®òE
+›5E	¢;E	]EQE
+ÏLEöhEÎEÅ	E
+ÐE
+†ÈE?ØEx°E
+!E
+~E	IE¶ÊEm?E	WE
+¾-E%ðE	ÙE	 ƒEUE­{EÖêEŽËEÙµE€¥E	8E	fºEÒE	IyE EE­E°EéE`¨EÈvE
+’¶EÀEK»E	¿qE
+<”E
+TEßÝE
+	E
+{…EÞWE	Á!E‘E
+m•Eè›EýÝE©~E
+úKEÍ¢EýE„®E	
+ÒE
+äEÓÉE
+RyE
+œE	ÄEÆØEGEt;E
+taE¾GEH&EõEðöE †xEv•EtÐEµ¦E@0E"KE	©E uE	üXE_èE	ûvEXE¿ìE	wdE	1E
+.ìE
+ýE
+uEE¶fE
+¥E
+ÐžEÙÔE
+ïMEeLE
+Á`E½·Eµ]E	äiE	ýEø£E
+MJE	9òEã¶E
+[»E*´Eñ3EDdE'†E€ïE
+2!E
+–lE
+{E
+}EùÂEM E
+H»E
+—‚E¶vE	H´E	E{ªE	'E	 tE	·îE	’¬E	vtEAHE\ÎE¸E	ñÂEôE
+@E	Ô³E	ŸqE
+HE	›E	üþE EúE
+ÎöE
+¾ŒE
+4’E	üÖE	rE·E—›EÄÌE
+=éEE‚ Eš™E@
+EReE­0E£îE
+ª4E	äÂE	1¶EÅ>E	ØôE
+|	E?E
+N£E	"7EaýE	ÄE	(²EùãE	áûEcEåE®½E
+	ªE
+š&E	£êE EéE<E
+W‰E
+£EE
+yÛE	2,E	VßE	¸àE	¾ÌEý¶E	ûE	ÛEE“Ež~E	ƒEÜÞEÁ·E°ØE
+Ê‡E	y…E¾þE
+ „EsE*ÎEIE	RÐErjE	%^EâE
+y7EJEµvE	%E	ZE
+ë¾E	ŠE€¢E’šE‚`E
+ávE
+XöE	†tE	]XE
+–³E¸dE±|E	›EE2àE­E“¹E
+_E¦øE	ØÿE
+äMExE
+XE
+i•E
+bE	œUE
+qE*9E
+$¶Eb2E	¶ÒE
+e›EÑåE	;E
+ˆƒE
+6QE	·'E
+™0E;íE
+iÖE	+ªEì+E½!E‰µEìdE	<IE
+RøEýE
+“[E	ÐE
+09E
+BxE
+µþE	„tEÝREåÍE¯úEA”E
+½TEáZE1AE
+¢XE
+ÿE
+wƒE
+VeE|€E
+HEE
+eE
+ ÃE	E
+6ðEwDEŒéEÀèEBdE	ÇE
+ ÄE
+°'E
+ÜCE
+<eE	ÇE	åùE	eÄEvµE
+$ûE
+‚‘E
+ÍFEá#E
+™¥E	XE	¦ÙEwDEëûEE
+„gEÖ0E<–E€ E„aE ¬E´E	õìE%tE
+<™E‘™E	GE
+ç³E/"EàE
+ÈEå÷E	>úE
+ÿ'E*¨E
+ÈE	ôE	ësE
+ãJE
+S{E	HAECEÛ¡E	DwE	ô2E6ðE	ëtELâE<E	ïÊE!ŽEúüEcE	eLE	æÏE
+BEæsE˜E	ÀYEYxE
+^yEÑEÄE
+gE°ëE	RE
+cgE	ÉE	8ËE¾EbêEXEïˆE	•EæôEIE
+«ÕE¶EQ¿E	ó%E#`E	f@E¾KE	]yETE
+0íE	ÛÏE	TE	O%E
+û›EÓE	<úE	‡üE
+]"E©¹E:ÕEõÙEHXE®zE3fE„‡EoEš%E
+’EaE	ðE•E	éºE!ÇEbïEé*EW	EæE{lEÕ/E	±4E?E
+ã÷E
+ß×EKEóCEE[E
+LE#E	"EARE
+¬E4¬E	Ÿ\E‚ÌE	œME<“ED¥E	(œE
+¾E	x|ExeE¯ÍEâ¥E/QE3ãE	EˆE:EE4^E
+†WE	%E
+vùEZXEágE
+wRE
+6E
+YE	ÖEÂEìµEãáE
+ÉÂE
+‚¿E	è‚E	 EŒE	¯nE
+èàE	&bE E
+ÄE		ëE	¯	E	¿EE	±E	nkE
+•¯E8»E`kE
+÷¨E
+»+E	ê0E¿„E
+•EŒOE	Ù$E
+D±EöE	 E#0EÄZE
+{‰E
+ËôE
+Y¼E	=wEÞ“E
+ÏE(E™nE
+0
+E	8EÝ%EúèETAE
+ÀgE
+áÚE
+<E	i‡E<7E	V!EÖÊE
+7ËE ¨E$QEÒƒE	%0E
+óÄE
+ëgE<E$ŠE6ûE¥ÐE±qE—÷EWeE§uE\,ExŠEf”E³ET¾EAE	—E
+8ÐE	ËE~aE¿þEÈ>E
+CE\E€âE
+SGE	øñE
+‹E
+Ö|E
+KE
+õhE	­µE)E,²E IEÈE¯÷E.tE{†E
+[XE]ýER®E
+jE:E
+­ExAEüÀE
+EÒ”E	“@E
+í6E	;	E	6ËE+ÉEõ&E
+Ã‡E~E6KE
+°EE
+/ªE
+ªÃE3BE	®ËE
+ô­E
+>IE2úE	ŽE	E_ùE
+#¼E3SEj–E
+ëÉEÏEME4ÎE
+YœE¬LE	îËE	Ú\E(E±EG¦E#5E3‚E	¡ÍE	–ÖE
+ºlEÇÝEßØE	E
+—˜EQÏEñE	g½E4ñEE
+#TEÑiE
+DÈE
+‡1E
+snE
+ÆöE	b˜E2E
+‚E	¾§E6E
+šiE‚ÍE
+‰ÂE	­ÛE
+˜E	äE
+xHE
+iE
+.÷E
+˜E·NE	Ï	E	ŽÔEÃ­E;€EöéEANE
+ä:E²EÊE´9E©Eè«E
+îÙE	ÝSEžmEÅÕE
+NàE
+­tEûE	ºòE	JIE	ÿ†E	|&E”±E
+ÔÒE
+›E
+/úEzÿE	1´E
+d\Eé—E	ßEã™E	<¤EfÛE
+8áE½÷E
+ÅùE
+,sEÇeETŠE	ù·EÇ©EeE­bEÎ*E	ƒ©EÚ@E»²EðÀE"·EhKE
+ã’Ei=E	ÎwE
+ŸE	€ E	•BE	ÇE&üE	lÍEÅEÍ.E	ò£E	ÐÇEJWE	|ÅE
+kpE	òÝEî E	òŒE	áCENEIáE“„EˆqE
+¥E:ÑE
+/E
+  E
+æ=E
+GzE@E
+øFE
+$E÷ÄEôÓE
+EEé¥E
+ÈAE‘6E—E	`ÃE	hËE½Er”EÕ|Em'E	÷ÇE¨E	|EDÊE	N…E#íE	ØËE“JE
+(„E	ÎWE	f]E	“|EQžE
+;½E¬cE	¿›E
+¹EÐ@E
+õEu E
+.0E	ß™EoéE”%E
+çtEkƒE«LEÈÊEKÔEb©Eº«E
+âE¼`EìÃEÏqE‰UEöPE
+@E„ÞE
+pÒE	³E$™E
+ˆiE
+sHEÉŒEYµEÄÀE
+°.E
+ødE WE
+bDE}oE’jEkÅElJE}|E	T’E[¬E	åùEµgEÉKE•©E
+|EŽ¼E
+}ÛEm=E	êRE	Û=E
+QE	qE
+q¡E
+sgEÐE
+LÁE
+ž E	f‰E ÕE½ EÓ±EáE	¨,E	ý½E	KcE
+ŽEE	ÙpE	ìŒE6ôE	ÖŽEubE
+ÁÜEšFE	0¨E×DEIaE
+7E
+^™E	¿E	çE	'	Eu.E	˜‚E	ìE±9E|(E	žÄE	ehEaE	ÉiE
+eDE
+ÿµE
+M&E@xE	1-E·¢EsˆE	“°E:E
+Ï•E
+Q¥E	ðaEEE	~?E
+lnE	R©E{òE	½ˆE	eE
+ëŽE	—E³µE
+B6E|õE	¹yEtE8¾E	"QE”ÒESE@´E
+ÆOE
+NÜEØôEÒ”E
+¡EtE
+¥NEŠE¥^EæE',EŸCEÞçEÇwEšËEòÍE}tE.ˆEGðEê?E(NE
+ðE
+º@E
+bEE	b=E
+ME
+GòE·E	#EÔ!E)óEµE‹GE
+ÐIE
+ðQE]8E
+1LE
+¡&E
+}ÛE
+ßŒE
+VžE
+X%E	ÕÌE	[ E	7šEpêE¢ÀE
+ÄæE	ïE“E
+CnEãME
+ÅÞE	“•E<EÞ…Ež E>E6îE	¡\E-E
+#ZE
+
+yE	€ÇES$E
+}]E2E
+•NE	ÁÞEäŠEµ)E
+»ŒE>E
+!]E
+YÏE
+FGE	J¡E
+ÿE$E
+ØE	E
+E³ƒEM]E
+˜E	S¬EdE¡Es9EáEï	E¨/E	 ²E	€.E
+c’EoEôE
+jRE	ãE
+,þE,E	bE
+ ~EƒE
+00E
+ÿOE
+‹E#QEývEçE	ŽÁEb E
+qaE	êúE	œ„E
+§EQ•EbE
+‚âE
+@ÌE	í E
+ÏE	€ºE^íE	êE
+ÓEÈƒE&pE\~E+’ECzE1E
+î/EÑÇE.¯EÏÀEU£EøÏE–pEã$EOëE8E
+	EEÁUE	¸ÞE
+yErœE€EtEH"EAE"˜E½ME­EâPE
+éE
+P‚E
+²äE=ÂE	ñ	E
+|¦Ef+E	í=E’ÂEiHEDÁEmmE6ÇE¨…E£ˆE
+lÑE	ÐE	±¨ENaE	§¿E	°sEÎÚEåE
+‹EVÙE2ãEzTE
+jÔEã4Eß EQŽEµE
+¥E
+%çE
+ÐýEK“E
+ÍoE
+þE
+ÐE	ýïE
+½"E
+|E	}®EÞ@Eò	E´tE
+<#E¤
+EÒE
+f1E
+šwEäREreE
+Ç©E
+ŽE
+E	ÍÉEÇEôE
+EEO+E
+ÿJEu¸EƒvE
+É7EâBE4lE	ÇëE
+óE×­E¹üE
+ÛE	I.E
+Ü›EÃ®E¯ÃE	UsE	™©E’÷E	ˆÒEMcEÁEuEZ³E	¼BE
+–·E	RrE´vEÛE
+ý£ES,E	»[E„EâE	 EZHEbÑE
+;E0DE/EÅIEî E@<Eœ0EøìE¦%EýêE
+¥E|;E
+HfE	´æE
+”fE¡E±E0wE6KExèE
+NE‹%E	ºSEëŠE
+òŠEÑÄE
+¥E
++gE	ãE	a˜EŸœE
+·ÀE	%	E	ôEr¿EpE
+êE	A`E
+““EÏEOËE
+û£E	(WE	J·E¬5E
+rÙE
+é!ESEáˆEn„EðÃEÆpEd¢E´sEuÝE
+7JE	ßQE
+&çE	'üE
+ÝÍE
+ŒÇE	^E
+…E	E­þE	EEŸWE	N´E´E
+K:E	hE
+ÆÏE	œ E¶¢Eª±E
+$BE
+’—E E
+5ŒE	ˆE
+ö“E4íE	e-E	¶EZ9E¥BEë‰E	ëlE"”E
+á“E	ëmE
+	×E	GÜE
+÷#E	¨ÜE^.E
+’FE«ÍE	1E>IE	yZE6¾E­ÕE	ýµE
+TE	 wE	ÎÐE	ñLE
+…Eê‰E	º!E
+ˆ EÁE
+–JE
+7	EÖwEJE	R…EÃ¯E
+Œ°E	æEEc^EYETõE
+ç­EÍ¿EõE<ÂEòìEÜWEÆ•Eê{E1·E
+ÂEÂÃE	öESÕE´E
+qrEƒE
+¡¨Eú5E	Ø³E
+ÊEÇÀE
+›ÜE	 ~Eb)EHÐE
+¼E	Ñ°E<E
+CE7ŠEÎEIE	ºE
+!E
+¨ÝE
+	^E
+ArE
+¾5EÈêEÑ@E	ÙÚE~ˆE¼öEèyE
+¦¶EYESòE´‹EdE§EEÙÞE
+Œ`E
+¸E¹ªE0_E
+}íE	+BEœEE\¬E’	E	]¬E¿ÍE[E™ÜEvE
+E´'E	5ÒEÜ{E
+„mE¢ƒE
+=ÔE¹†E	SkE	 ÑE	¾ùEBïE
+´qEdBE+}E$IE
+h¹E	ïÓEª…E	1EE
+AEOƒE¶:E¾·EE
+„ôE	5]E	VkE]EÕE
+	cE	EþöEâ~E7E
+ŽæE
+ÇeEz EYÊE
+wÐE
+ÑíE	·2E	ØçE)ìE	Þ°E
+½æE˜EÖBE	~ìEyÐE,øEûQE
+ä\E	zE
+U6E
+±âE
+úNE·#E	–OE'wE·aEE
+ÍÚEYZEvŒE
+íQE!¯E
+ÑèE®òEU¼E	òšE
+«"EAEÌÙEÎ9EÒŠE	?dE€EÎE
+KUE	°òE	Ý¾E.ŒE{E¯¢E
+üéEV»EÕ"E	€óE5sEÑQE	²EE
+|ŠE­ÝE	Å[E	ÎE
+¼E
+IErìE9ÔEÙ˜E	©1E
+ËæE	[tEúÇE0E	¬ÆE¹ÉEÜEW8Ec»E 9E	NE
+NÑE
+^ÇE	åHE
+‘{E
+¶–E	”EÁìE
+æ(E
+š<E
+Ÿ¡E	®]ENÄEGE	¹­Eü±E
+Ô&E
+ëÓE	l¨E	‘ðEx€ED-E	â¬E	YE	ùE
+KE
+?oEòE	ÉEXEÙ¦E“vE	ÔÄE‘®E£ÆEíE
+²cE,OE	ÿE@^E
+4‚EªÉEÀ²EÐrEK=E	RfE<ME	ÊwEÓSEÉ©E
+qE
+øùEïE‰Eë6E	¡ÍE|…E
+‚uE	üE
+€!EÝGEÿE
+Ö_E‡œEÀ²E	d|E]æE
+IÙEÆ/E“SEÝéEá›E™EsEEW¨E	£E	vEýE˜E ©E:dE
+ŒEgE
+§åE
+ôE
+†{E	kyE
+væEW’E	µ%E	U#E—žE–¤Eó E	ü¨EŒjE`÷E	ŠEóEõE	Ó~EFƒEµÊE
+qEEÒþE¬ÇEE	ÔùEº{EyE	è”Eí0EÌE	*¥E€EêÒE+ðE
+@—E	ÍŸE
+òõE	}E
+‡E
+²E
+£ÓE	KÖEºÔE
+ÜE	YóE„»E	²UEÄE	qE
+NAE@E
+ÆðE	æÙE
+.ŽE;«E	XEpÅE	v8E€øE	ZE
+'ÇE
+u…Eå¥E
+PÂE
+òE
+ÙYE?®E
+ÿŸE
+°nEWCEK¢E	×E	­yEÈ[E
+}ñEcEÅºE¹ÏE
+‹E	~œE
+©¸E	+ŒE
+ElEn©E	±wE	ÃE
+èEŒÞE
+R"EÖE
+0ETÒE	î¼E
+ËEÃºE/E„IE	ZtEÖ³E%EVhEœE	˜ŠEê÷E.”E_ÜE ¶E5çE	E‘!E‡EÜØE
+ðöE	-E
+b5EmKEOKEs E
+ÐEEqrE¦"E
+¿E5…E
+û´E
+€EéºE
+¨‚E
+à`E
+ƒ´E
+2E ¤E
+&E
+g2E2E
+;E
+W¢E¼õEªØE
+öLE
+H,EŽ†E	%wE
+ûoE	¢ÕE	aEëEÛE"±E
+„—E	|{E™EzÇE	1ÜE	÷E)E	aòE	ßÂE2¿E
+Ý½E…¼EÒ.E
+DÿE
+piE…E
+E	w`E	lE8¥E
+ÞyE	ÿ E
+{±E
+aFEª1E	ú°EKøE
+PèE
+•ºE	ØGE
+¿±Ee)EØ:E
+ª^EëúE>2E»ÈE¹ôE	¬mE	«\EòÊEÈ£EEg8E	ß5E
+usEÂúE
+ÖE	QE	a¡E	ô®E
+çEÉDE	æE
+ò*E	ª•E
+#E
+bâE
+j E	ŽE	wöE
+öÄEgEÞøEà¹E	Å“E	÷ôE	²ME	¢`E
+¬E
+Á¤E
+½ãEãtE
+ E$6E	ƒ«E»åEcEfWEEéÅEýrE§REÍ­EoE	ÅNEHvE!Eµ|EýE	^E	ÄäE
+ºŸE¾E
+›kE
+oÄEþE
+j†E
+nÓE
+ùøE
+gÏEÚœE
+dGE	ê.EÄE
+ª;E
+ÕpE	†’E0ÙE
+ïêEa’E°YE	ËEÓaEcðEÁ‚E
+îÄE
+î’E¿“E	ú[EL¡E
+kuE	ëE
+ÑtE	:E
+HœEÒME	8WE
+¬gE
+[ºE	+©E
+]jE
+°ŒE	jNE
+‘«E¥“E	^ÊE
+í¡E
+‚„E	šE3ãE
+<'E”¥E	ÛßE	ú·EàE
+?qE_/E
+ E	{¶ERE	÷JE
+ãEî£E
+ŒZE
+E*eE
+÷xE1ÑEùE	WùE	{×E^ýE	IE	ñE
+éE9¶Eµ&E	Û}E {E
+|uEû»E
+‰UE
+¹ƒEìÊE
+3dEþE
+×E`vE;þE8„E
+VÂE	O©E
+€¿E
+Ü¦EbêE	N}E	‰€E	™ÊE	ŒFE|£E	Æ%E	®‡EZôEÌE
+=.E(½E¼pE±æEu¥Eç˜EorE³úEÃER8Eå4E 	E
+²üE¿äE£E
+¼¼EËÎE8CEg®E’EÙE	óýE	ª$E
+>õE	²ŠEIuE
+ÿE
+HçE	Ø/E	æðEÆ¡E
+WEN Eý¬E÷E
+1ÄE	ðpE	ZE
+AêE
+!dE|UE
+­ëE
+Ž±E	}EgE	–ŽEÇE	ˆFEú…E-Eö7E	–HE	™REL©Ep¨E
+zÀEáÐE&EQœE'{E	%ŒEØ
+Eú'EœE	V EùE
+Ü&EE
+dŽE	¦™E	¸óE
+BæE¨’E¦êEËHEtÎE2AEÀ‰EfRE0“E	ˆ·E
+=E	’ÃE
+æôE
+1E	·pE
+£E	tE“E	Ö^E	™éE	öYE
+ErE)/E
+{•E	ÌöE	=üE÷E[E
+6ÍE
+l¢EànE
+nÐE
+]E
+SXE~âE
+'QE	ßEt™E
+ ©E	L¦EÞYE
+ÙE;E	xEäE
+v2E¨ªE	zÙE©}E
+I$E
+ý´E
+?êE
+§jEåþE
+úÀEzpE9BE­_E®ÈE²]E_¿EêáE?ÜEº’EŠ¹EAE	ž›E
+ø#E
+V•Eÿ±EFHE	þEÎöE™vE	ÈlEÆîE
+êJE21E
+GEX?E
+"]EœE	çÒE	{îE	yØEŽ”E
+Õ´E	"ÆEå„E	Ç0EE-/E
+ÎE	œwEYäE
+Ì-E
+`µEqE	ê@Eo{EêE	2E	±E	T EE—EÒEÿ8Eé¯E	¿¿E—¿E	`ÛEŒE@ÅE	h‰E
+ÇÕE	€DE]iEhGE
+ŠE	‹|E
+UÑE:çE
+T¬Eq#E
+6¯E\E
+Ã¯E‘NE-¾EýÙE	`¿E.E	‰|E‘3E¥E
+‰E	i,E	m^E
+$ÜEiÇEyÎE	 ÀE	<0EpùE
+,–EðE
+’^E
+m;E
+_cE
+`DE«E	ÅE
++üE6$E
+0üE
+ÉeEcÊEïïEÛÒE
+ïE
+Œ<E
+X˜E qE	²E
+¦AE­ÄE	<EAEñE
+–áE¡EÐ¦E?E
+½ÕE
+ØQE	ÂE	yÜEŠEœ‘E¨ŠE}EJZEµEÇEŠbE@EEm}E
+@×E
+#/EÙÄEßE
+›sE
+ÅƒE
+_ËE:HE ’E­ŒE
+¨E
+”mE$E´ìEE
+–E mEÐòE	ÝE	»ÌE	c±E	3Eó½EœE-ÊE
+¿E
+ÚE	 …E)‡EˆÊE
+‹VE
+Ê.E°ÙE gEuE­EF¡E¦lE	¼üE%EµoE{gE	Ü E
+²€E	ßE	¬3E”E
+Ä;E
+Ê~E	ñSE	hYEE	ÅbE
+E—E	Ï6E¶oE	ÈE©»E		×E	:E¼¿E
+¿‡E	š.EÓE
+õEU^E
+yEE	½íE§E8^EõE	óûE§Eš¼E
+úE;ŸE	ÞDE	MüE¾kEWÈE	—âEE“E
+cE	Ü¥EøE
+ÑºE	:ÖE
+T¢E	±ØE
+ÇE	E¿"EÈ¤E	ÊE
+YãE	þmEàBEÇ×E	üE
+¸«E	E	x4E	ræE	óÛE
+I™E¡E
+§E
+:	ErÛEƒyE•tErEEcE­ßE®‘E9E”·EyREE
+§‡EÆ·E
+•HE
+ÜÐE	6E
+ßEá·EÉE	¸SE	²ME	†‚E“@E
+ŸGE³kE	,4E,<EnšE
+]¤E	ÆyE
+?E	ØóE~íE¾E	®tEaÓE
+õE	¨EÈéE—E¨VE
+^EåáE	JæE
+E
+5E¾MER‚E	èwE
+} EWäE	éaEÿaE!E
+>?E¹ØE€E
+E4+E	v	E
+PéEWÝE
+ú(E"XE
+YEãªE[E
+ÕOEE	k-E=ÀE
+$xE
+u,EyþEfWEŠ‹E
+,E
+Ë~E	—±EFKE>rE
+REÓE	»cE
+€ÝEˆfE
+°gE	äòEF§E
+üºE
+¶KE]ÈE
+s-EèE”ìEù	E
+K™EkvE
+ì?E	f×E
+)XEŸ<EÚFEÝ EžÝE	wëE.QE
+ØÕE
+,éE#=E
+‹rE
+õ)E
+üeE
+WEš^E	{EšçEF^E
+0“E
+ï·EýE	Ã0EèE	›EWÍE²ÈEÐ¾EÍE +EaE~ExE±ƒE	ÜNE	ã
+Eà`ExìEÅÿE	Û˜EÃ‘E
+)óEE®EÄE
+w<EHCE
+bE)ŒE	~úE,®E
+COE	†EE	Ø$E¢–E	8&E	èVE¿oE	zÔE	.ùE	ù®E	HÓEº~E
+D®E	Ò'El™E
+ úE	D¬EíE
+Y]E°öELME¿äE	vE
+>”E
+GfE	‡ØEG«E
+WE° E
+RE	j@Eˆ¨E
+æ˜E	…ZE
+TÆE¶E
+XPE	øE
+çE;EÍE	LÀE
+WûE	`Eý£E
+GEG E
+Ê&E
+ñE
+"zE	™ÞE	ÿcE
+}SEðvE
+U±E	kÔE
+ ÅE
+bE
+K0E
+ôEe=E
+“E	kPE	ßŸE	¸cEWäEGìE‡ßEEdE¨žE
+¨"E
+iëEVE
+’EƒîE	¬éE+§E
+ËE
+“„Es®E	¦$E
+_E
+Î×E	}¸E
+LE˜"E	nØEÊ{E	öEÏKE
+“`E]¡E
+c‹E
+•2E
+ZøEb[ElEø«Eª§EÓ‰EE¾tE€ÖE'žE,úE-ŽE]E
+6E
+AhE
+EêE
+"aE	LàE
+(´E
+æòE
+‚ßE}HE¶‰E)E6FE
+3Eñ•E
+Ý‘Eé„EéîE
+ ÍE
+v†EYÉEE#,E„ÃE	ŽE
+¶¶E	<9E
+ÅE
+¾>EiôEuhE	¤[E
+iòEÞËE	 E
+§EÒE
+ØçE
+ªJEpPE
+e›E
+ÃÈE
+E	”ßE	¨ÂE¾E	E
+hE¢^E
+~DE
+ÎEß	E
+h3E
+¯ŒE
+oWEÈ"EÖE
+žÒE
+}üEÖoE
+…CE	º	E
+ÀæEfæE	=”E
+|[E
+)‘E
+ âE
+}E¶ðEø8E93E
+B‹E?áE˜ÅE4ïE?ÝE
+¬=E„€E	Ñ.E	äªE6[E	øE»EûŸEzE„EóšE
+¶EiÞEc'E‹õE
+ÈE{†E
+Ø^EÙEQ—E	€–EÃžE§ùE
+^ÒE	64E
+~LE
+d1E	â+E	IEE
+rÌE"·E?›E	ÎÉEæ”E<éE¹EDJEìFEÈ1EÜ5E+#Eb¡E(èE
+nAE(‡E¤âE0E×E	^E
+¨_E
+BÈEWfE	R'E
+jøE
+ž}E	ÍE
+œE‡®E
+úE‹E	ÌE-E
+E	 ûE	â‚E
+CÖE	XE7ÜE	3ÏEÃ§E
+¨E
+‡‰EôE
+ØME	+|E	Ô‡E'XElE
+]àE	ØEŒME1òEúéE	JZE	ÚEE¡ÇE	°§E
+vEyßE
+b—EH~E
+HùE	vxE
+ÚsE#VEf¹E	³|EEÈLEûE\ªEøEyEÎïE
+ /EÚáE:lE
+|òE
+¾ÖE	ôRE	­”E
+(+E	þ¨E
+hE
+sºE:žE
+]+EÂÒEµE
+B¦E
+#~E	œE
+•;EMÈE	~E
+"LE	æ¿EÆ#EðEòE[°E¦E	dEñE#E	~E	qÝE
+ÐWE
+›GE
+ŸaE
+]ÝE
+Þ7E	´YEcœE
+ÚóEÐ9E
+ÆÐE	´E9]E¡EEíE
+š¥E›EË{E§E
+ÁÉE^!E’Ep@ElóEúEu%E6E
+²ÈE˜>E	»ÿE
+áúE
+ÈOEÍEzE	CyE˜oE|ÑE	ý3E
+E
+¾EÏyE œE—EE
+?E
+OòEÝSE	ÌE	ØžE&íE½E
+ÒžEýyEE
+OEÀTE	²E	èïE^ÍE
+=9E
+úéEJE
+4?E	fÓE	“ìE–gEè{EŠÿE	à\EÑ9E	ËŽE
+4IE•PE=UE›ŠE
+!PE
+nìE	„ÊE	HfE	|˜E0ÓEó§E
+€
+E
+¶yE
+vLEX¹E	d©E©>E_QE	·
+E¡¾Ea‘E
+Æ#E
+>?E
+2yE
+l?E	kE	OœE>7EßÆE1XE
+pÈE	ŽŸE
+Ä¨E
+mEžÞE
+;IEËE
+€¦E
+zÿEµ¸E:EúãE³¬E
+¿aE	òõE
+ÒÂE	‡ñE
+3ÔE
+cE
+®'E	¥KE
+]ãE	›ªE
+-E
+ÊE
+!^EAÖEŠETœE	"¶E	÷ÇE–ÌE	ÑE
+¤E	U©E
+"E
+$¼E8E
+¨ E„)EÔËE´½EEçEüEFEªïE¤E
+iÔE	hE
+(OE
+œ,E>¼E¥ÚE	täE	íÌE	åsE	?bE
+ß¤E
+;oEÐE(ÐE
+µ¿EZõE£ëE	ì9EtE
+î/EáÃE\~E	€|E.E
+cËEJEÒ~E	UÓE
+·´E»QEV½E¼QE
+RE
+MÏEoE$…E	Ž2EVEsoE
+‚óE­ETaEn‹EZäEïìE/E
+þ}EÄ3E	ÈõE	ª­E=9E	DÀE*"E’ÔE	ºEºEhWEò2EiòE
+ñUE	—‡E
+FEéE
+JƒE
+»–E	ËE¸lE
+4E	“E
+¹EÝïE	4ÃE	D“Eq9E	¦íE	ŸÜE
+#"E	‚¿E	àåE
+¹E	®”ELE€E
+^ÑE1{EJE¼ E	"_EÀüEPÒE
+W^E	H“E
+uOE	È×E	Ó·E
+0E
+¹ÉE
+'E	•E
+d|E‚ëEýËE
+[ýE	0˜E
+‹¢E	9E
+ÊÎEžéEyjE
+l¤E wE»ZE
+ÑæE%E}E8E¢ÌE0WE¢IEQESE³=EÎ‘EÑ$E	HËE
+ÛÇE
+¨íE¨	E
+&ÁE	•gEÁ­E	g1E@ÄE
+ÂEÞhE
+wEòÐEVÞEmùEE	è6EwnE	(E	Ê2E0E	PÊE	ÔE	)]E	û•E
+)bE
+MRE
+>Eù}E‡›E
+xE	v~E	¢ëE	%EÑ+EÀÒE
+rgE-AE×EÀE	}E
+¢+E(@EE
+6E
+?ÃEKXE)
+E	®E	"¿Eß¤E0kE
+P¿E•@EXªE	âÖEÝûE	ì=EÞ€E	=E
+•Eó‡EqŒE
+[™E
+CŽE
+\pEBZE	ˆE¸;E	gE	ÏoE	F{E
+ßSE,E$ÜE	=‘E	{_E	ÖE
+åEE
+³:EgQE
+ëoEHôE	 ÇE	çùEèìE ðEíùE	ÏÐEfcE
+E	R”EctE	´2E
+±÷E
+ÚüE
+DˆE
+‡ƒE
+‡×E	h‰E=(E	²·EEEgbE
+‚®E	ÊœE5zE
+jJEÉÀE!`El)EïEuE1÷EEªE¨ãEÕnEhØEmÿEˆÃE	 }E
+ÞÓE
+¦E£ME	¢2EJQE.oEýxE
+-‰EŽ.EëõE	ø–EUEjçE
+(UE
+„E
+	E	RE´^E
+ŒEºöE	8ÜE
+€OEÿ'E	p¥E	øºE?YEÖEöÂE
+`E
+¸†E
+qEB:E
+·’EC5E	ÀLE{¬EþEœ>E
+Z·E
+„ E3‰E
+ôJE
+àÒE8ÓE·E	ß EB#E¯-Ek‘E	(æE	³EäE;{E
+Š}E	ÙE
+
+ŸE
+3E
+×E¹YE
+ÄE!¤E
+äE
+›­E-_E
+ÚmE	YúE	I»E	ÏE—EE;EmŽE
+	áEPE
+SzE	 EtÁEyÜE	7+EÌ¢EÏuE E
+¤wEÝmE`ïE	oE
+ÁHEö6E	N-E
+˜…E	EE	“]E
+f„E	fE
+ÞE
+2÷E
+”¶E	tüE
+Þ E	šE7KE	 ÈE
+0EñŽEÈµE
+C%E$óEêæE
+ª_E
+<JE	\EÌ.Eb9E[¦EgCE×EsîE
+>&E
+åEŽrE—5E
+ŒXE
+ÿEîUE	ý<EÆýEY—E	aûE
+_¼Eo”E
+è•EE	¦‘E	£OE
+=}E	g½E	ØE	™EuÞE
+FàE	ü¹E
+MNEúEñ*E	¢ÈE	|E
+¥ÕE–ÜEôE
+ä?E	¨EÞtE\æE8EÑ=E
+˜3E»ÇE
+]EãE¥åE×©EwæE*EB/E
+EEÝïE§=E
+lEÃ…EÎ'E	l*E	GME
+Á~E	w~E
+•4E:E
+iE'fEa—EP>E
+ôaEK£E5ÕE	ÒE	xE7oEsµE
+MZE¸E
+‚ùE
+/ïE
+E
+AwE	²…E
+ŠeE	Å‘E	“E¦œE
+½EUÒEÛEE7$EÚEíÂEÏ¢E*PEÜE
+«ME
+ˆE¯ƒE	Ï"E	}wEEP7E¬]EdXE¸E	w	Ew{E	Eõ¸E	EpöE
+à‚Eª[E
+—†E
+Ò%E
+û`EˆE
+XÃEEFE<¥EAïE²E%E‘‘EÕE¦7E‘>EcEE£YE<»E	¢@E
+•ŸEzöE²rE	[E6¦E~E	°sEá+Eæ!E
+X}E+PE	¼,Eô¢E
+VnE)@E
+QêE
+ŠEŽlE‚JE
+QLEihE
+ßE¹žE	Y¶Eb¼ECE	Ÿ,EòäE
+ƒ×EmYEÔÔE³õE	,EÝ˜E½éE€^EA¬EÇÒE	«ºEs»EH™E	+qE“¹E	gƒEjèE	›E'E¿ÛEˆLE	€jE	r³E
+ŒE“E~îE²EfLE
+:¸E	lEËìE,E
+éÙE	Å'E
+Z<E'øE	TEaØE
+¾xE*vE;BE
+ EiE	Ý(E
+]E™EÕTE9FE zèEzEEÔE×•E
+è¶E?E
+¨ ELÅE
+íiE
+µÁE
+ØE{E
+}kE˜ûEôÁE	×mEõEÜxE	ÓIEŠ”E
++ÞE	ÔšE=­E
+?}EÀE	ÇE	àÕE	ÍE	Ã§EÖ`E-E" EÈ*E
+‰EÄE}XE0ÞEýÇEô°EØEuE!E
+†·E@ÇEÍE÷GE
+lsE
+Á¶E	™E|aE
+=¹E	¨¥E8UE
+FçE
+—¶E
+H¾EYE	Ü°E·E
+=WE;E
+
+áEåÖEÓñE
+EEvE	ýnE
+
+kE	µ-E	ƒ¸E	E
+,±EåEo'EÊ,E]%E;¿E¼EÃE®ÜESE	¶¾E	ÂÌEÕÚEKE	ŸE	äE®E	XÖE
+)äEE	'„E
+5šE
+dâE
+KE	mæE	ÃCE
+~E
+Ø}E
+%ÏE
+¾áE_EâÓERñEˆE	£[E
+ŒŒE		ZE	›ÎE
+xãE
+ÍÒE	 GE
+QËE	qE
+HrE7üEú½E)‡E);gE9ÓÓE'“
+E+EþE±-E!yEƒ!E™E
+Á°E–ÆE	ûþE#ñE
+*¨E
+ûE
+¶EÛ’E	*%E
+†E	CÜE
+ÞèE	É‚E¯QE	éôE}†E
+EE	ýYE:†E
+dE{%E<yE	ÈVE
+6ÁEÛ4E
+XCE
+3ŒEMEÇE	—øEnöE6%E ÛEbªE˜E7UE¢üEó&EbEºCEOƒEÏpE
+t±E
+i%E¶†EEaE	$ÌE
+ôE
+9­E
+HlE
+óE
+±óEdêEÑºE
+‹2E	RšEE	—E	 Eâ3E	o.E	°öEiEÍPE
+YNE	yuEÄ•E
+·E
+EG•EÇŸE*õFE+¸E	÷ºE	®sE&pE
+×E	<DE/¤E	ÐBE
+¯+E	3ôE
+qEUE
+RªE	ÆE	Š
+E	)ÏE	¶¡E
+áÜE€úE	ýE	ø†E
+¤WE
+¤]E	´ðE
+X®EnEçEÓ©E	ƒE
+LNE	^E
+«E
+ÖE
+öEÃSE	é/EˆE8E#êsE7JTE+á}EùÛE8ÒE
+«E”#E	ìE
+ßšE
+ •E9…E
+E2EV¨E
+•¡E
+âñE	Õ—E	è¾E
+:Ee7E]ãE
+E
+9ÅE
+Ð4Ej^E
+ò’E	½EE
+¬E
+XEËòE! E	ºE]™EgÛE:ôEgËE	ÁE
+RE	„ÏEKdE²E EúEŸýE™EÍ®E÷¿EèËE<åE–ÓE³E)»E7~El[E¸dE‘UE
+ÏSE	÷âE	í+E	ˆpE	Ö¯E
+ò)EMEÕ;E
+ÁqE
+J;E	&EaŒE
+{1EBE	eEÐ”E	õ­E	CíE	a¬E	¦sE
+UlE
+ÚÔE	­.EÎþEÄàE*E ÄEÕÒEÄÛE	ÑâE	ÅE
+ÎYE+E“ýE
+®BE
+ÆE	«qE
+sMEb
+E
+;ÀE
+dTEzüE=#E
+AñE E	ÑPE	M0E¾<EÐ×E
+åE'ÕE
+aFE
+©ðEÂÔE
+ØE±rE
+ØEN7EúÿE
+˜rE	ÄõEèjEÞ+EºE÷(E&ÔEŽñE{vE`ýEµEX&E	¿EùeEæ<E	fE	a-Eò\E
+ E	ÖŸE	$“E	–E
+„—E	¬ÙE	ëÞE
+t6E# E
+¼E	×0EíE	ÖÓE
+,ÎE2Eì˜E	ë$E	õ ENfE
+/oE	¡ÌE	« E
+üÈEpƒEh E8ÌEä÷E
+‚BEsE]VE»±EñáE	z¼Ew1EVÔEÓõEôàE&qEWE¨uEÞ2EEEùèE
+¦EËÑE	™»E
+£ÇEÐE	åqEÉ›E¥®EZE	‹E	ñ7EE
+½_E
+œE†EuDEÊnEjñE
+£’E
+»ªE
+èME€E!"E?WE$E
+	E
+ž1EpE
+¼½E
+ô{EFuE
+J3E&OE	úÕE	ñSE
+‹ØE	R«E
+v>EcE
+E	Ü¨E	 E	ì/E
+`'E
+K®E´¹EyEÑE	ã/E
+˜ÖE	ÅE	ôZEÍE
+¯E
+-QE;E	::E;E	euE¦UEª\E²OEX_EM„E·”Er~EºwE	1WE	âáE
+(
+E!âEõ”EŸ0E	ÙE
+$üE
+”òE
+Ÿ—E		E
+E¶E	<ZEØ¹EïE
+pÑEè°E¾ãEªE`|E	 âEJE	³ÌE0ÇEÁE
+\¹E	ï£E
+íE_DE	ØE	mQE	œ#E
+TyEW_EðE#FEŽ,EÒEÐEXÌE
+” E
+íÇEüvE.ÐEØ+E“¤E_HEµCEhýE;`E
+VžEÂŽE
+k©E^ÑE
+4RE
+»ÏEÁùEö\E
+CE»OE ÞE0bEÓ.E‰£E˜àEºÃE1E
+·÷EÞE	ÀE	ÛE
+³áEß¡E
+{äE‚-EŸrE
+ÈÐE
+¹El€E´?E
+uÄE
+,ÛE
+_&E
+ÑEœ.EßüEºUE
++ìE	™E¾ôEE	-_EèE¹£E	\lE
+¹EE¿žEÛµE-E	-EtÕE	§VEr|EãEÜºE
+NœE‹üEö-E­ÊE	miE
+ÞE+­E¥EŸE©fE™·Eâ¶E
+ýE
+çLE
+V2E	°õEGElSEpVE
+úEzðE¥öEŒE	 )Eã~E
+’?E	?lE	DE©ðE	©öEìUE
+y[E	ˆ]E
+–E
+;oE	UUEàcE
+*õE	h5E
+X±E	ô¿E	­E	CýEzEY?E
+¨›E
+ïÄE	ÃÕE
+§$E
+äþEÙE|òEvõEÞšE
+qqE
+[jE=ºEx„EáEXuE<EÛoEôªE/EîE¥YEªæE
+ ¤E
+ÿE´†E
+åÂE
+ÌÐE		FEù`E	Ü¿E	9E	öÏE
+~öE
+,-E
+¡E
+—ÎEæèE}E	s:E
+æŠE
+o(E—ÕEïEçùEOþE
+·Ea0E
+‹E€EˆNE®ÐE-üEyE
+`E;XE.éEWÜE
+K|E?3E
+D*E·£E	ýÌEÜÒE¶tE	h£E	C¸E	UkEõZE
+„ZE	Ü¢E	ÆëE	>…E
+ÖÙE“E
+W¬E
+ÒhEEžE	«E
+í÷E	‰Eé=E
+5‰E
+¤)E/E¨VEVE
+V0E	¨CE¸E
+ŠÈE	_E
+«iE	ô)E=¤EŒME
+E;Eã\EÕEXEùÄE
+Ÿ¿EvE%¨EÌE	ìTE
+;JEÃóE	F‡E
+€E`ˆE	ÿE@8E	¼ÍE	ñÊE
+éxE
+ÌEAE
+‚¡EIE
+©E°ÍE?E	MEÒE›(E
+¿qE
+4E
+IgEŠ¿E½ÆE	ˆE
+­oEÉJEü"E
+VïE³LE
+tŒEDŒEÃE'·EùŽEE
+£ÜElE†EêäEqE
+Ì(E
+.÷E³EÔ¾E	¼iEc±E
+ŸCE	ëwE]™E
+F_E
+‹E°ÄEöêE¬ËE	JE	•“E	 (E
+qqE	eÒE	ªÎE
+qsE
+DE¼÷EßéEÂ	E#çE	1ElkE	ÞE
+áÙE	©÷E
+f8E
+G¸E
+á:E
+*.EE	W×E	†+E	å
+EÎpE
+uE	ªSE
+p'E	x…E8E	ZpEÃÔE?&EãvE@E
+ÍE	ÖE
+ßáE“_E»ÍE~EúÞE†<E
+n$E
+’“EDE¦EnAE
+½wE]ÍESELE:¤E
+XÑE	ñîE
+A0EE·Eƒ~E
+/tE
+àÌEÿE	P8EÈEÃEqÝE:òE¤êE	ì–E	…»E
+œgE	eÂE
+;aELE_E
+$PEv¾E
+H£E
+/E	0E	©E
+¶ZE–ÑE
+EE
+tŒE	†Es<EDE#ûE'ØE
+¨7E
+_]E	žE~`EšEŒE
+§EM³EöäE?ëEïÆEªðEe$EIE	UøE	ÈEÔ±EßBE
+r¥E	EC.E3ÑEJFE
+³)EsuE	ÙTEóŒE	zÁEY‘EdEà E	‹E	 …EàE…ÚE
+ÂE
+ØEëÄE÷èEäyEƒÅEf¦E
+ÁCE
+/vE*"E³uEJóEiE^E
+ÞÂE	ÉÃE	žE	4FE
+›£E
+©yE	F«EY'EwE	°ôE	¯ýE	úpE
+ÿE †E–„E¬mEÀdE
+ÒE	+`E
+*E
+E	FõEŠE/ÎE#ôEæE‰·E	ÖNE:OE
+%"E‘¿E?›EäjEW¾E
+	nE	ŽE×¤EïˆE	±íE
+‘ºE	¦Eä!E@QE+ÕE	­©ELøE	þdE¢ÄE
+‰vE	¿êE
+½E
+/5E	ª\E
+_+E
+òìE
+€»EÁËEéfE	¨þE¦ÅE	æëEÄME
+ÉDE
+ÝE
+>*E
+$EMRE<°E¸ÌE	Q±EzE4ÏEé…E
+3šESEè}ETÎE
+a_EøEt‰EÍXEnEt¿E*§EÊÿEÉ9E	;6E
+GƒE¼RE	¶E	 òE
+¹êE
+E
+ûEVÚE	¾LE
+OEE¬úEGyEmÁE	ð7E˜®E
+ApE
+¨¢E
+DúEÑÉEOfEæyE
+CE‚ãE¡E
+L¨E	añEè[E
+§4EîUE	®EY³E{ÖE­ÏE
+YÍE	eâE
+e‘E!ÜEïžE›þE—ØE	E½E
+ðIE6jE	Ç&E
+[!EPîE	1âE
+
+E	æ@E
+˜E
+CE		EÉ E=EËcEW=E`>E
+¡EÑE,EkE
+VE	E
+*E	[ÎE	ESE
+óìE
+èÒE	èëE<ûE	ØDE‹ÊE
+ãÅE
+ÄE|E
+c`E
+ó‡E
+!¤E	}øEG@EaÿE	³iEŠ¥E	ˆdE†FE
+ç¦E
+wEq”E<¶E
+éE	92E
+#öEúME	‰NE
+ÊÛE‚­E½uE
+XkE›òE
+â1E
+±5E
+cEO³EÉ˜ElùE
+ž|E
+<+E
+šWEE	†…Ew´E~Ea
+E—»E¯~E€…E9wE?õE
+ÌÂE£„E“³EK¤EÍPE	ÚE	Ë`EfCE	F^E,dE	„øE
+!›E
+9lE
+…EN9E	†E
+ºEE	¶àE/uE>E	ÕíE
+ŽqE
+JEÁEÅ”E¬REzEö-E
+$ÈE"ÂE
+ME
+ÿE	cGE
+ÎhE
+[xE
+•ÖEr|E°WEºqEvÁE	C}EÍßE
+0™E	_BE}E
+ï°E¹éEÍEÅèEžE	òE
+ÙÞE
+~E
+~ÞE	“XEâiE
+uEWéE5ŒE	Þ EÛ¬E
+_Eh®E|EÛíE	w
+EÇøE
+`sE	)YE¸¨EÝ*E
+ç§E	ÌŠE
+„EµÆEÍvE
+aÄE	á%E	À]E	$ßE	‡E¢{E	TyE
+®DE
+<›EX1ENEXE
+a]E
+`kEì¸EœbE
+c!E	ÝÀE	ç’E	z ErFE
+7ôE
+(…E
+ÌE
+Î[E	¢PEh!E
+£'E
+ŽÄE
+”îEHõE	±E†RE£¦E	"2EcÍE
+E¾ùE
+Ç£E
+…ÏEÙE	ÏØE_ßEEôÄEEMºE{LE	¨»Eû_EþEÅE	knE	„ME	1DE	ôjE
+è¶E	èE	xE
+˜éE¨E#xE
+ÖÔE+¬E
+ÞíE
+	E)E	€£E
+þOE‘&EŽüE
+­IE	8õEóþE
+¼EjE
+±E
+E	:¶EÀåE
+"E‚¸E	GtEÇÜE	4ªE
+|E	}äE7ìE	þüE
+àãE	‘tE¯ÚE	—óEÐbEç†E
+‹³E
+â|E	óE
+íÙE
+¶ÍE	}÷E
+‹E
+(\EË:E	Ë½E	ìðE
+ÿÂE	o×E	áêE
+¡RE8E2^E
+ñ¶E
+hôEëEØE
+ñ‰E	­BE	EÛEÁE	ÿØEÓ•E	!šE	ö\E’&E‹ÞE	º„E"©E<$E	¢éE‡¯E	t›E	àNE
+3õEšZE
+í&Eí6E	L\E	à-E
+1E0ZE
+÷|EX7E	‰E›bEèE	ŒYEŽßE[¢EÏREGüEm4E¬E®ãE
+#±E
+w¥EþEèHEÕÂE
+ÔÙE
+äõET=Eª†E•àE@¨E’ËE–%E
+Y¼E¡EdE
+›:E
+—[E	%©E
+ÇE‘zE
+¦´E®ïEÏE	j[E–ãEšEÿVE
+íE;SE%‚E
+»©E
+ŽE	¸ƒE³\E›8E¼çE
+|–EP&E
+y=E	—	E	~µE_EŠÿEgtE	®,E¾E	,E
+	”E×PE@#E	ÃíE	JUEÅ[EöE
+5¹E	EE	–ÁEXE	¶êEøE
+å&E…E	¸zE
+/ÑE	¤àE
+ƒÓE
+ÃÐEë*E
+aäEèE
+R!EîvEÔ‘E
+•9EÊ;E
+~cE8ZE
+C°E3EwgE
+ï´E
+E
+äE
+º¬E	ØwEYðE	ÉcE
+K-E
+=åE	ñEvêE	O}E7´EóCE	'«E
+Û¸E63EÓËEeµEz¦E
+<§E	¨E
+ØÐE	õƒE±E
+„kE
+i«EfïE
+A½EñE	y=Eb#E
+Ç‡E	ˆE
+GÅEM‰E	=³E	ùòE	 |E%uE
+à½EZÊEªÍE
+§¼E
+ÀpE·«E]{Eµ¶EãEòÌE{FEEmEƒ
+Eæ]E
+ŒQE#NEŽNE
+*êE
+gXE	9EÌ¬E	õE	dÁE§bE
+,KE
+"šE	¾E
+†4E
+ª6E
+Ç*E	²=Eç–E³E	®>E
+üƒEeÊE/·E	[¾EÖE	ÏŸE
+žåE	(ŸE–éE
+E®E	YÊEÂE
+›dEÍE
+Š©E.7EJÛE	Ê
+E	±ŽE
+×-E	?JEðÝE_îEìQE	F4E
+·1EqE°E0 E
+óìEX5E
+6E	é|E	ÚQE¨E
+£E
+âSE	>kE
+ÐE
+9œE	\aE¼ EÑrEZ|E6äEk­E"CE
+4ŽEÖ"E„E
+/<E	q5E
+‘ÑE	0E	«eE
+ÓED®EÛE
+ÖE>YEÛŒEw°E2ŠEášE
+eE
+{›E:.E
+u_EgÇE	:ÄE)ƒE
+WÒE
+„“E>xESE	¤rE
+uE	VJE‡ñE
+ŽKE€	EJ€EŽE
+ö1E
+d­EâE	0E
+ñEgœE$~E¥…E¢QEAqEÙðE>5E»EúQE&ÑEEîbE@=E4ÛE
+ü'E	3{E¾4E*îE	gzEƒ²E
+H‹E
+=êE
+½?E‚ËE	 ”E
+EE£E
+tæE	ÆóE	˜E	­1E)EE;‡E¢E	\uE\sE	›*E¬HE	 ¨EÜE(gEwŸE’E.ÿE
+N°E
+cêEßE	gšE·[E	S7EeE	üE	4ïE	jâEraEÏE
+á9E	wE
+yˆE°ÁE
+VKEè‡EßÕE·üE	çÓE
+=KE )E
+JE>dE	»E	9ìECoEyvEµêEúJE	ÅðE
+;aE	„xE	’E	MOE	}E€rE EMEBdE	2ÓE	¥²E
+f›E"E¥E
+Á;E¶(E	úÝEwºE
+EGhE	èšE
+@EE
+0àE
+“EY†EP'Eƒ1E
+tE
+HÑE	¯÷E	v\E%uE	jrE
+ýEô×E	B‰EªNEX¸EØ~E
+ëYEf4E	eiE
+HIE”E
+ÓE
+,cE¿íEÐE
+ì‰E­E»°Eþ9E¼¼E{2EnE
+‰E
+SjE
+MµE	ŠE
+ïEE
+D_Ex©E	}ÐE
+m)E5E
+|E
+ÉÄE£E
+ˆBE	W^E
+‡E¨ùE
+(E
+µ‡Es~E
+®ùENèE,ÊE	FE	—E	¤E	U‚E
+¿…E	8EBLE
+D€EÌ‹E
+.vE®…E
+ç7E	YIE	K!E‹¥E*ÏE
+ÛøEz¢E	´yE	û¦E7"EOÛE
+œE
+»·E
+yE	ý‡E	éE	ÜýE	"`EŠE	§
+E
+ÚHE
+C~E/`E	^ºERzESêE•PE	¬E1E
+ÿ·E
+˜E
+«2Ed¹E
+§E3E	˜¡E	KöE
+ýˆE	nšE"E
+¦¿EáE
+Ë_E5•EòNE
+x¹E
+PE	9gE	›YE5E
+1~E	“E˜EH(E»ïE
++NE
+«±E	MÃE*E`ÿE
+˜mE
+!‡E
+˜E
+œ¯E	íEßÀE
+Ì¬E	ésE	ÓðE	ªïE
+ÙEÕCE
+qE
+2–E
+øÒE
+ÀÚEø„E
+ûœEZE­nEhEÚE
+
+Eƒ­E
+tUE	•WE	ZÅE†YE
+íE
+5œEt~E
+&E¾*E~`E
+à5E	ìAE	šáE	N]E	àE
+­¬E	+E
+ÁÝE)«E
+à×EE	nE
+µSE)©E9E;ÕE½ÛE¥E;¨E
+émE\ÃE¼E,CE
+ajE`.E
+iElDE
+þ­E!E	?sE
+ àEïNE	ƒ€E	#E
+3àEÍìEh²E®E=©ERE	²SEø§E
+Ž€E”ïEüEŒ|E
+¯–E
+˜E	ƒE	ÿhE
+=JE
+kE
+Ñ£EHE	ÞWE	‡5E	Ô.E
+“EÝ»E'$E·œE	,&E
+.*E„=E	BtE
+D6Eã(E
+™'E	8E
+„Eû§E†E	ŽEUE	Ì½E
+=E,›E‡EEì
+EˆÈE:
+E:õE@›EâÃE
+o§E
+™ÁEÐEé’E
+'>E	†	E€éE#¡E	s÷EùÜE
+ÂEç®E
+ÃhE	óEžE
+}XE
+E¢}E
+¾E
+‹²E
+-¹E
+¸òE)OE
+ñ‡EZ€Ey·E
+¥E
+eE	àÉE«eEÜüE‡êEÿ¾Eí¤Eí¼EúêE	Ô®E@¼E&eEsÕE´úE
+pjESE×uE¸ëE`›E	ã›E”¾E
+‚bE	¿‰E{E
+ÀÏE¹EpÙE
+,½EÏ¢EÓE*E
+EŸ§E
+¢³EP?EvlE	ÿUE #Eœ·E
+7UE mExÊE
+4UE
+*mE‰dEoEbE'QE
+"ENfEƒþE
+^E	¿Eœ§EÚIE
+“xE
+aEIE	ÖEº¢E	¢EBE	SEÏ:E
+°E	1ïE
+ƒ{E	NE	AE	&ßE›E
+¹#E§ØE
+_ÝEúZE	$LE	šýEeÔE	{E
+_žEe E	eESÆE
+¾&E”›EÒEú½E"ÏE{+Eô“EjvE
+VE
+–E	2E
+ò8Eš E
+)gE
+9‰E
+ÏiE
+ó{E
+¯ÛE&³E	©EØ¦E8E
+>±E
+nEÔE’`EEE
+*ÚEË%E
+Á£E	ÇŸE%¹E
+¾>E	¥UEŠE]mE,iElE	œ¶E
+ŽVE	b¶E#E
+¹fE
+£@E	¿¶E
+jE	›§E	 ŒE	}ŸE
+ÚE	j"E	E—
+E/Eæ‹E¸NEÕEú5E
+àÄE
+M^EŒ¿EaAEŽ`E
+ÆàE€åE
+J0E
+9YE	ÚE¤IE
+‘E	SE
+!hE‘ÅE
+ó£EBEzËE
+&kE
+ÉÎE
+ÃÌE	²‹E	wÛE
+ÛŸE
+Ì°EÿfEJ}E	#(E	 E	ÍfE%¶E¿ÌE'E|!E
+J4E¬ˆE	Í"E1£E
+Y{E
+«2E$	E	`E
+|çEi§E=éE
+š3E	¸¥E
+{ÀE×E
+ôEúèE
+œ’E
+X¸E‘„E
+E	ÑE	ä[EaE
+y§EºE6úE!ÌEšßE/aE@€EÀÇE‹QE
+€EÐwEUE
+ÍÙE
+7ÉEÓ$E
+D7E
+ÍEy¨E	†nE¸*E¹áEwE
+³XE	‡$En}E{èE	mEØÏE	jþE	òøEÀBE¾±E	¯E
+E
+DE”*E	<˜E
+ÅÎExÉE	† EØèEÛEÈE
+DCEnE»£E(wEóHE
+Ž	E	ÓWE
+ºwE	æEÏaE
+®ßEDÓEØE
+Û<E
+âE—ÆE%¤Eà‡E	k¬E°ÿE
+c¼E
+JEØãE
+È{E	tsE	q%E	ØÖEZEöE
+óëE
+-ôEŸˆE
+( E	ÎE]¯EïE»›E^ÆEOE	‰ÔE
+ùÉE
+u“E
+@EÔâEýõE	0\E³§E	E
+æE	ŠÉE
+ä÷E-¹E
+„EE
+QwE>E¶E
+»©E	ÎÔE	¥¾E³:E
+àûE
+ÚE	ÐÕE	¿ÁE	¶½EþxE
+¢ÝE	hùEÆ’EÀE’âE©™E
+“EE
+ÏîE	Q×E
+1
+E
+šE6«E½IEûE
+âˆEBEÃÉEhnE|EMÝEÖE
+ƒ7E`¸E
+€¬E
+£†E
+÷ÌE	ˆHE
+¥2E­EÎ¸EÐûEr[EÄ!EŠ‰EæõEfÙE	@(EsDE	*zE
+™ÄE	c£E€þE	ˆEãE4FEyâE	ì	E$þE€,E4EîPEžaE
+Ÿ¦E
+ˆEÇÛEåE	ÌE§E†€EfýE
+a“E
+cüE	öBE;vEÚ÷E
+ÑhE	G\E
+ž²E
+±¸E” ERöE	ã¨E„EÉÔEcEúEŸ EREÙ¨EÝE	æUE
+€ÛE
+Ç0E
+ë¶EÿôE	¼òE
+Ù.E
+MËE
+A!E	ºiEÙöEÊ	E
+ÃxE
+í3EqaE
+ŒÎEa8ET1E¨«EO|E	‘lE	¿ÙE
+p„E
+DêEÂîE
+A§EtE
+cúE/AE
+GMEÚ&E	ÊE
+ËïELaE–óE
+ÈEÉ»E
+ÆE	K%E
+œEºE	5ÜEœÂE”ÆE÷ E	ÃEˆEeaE	ÃbE3QErÆE	Ñ„E
+üVE
+.EôÚEÏäEÌkEvEªSE
+RëE
+\*E
+MìE	†ŽE	ˆÊE$aEóêE”ŒEƒ•E
+A‚Eo•E×ÐEåE
+-¨E	á$E2{E
+«bE
+"~E
+‚@E	”E
+8ÂEf´E
+#	EMãE	Í®EÓ˜E!lE	P½EE
+_wE
+æ4E
+N=E	÷¶E	FÔE
+[óE	ÊE	@ÅE	É E	zAE	…¹EIE8ÎE	wËE
+-«E
+‰ÏE
+’AE
+&oE	cE	üEôE	pøE	ú$E	ü%E
+pTEœòE
+ÝtE
+lE	hþE
+RèE‘E
+–¹EsúE§.E	¸E
+—E	VÛEï‹E¥EÄ©E
+LÎE@E	Q£E
+¿ÎE
+ºóE	y$E
+¦fE	b±E	šE
+–EºÆEÈhE”ºEý¼E	ÕE	ÌExPE
+-Eh}EcÀE
+ž”E
+„LE
+‹ÊE	YEð_E	×€E	½àE	ÄEIE	øÁE±ÃE
+ˆŸE
+2ÖEÿE
+E
+%NE
+{ðE	Ø„E	«ðE
+z6Ee¨E)ÒE
+ME
+iÉE¾ßEsE?E
+-ÆE	Û`E
+ôE"®E1€E
+IDE
+ØxEêkE
+ÙtE VE
+ÊºENCE
+#5E
+ŽœEÀ‘EmE	&E*cE	ÚÚElE/#E	ê E˜E
+±óE	à`EO—E
+ÞÛE
+ˆXE–E8ÇE°ØE	'HEÎEÏE
+vœE/E
+
+îE
+»E
+îèE
+vIEÂ*E
+ >E	ì~E.¤EæQE
+Ý!E°E
+eÇE	ZE	˜ƒE­›E5E9E
+­›E“žE	ØYE	¬áE	åÑE	|%E	 EW[ES‘E
+C˜E$E[ËEJE	Š‹EªbE34E%ÒE	&2E“E
+ Eé[E
+ÎßE	)yE	ÊE	ÕE	A4E
+?)E
+AErE	sJEºÔE÷E	Ü~E	›ÅE
+:AE
+®1Eß5E	E	$E¡E	M¸E_HEžE	œ+E
+]šE9E]ŒE	9”E	¦E
+”`E#¬E	ðùEÀmE
+‘OEÌE+µE$ÆE
+,E
+êEnôE'E	F.E	–dEH–E
+ŠyEqÉE
+SµE
+ÒÖE	ªƒEWÓE
+?qE
+6EO	E	ÀhE
+-×E
+>nE ŸE¼ÍE	HE
+Õ8E	BEZzE	U[E	ÓâE
+¸E
+žE	ê,E
+J„EK¤EýòE
+QøE‹LE
+IëE
+R7E
+E	Ô2E	>E
+ûªE	ã¦E	zÅEKE
+¦ùE	|E	\pE
+-cE
+•AE
+\+E<¿EsÇE
+P©E
+ßLE
+7
+E	¬nE4ÑE	¥JE
+AµE
+õ×E^ÃE+úEwçE	EEo–E	0lE	¦nE	{E
+/ãE
+‘lE
+>®EŠ¯E	´PE
+o[E
+ÁÄE
+– E
+¢`E¶E	ê·E“ E	Ò†EE—iE
+9EÀXEãdE	'3E	EõÅE	“2E
+n¾E
+šÕE
+•E
+wlEq‘E	øµE	áAE
+îE“ E	/E	PüE	ß`E
+“E>ŽE	A
+E	ÅUE
+ßQE
+ôWE
+rE•ºE
+o+E	EçE	±­E|E¿E'NE	Å¥E	DÊE
+ÒE	ÃƒE
+ZE	fÛEÇ/ER™E
+VE	ã"EºE
+ùkE	AEð´EE
+1±EœEÚE
+"ÁE¶³E‰E	îEÎE
+wE%íE	)DEÎŽE	°‡EÝ(E6 E)E‚¦E'iE
+E
+ž$E
+òBE	EOE	:E¬E
+š5E
+O(E
+ÓüE
+(„E
+S«EÄÁE	qðERE	O6E	hE~gE
+‚üE	QEÖE	ëáEå„EëßE1Eô E§E
+ù¯E	€E	Ì'E
+g)E
+ÚðE	ˆ°EãºE	´ùE­‡Ee+E	Í‡E
+LE
+ðÕE
+´ŸE
+áAE
+›†E"<E	íÙEÁE­E
+YöE	í1E
+É.E6`E
+	gE8E
+"4E	­E
+·žE	@ÏE
+KÃE	™JE
+„eEâæEdE
+Þ½E	z©E9E
+°E
+<JE	’´E
+ÛEtZE¹AE' EZE¯¡E	áñE
+ìÉEÑE[lEcE	îE¥E	:JE	ŒE
+D*EûnE
+ÿE‡êE‚E	)æE…?E
+Ü>E	Á¡EÊlE
+iE	H®E
+4¨EN{E9|E
+_üE
+X/E
+KOE
+ÙØE¨­E)7EÎ±E
+IùE»4E	¨ŽE
+*wE„èEé%E
+Þ.E	îGEåEáE©¥E	,;E
+ßïEd4E
+lQE	dE	 0EkËE	Ø¤E.EnZEPåEhXEp3EôqE	ÞPE=E	E
+~pE
+2AE
+3$ExbEìE	&™E	E	£«E­âE¡EÔE	9oE	Ñ¬E
+[?E
+CGE
+]E$E	ˆ&E
+·ÐE
+ªrE	1€E
+¬ŠE	@E¥’E§`E	ÙÊEøNE	ÓþEicE
+ú²E
+	ïE	ÉgEðEµÚE	o¤Es›E	ã%E	­¡EÔE'EÀ]E
+¸æEE¿ÛE	#tE‹E	×xE	¤Eô,E
+‚±E	E
+§ýEÃ¹E
+Â¹E
+>³ECEÜ–EknE=E	1E
+7E$òE
+9EEo•E
+¤¥E»EJ`EY%EßE5]E
+q¢EðE
+¡E“­E
+jŠE	áÞE	ß;E	í¶EBE	m›E	-MEDE	iœE
+¦ºE	­aE	¦½E
+ŒÏEtE	ÈtE9ÖE	ŽE‹iE
+ü°E–©Eƒ‹EÔAE
+aE¯ÅEêâE
+¯EB]E	ÝuEp”EõÖE	²âE	ÇmE	:E
+…|E
+ÎšEôE[±E	ÿ+E"E
+fÁErEê›E	NàE²‹E
+¢ÜE„êE	ZE	ZE3E	!/E	ªÛE
+ühE:qE4ûE
+þHE	pEøÛE	;gE	@.E1ìEE
+”E
+ËE	ó\E-#E$(EÏ7EòEyEVaEöE~îE	RÀE	ýE™sE]ÑE
+:£E
+ÐE
+C¼E
+.:EE	€KE:ÀE
+®NE
+Å¦E
+pE
+HýE	¨*ENEÜ©E	ð­E
+'„E	N!E
+‚mE
+û(E
+ŒEÇvE
+âE	‰dE‘E	L!E
+Š$EWmE	1WEè_E
+ý¼Eð‘E
+VdE‡VE	[nEÿÞEØÅEšŒE
+Ž&E
+UE
+™EE
+³E	ÑöE´‰E#™E
+"µE
+bgE_E
+ðE	H€Eª"E
+ÓÀE
+íE
+„E
+Ù[EÛöE
+îúEº„E	niEªêE¢BEéfE	IËE`dE4™E5@E	blE
+©¶E	Ÿ	E	UE	›WE
+gE|çE
+æE	6†EºÚE	OAEÿYE
+]/E
+(ÃE
+
+3E
+,.EE
+c¿E	@¹EŸ­E	2¹E
+;“E E~XE»aE	ÞÉE	­TE”5E	Œ"EBE,ÔE*ßEµrE
+ÔãEá;EæÂE
+>{E
+P§E"¯E	¾+EÇ½E
+S•E
+}E
+E	Ò6EáE	¤ÐE	XÙEÛ8E,NE	í;E	0¶EF¨E	Ò=E
+MÌE6€E
+E
+EjöE	®5EèÊE=E	ïôE¡fE	hE
+ÅEþE
+^E	hE
+wAEx;E	ÅsE
+yE
+uE
+E	þóE	~àEÛ{E
+—EËäE	FþE	{úE²îE¼'E	 Eþ;E"ïE	Î(EïïE
+EãE^ÀE
+A±E	àÁE	qŒE
+#†E
+Œ#E	#¸Ek E¨cE
+V Eï-EÛéE	Ý“E
+8E	ó÷E	jtE¹
+E	[`E	—{E
+ƒ„E
+­³EåµE!ìE¯£E	9E
+ìšEL=E	’—E	eçE‚E
+M¼EÝpE
+÷ÚE
+UxE	ª|E
+%WE	j¹E†E±ùE
+&E	–E	ÄöE	LE
+“®E
+rSEÊ¯E	Õ„E
+ïèE
+ºFEè®EáŠEÍ÷E!8E
+,*E
+È×EøŽE
+øESEÎTE
+ªE'ÚE	IqE	®ªEChE ÜE	r¨E
+oEE
+ÄIE	a9Eà	EtE
+_%E¯ÿEŒgE”IEÿbE	™îE	2¡EÃE	½$E
+7½E	ÇE	5ïEìDEÉ(E
+ÙE’’E
+•ÇE
+‹sE
+BëE	IbEwâE	ÄE	2—EÚEE
+0¬E	ŒžE
+™êE€cE
+$E0E–ßE	jMEÝ‹E!.EpgE	: E¢EåE
+a"E˜E	eÇE
+AE
+‹ŸE
+°ñE	±.E¡E¼:E
+òEIFE³8E	F‡E
+·"E°öE3®E~-EØÎE	ð«E	ý
+E	×(E¿)EgiEMEñ,E6EsEŒjE“½E	X«E>E_E
+DbENE
+ƒCEÝ¡E	:ÿE	õ–E
+ÎE
+WÊE	 ,E	gE5JEôDEvjE	¨}E×9EA¶E
+¬E
+Q«E
+EÑÙEòÖE*bE
+»GE
+„E
+ÄæE	ªµE	mE
+~˜E¦E	(E
+_EmEZ'E
+LE	ïE×äE\¾E
+dE.‹E
+tÚEKE	ÊÄEé“E	ÁEÍLE
+ÿ:E
+ˆ»E
+W,E~®E
+ÄkEEûE	ÝãE;ÞE
+*ËE¾uE¬ÓE
+4 EFEk6E
+—,E
+ÄE	jÚE„µE	ƒE­ÏE
+7gE	¥ÏE
+7žEóE	5EE«E
+¸LE
+v¹E
+èÆEÊ5E	ÜbE	ì¢E	bE
+ÚÆECtEnE
+oüE
+@&E
+‹¥E	ùOE
+ªE
+Z…ExúEˆ±En:EpÞE	(EGñE	ßE
+¡‹E	‡,E.pE
+h»E
+] E
+h…E
+SE
+\DE
+xE	í£E	õ–EêàE	Ï–E	…ÅE	kE	d7E
+ß†E˜`EÚEE$òE
+áEºòEhµE
+˜pE	º©E0ÜE¥µE
+ixE
+é[E
+ÈE
+±ÑE
+9NE	é™E
+—Eó¿E
+PAE
+ŒE
+(‚E	wÝE
+$EvÆE	›øE	îòE	.œE
+JÍE@½EµE
+ñ´E˜E	O-E
+z*E
+05E=·E
+5E
+|üE	ðßE
+H‡E
+/GE
+™E	ØïE	 ¯E	‰îEl†ELéE
+ÄE }E	y2EU	E	‘ôEy°E	E	É3E	ý°E
+¨ÈE
+fE	 ÒE
+öSE	;E
+â¡EÞtE
+ÈE
+¢E	o‰E
+¥ÆE	ï#E[E	•NEo{EL0E	øcE	N#E
+U_E
+¡1E
+ÁE	„–E¼ E
+†÷E	T#E¥ E;E
+OE
+¯¿E
+l‹E
+ª£E	ÏE
+ŽtE
+¦TE3üE	×lE*²E:E	^wE%|E¨ESE	¸2E¿E	oûE
+VERgE	ÐE	LEuŒE$SEÚÉE	óhE	ZEÊoE
+UÔE
+RSE	ºwE
+w»EY E
+mÆE	ÌZE7E	1%E	óIE
+ÖžE	b>E
+¶iEOøE
+&tED›E\E5E
+ÖoE	œTE
+d0E\PE	”ÓE¡E
+qÙEo³E
+wãEÂEÿE
+dÏE±8EŽoE
+4“E	šeE
+¼ÅE‰øE	‘0E
+›E
+üIE\E	, E
+¿Eö“Ed~E
+71E+ÑE7ØE
+gIE	S¢E½TE	_5EQUEeÏE
+!ÒEçE
+™NE2|E
+¡lEjÌE
+&E
+ÕôE	!.E	:E%‰EU'E
+d}E
+B0E
+õE
+ vE	[EµE
+"¦E·`E
+˜wE	.
+E	Ã"E™E±<E^¢E
+£ÄE"TEÐ
+E˜E
+°Ez§E	ZE€EˆüE	GßEïEE
+ÌTE
+ÈäE	4E
+{¾E
+"5E
+9òE
+°¬E˜_EÙ E	vE
+ÁIE
+bcE|E‹E	
+öE
+¦»E.¨E÷E[ªE
+:rEùpEºëEÊkE	"·E)&E	«ÀE†E}E
+ÜÝE	TE E
+MfE
+!÷E
+ªéE
+ÃüE	õ-E
+†ÇEc‚E	Ï!E¬E	°ïE’E£E	îE	]ýE
+jhE
+z9EXE
+|™E=PE
+¡šE¸EÌE
+ªE	D6E&<E
+mÛEø±E~ŒE	b[EwÀEe6E
+u!EE
+dE	ShE
+ýï                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            

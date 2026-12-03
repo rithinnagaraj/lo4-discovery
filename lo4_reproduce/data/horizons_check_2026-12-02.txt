@@ -1,0 +1,14 @@
+JPL Horizons (geocentric, ICRF), retrieved 2 Dec 2026, for comparison with outputs/lo4_recovery_ephemeris_2026-12_2027-05.csv
+Query: https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='2026 LO4'&OBJ_DATA='NO'&MAKE_EPHEM='YES'&EPHEM_TYPE='OBSERVER'&CENTER='500'&START_TIME='2026-12-05'&STOP_TIME='2027-04-05'&STEP_SIZE='60 d'&QUANTITIES='1,9,23,37'
+Solution epoch 2461247.5 TDB; EC .194468759157423 QR .581397319932726 TP 2461356.5283206692 OM 307.9411443766372 W 110.2261846681975 IN 25.09650796798346; H 18.976 G .150
+ Date__(UT)__HR:MN     R.A._____(ICRF)_____DEC    APmag   S-O-T /r  SMAA_3sig SMIA_3sig    Theta
+ 2026-Dec-05 00:00     14 18 17.36 -06 52 34.7   20.698   38.3272 /L      4.492     0.807   63.406
+ 2027-Feb-03 00:00     17 56 41.84 -42 00 59.3   20.900   47.1742 /L      2.900     0.371   28.374
+ 2027-Apr-04 00:00     22 30 13.17 -19 32 33.4   20.977   42.4886 /L      3.760     0.461   63.576
+
+2015 check, topocentric from Cerro Tololo (807), retrieved 2 Dec 2026:
+Query: https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND='2026 LO4'&OBJ_DATA='NO'&MAKE_EPHEM='YES'&EPHEM_TYPE='OBSERVER'&CENTER='807'&TLIST='2457269.491814'&QUANTITIES='1,9,23,36,37'
+ Date__(UT)__HR:MN:SC.fff     R.A._____(ICRF)_____DEC    APmag   S-O-T /r  RA_3sigma DEC_3sigma  SMAA_3sig SMIA_3sig    Theta
+ 2015-Sep-03 23:48:12.730 A   13 41 04.45 -09 40 40.0   20.743   46.0028 /T     48.588    135.394    143.847     0.633  -70.260
+Kit (s10, 400 clones, no GR): nominal RA 205.268739 Dec -9.678221 -> 1.7" from Horizons along the uncertainty line (0.04 sigma), 0.1" across;
+3-sigma semi-axes 145.8" x 0.66" (Horizons 143.8" x 0.63").

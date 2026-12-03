@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below, and cite Sheppard et al. (2026, arXiv:2612.00135) for the discovery of 2026 LO4."
+title: "2026 LO4: independent dynamical analysis, a possible 2015 precovery, and dated predictions"
+authors:
+  - family-names: Nagaraj
+    given-names: Rithin
+  - family-names: Baskaran
+    given-names: Yeshodhara
+  - family-names: Chopra
+    given-names: Paras
+date-released: 2026-12-02
+repository-code: "https://github.com/Lossfunk/lo4-discovery"

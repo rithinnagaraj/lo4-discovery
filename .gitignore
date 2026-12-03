@@ -1,0 +1,10 @@
+# Private outreach material (email drafts, contacts, social posts, attachments): never pushed
+private/
+
+# Local environments and scratch output
+.venv/
+**/.venv/
+lo4_reproduce/work/
+__pycache__/
+*.pyc
+.DS_Store

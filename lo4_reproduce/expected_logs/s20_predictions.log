@@ -1,0 +1,14 @@
+2026-12-05 14:18:17.4 -06:52:35 V 20.7 elong 38.3 morning 3sig 4.5 alt CTIO 8 MK 25
+2026-12-20 14:42:49.7 -20:42:01 V 20.6 elong 43.3 morning 3sig 3.1 alt CTIO 23 MK 27
+2027-01-04 15:32:06.7 -31:43:11 V 20.6 elong 45.9 morning 3sig 2.6 alt CTIO 31 MK 23
+2027-01-19 16:39:02.2 -38:57:25 V 20.8 elong 47.0 morning 3sig 2.7 alt CTIO 34 MK 17
+2027-02-03 17:56:41.8 -42:00:59 V 20.9 elong 47.2 morning 3sig 2.9 alt CTIO 35 MK 12
+2027-02-18 19:15:44.1 -40:58:51 V 21.0 elong 46.8 morning 3sig 3.1 alt CTIO 33 MK 8
+2027-03-05 20:28:24.3 -36:25:31 V 21.0 elong 45.9 morning 3sig 3.3 alt CTIO 31 MK 7
+2027-03-20 21:32:30.0 -29:05:17 V 21.0 elong 44.5 morning 3sig 3.5 alt CTIO 29 MK 8
+2027-04-04 22:30:13.2 -19:32:33 V 21.0 elong 42.5 morning 3sig 3.8 alt CTIO 28 MK 11
+2027-04-19 23:25:43.2 -08:14:06 V 20.9 elong 39.6 morning 3sig 4.1 alt CTIO 26 MK 12
+2027-05-04 00:24:13.5 +04:13:39 V 20.7 elong 35.7 morning 3sig 4.6 alt CTIO 21 MK 14
+2027-05-19 01:32:08.0 +16:37:27 V 20.5 elong 30.6 morning 3sig 5.3 alt CTIO 14 MK 13
+2028: 2028-02-01 elong 33.5 V 20.3 3sig 5.3, 2028-03-02 elong 39.2 V 20.7 3sig 13.0, 2028-04-01 elong 46.7 V 20.7 3sig 34.6, 2028-05-01 elong 55.8 V 20.4 3sig 38.1, 2028-05-31 elong 56.3 V 20.3 3sig 43.1, 2028-06-30 elong 37.6 V 21.5 3sig 65.8
+wrote outputs/lo4_recovery_ephemeris_2026-12_2027-05.csv, lo4_next_window_ephemeris_2028.csv, lo4_preregistered_predictions.csv

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 LO4 claim graph</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* VOICE work: a build report for one research result, read by the people who must sign it off
+   IDEA a compiler's dependency graph for a proof: green compiles, amber rests on a premise still to test, red fails, dashed slate conventions, dotted judgement calls
+   PICTURE the claim graph itself, data to implications in four columns, the selected node's lineage lit in cobalt and its blast radius in red
+   COLOUR white ground, cobalt #1240e0 title strip and selection, status green/amber/red, slate for conventions and judgement calls; night #0a0d18
+   TYPE Space Grotesk 600 + Inter
+   LAYOUT laptop: cobalt strip with title and compile meter; graph left, sticky detail right; tests and findings below. phone: title, meter, stacked layers, detail opens under the tapped layer */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0d12,#e8ebf5);--mut:light-dark(#545b6b,#a0a8bd);--line:light-dark(#d5dae6,#2a3148);--zone:light-dark(#eef2ff,#10162a);--card:light-dark(#fff,#121829);--cob:light-dark(#1240e0,#7d97ff);--strip:light-dark(#1240e0,#14246e);--ok:light-dark(#0a7f53,#45d39c);--okb:light-dark(#e3f5ec,#0e2a21);--wa:light-dark(#a35f00,#f2b24f);--wab:light-dark(#fff2d9,#2c2110);--bad:light-dark(#c42b1c,#ff7466);--badb:light-dark(#fdebe9,#341614);--ax:light-dark(#5a6480,#a9b2ca)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1360px;margin:0 auto}
+.strip{background:var(--strip);color:#fff}
+.strip h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;text-wrap:balance}
+.lede{max-width:66ch;margin:14px 0 22px;font-size:17px;color:#dfe6ff}
+.meter{display:grid;gap:16px}
+.stats{display:flex;flex-wrap:wrap;gap:10px 30px}
+.stat b{display:block;font:600 clamp(28px,3.4vw,40px)/1 "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:#dfe6ff}
+.cells{display:flex;flex-wrap:wrap;gap:6px}
+.cell{flex:1 0 52px;max-width:88px;min-height:40px;border:0;border-radius:6px;color:#0b0d12;font:600 14px/1 "Space Grotesk",sans-serif;cursor:pointer;transition:background-color .4s}
+.cell.s-ok{background:#43d59d}
+.cell.s-wa{background:#ffc15e}
+.cell.s-bad{background:#ff7a6c}
+.cell.sel{outline:2px solid #fff;outline-offset:2px}
+.s-ok{--st:var(--ok);--stb:var(--okb)}
+.s-wa{--st:var(--wa);--stb:var(--wab)}
+.s-bad{--st:var(--bad);--stb:var(--badb)}
+.s-ax{--st:var(--ax);--stb:var(--card)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-bottom:20px;font-size:14px}
+.lg{display:inline-flex;align-items:center;gap:7px}
+.lg i{width:14px;height:14px;border-radius:4px;background:var(--stb);border:1.5px solid var(--st)}
+.lg.s-ax i{border-style:dashed}
+.hint{color:var(--mut)}
+.main{display:grid;gap:24px}
+#side{display:none}
+#graph{position:relative}
+#edges{position:absolute;left:0;top:0;z-index:0;pointer-events:none;overflow:visible}
+#edges .e{fill:none;stroke:var(--mut);stroke-opacity:.16;stroke-width:1}
+#edges .up{stroke:var(--cob);stroke-opacity:.95;stroke-width:1.8}
+#edges .dn{stroke:var(--bad);stroke-opacity:.85;stroke-width:1.5;stroke-dasharray:5 4}
+.layer{position:relative;z-index:1}
+.layer h3{font-size:19px;margin-bottom:8px}
+.layer h3 small{display:block;margin-top:3px;font:400 13px/1.35 Inter,sans-serif;letter-spacing:0;color:var(--mut)}
+.cards{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.card{display:flex;flex-direction:column;gap:3px;width:100%;min-height:44px;padding:8px 10px;text-align:left;font:inherit;font-size:14px;line-height:1.3;color:var(--ink);background:var(--stb,var(--card));border:1.5px solid color-mix(in srgb,var(--st,var(--line)) 50%,transparent);border-radius:8px;cursor:pointer;transition:opacity .25s,background-color .45s,border-color .45s}
+.card.k-convention{border-style:dashed}
+.card.k-judgement{border-style:dotted;border-width:2px}
+.card .id{display:flex;align-items:center;gap:6px;font:600 13px/1.2 "Space Grotesk",sans-serif}
+.card .id::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--st);flex:none}
+.card .id i{font:500 13px/1.2 Inter,sans-serif;font-style:normal;color:var(--mut)}
+.card .id em{margin-left:auto;font:600 13px/1.2 Inter,sans-serif;font-style:normal;color:var(--bad);white-space:nowrap}
+.card.s-bad .tt{text-decoration:line-through;text-decoration-color:var(--bad)}
+.card:hover{border-color:var(--cob)}
+.card.sel,.card:focus-visible{outline:2.5px solid var(--cob);outline-offset:2px}
+#graph.has .card:not(.on){background:color-mix(in srgb,var(--stb,var(--card)) 40%,var(--card));border-color:var(--line)}
+#graph.has .card:not(.on)>span{opacity:.45}
+#panel{position:relative;z-index:2;background:var(--zone);border:1px solid var(--line);border-radius:12px;padding:16px 18px 18px}
+#panel .kind{margin:0;font-size:13px;color:var(--mut)}
+#panel h2{font-size:clamp(22px,2.4vw,26px);margin:6px 0 10px;text-wrap:balance}
+#panel .pid{color:var(--cob)}
+#panel .st{display:flex;align-items:center;gap:8px;font-weight:600}
+#panel .st::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--st);flex:none}
+#panel p{margin:0 0 12px;font-size:15px}
+#panel h4{font-size:15px;margin:16px 0 8px}
+#panel .fx{background:var(--badb);border-radius:8px;padding:8px 10px}
+#panel .conf{color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 11px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 13px/1.25 Inter,sans-serif;text-align:left;cursor:pointer}
+.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--st,var(--cob));flex:none}
+.chip b{font-family:"Space Grotesk",sans-serif}
+.chip:hover{border-color:var(--cob)}
+.btn{min-height:44px;padding:8px 14px;border-radius:8px;border:1.5px solid var(--cob);background:transparent;color:var(--cob);font:600 14px/1.2 Inter,sans-serif;cursor:pointer}
+.btn:hover{background:color-mix(in srgb,var(--cob) 10%,transparent)}
+.btn.on{background:var(--cob);color:var(--bg)}
+.btn:focus-visible,.chip:focus-visible,.cell:focus-visible,.seg button:focus-visible{outline:2.5px solid var(--cob);outline-offset:2px}
+.zone{background:var(--zone)}
+.head2{display:grid;gap:6px 32px;margin-bottom:16px}
+.head2 h2,.two h2{font-size:clamp(26px,3vw,34px)}
+.head2 p{margin:0;color:var(--mut);max-width:70ch}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.route{margin:4px 0 18px;max-width:86ch}
+.route .chip{min-height:34px;vertical-align:middle;margin:2px 0}
+.trow{display:grid;grid-template-columns:40px minmax(0,1fr);gap:8px 18px;padding:16px 0;border-top:1px solid var(--line)}
+.trow>:not(.tid){grid-column:2}
+.tid{font:600 18px/1.2 "Space Grotesk",sans-serif}
+.tmain h3{font-size:18px;margin:0 0 4px;line-height:1.2;letter-spacing:-.01em}
+.tmain p{margin:0 0 8px;font-size:15px;color:var(--mut)}
+.closes{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;color:var(--mut)}
+.closes .chip{min-height:34px}
+.tcost b{display:block;font-size:15px}
+.tcost span{font-size:14px;color:var(--mut)}
+.seg{display:inline-grid;grid-template-columns:repeat(4,auto);justify-self:start;border:1.5px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{min-height:44px;padding:6px 12px;border:0;background:var(--card);color:var(--ink);font:500 14px/1 Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button[data-v="1"][aria-pressed=true]{background:var(--ok);color:var(--bg)}
+.seg button[data-v="2"][aria-pressed=true]{background:var(--bad);color:var(--bg)}
+.seg button[data-v="3"][aria-pressed=true]{background:var(--ax);color:var(--bg)}
+.lg.lg-j i{border-style:dotted;border-width:2px}
+@media(max-width:600px){.seg{grid-template-columns:repeat(2,auto)}.seg button:nth-child(3){border-left:0}.seg button:nth-child(n+3){border-top:1px solid var(--line)}}
+.two{display:grid;gap:36px}
+.fxbox{background:var(--badb);border-radius:10px;padding:16px 18px;margin-top:16px}
+.fxbox h3{font-size:19px;margin:0 0 6px;line-height:1.2}
+.fxbox p{margin:0 0 12px;font-size:15px}
+.two>div>p{color:var(--mut);margin:10px 0 14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;font-weight:600;color:var(--mut)}
+td.lay{white-space:nowrap;font-weight:600;color:var(--cob)}
+td.res{color:var(--wa)}
+.foot{font-size:14px;color:var(--mut);border-top:1px solid var(--line)}
+.foot p{margin:0;max-width:100ch}
+@media(min-width:900px){.meter{grid-template-columns:auto minmax(0,1fr);align-items:end}.head2{grid-template-columns:auto minmax(0,1fr);align-items:end}.trow{grid-template-columns:44px minmax(0,1fr) 190px auto;align-items:start}.trow>:not(.tid){grid-column:auto}.two{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+@media(max-width:1239px){#graph>.layer+.layer,#graph>#panel+.layer{margin-top:28px}#graph>#panel{margin-top:18px}}
+@media(min-width:1240px){.main{grid-template-columns:minmax(0,1fr) 340px}#side{display:block;position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}#graph{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto 1fr;column-gap:30px;row-gap:28px;align-items:start}.layer[data-l=D]{grid-area:1/1/3/2}.layer[data-l=R]{grid-area:1/2/3/3}.layer[data-l=L]{grid-area:1/3/3/4}.layer[data-l=C]{grid-area:1/4/2/5}.layer[data-l=I]{grid-area:2/4/3/5}.cards{grid-template-columns:minmax(0,1fr);gap:7px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mut);font-weight:400}}
+@media(prefers-reduced-motion:reduce){.card,.cell{transition:none}}
+</style>
+</head>
+<body>
+<header class="band strip">
+ <div class="wrap">
+  <h1>2026 LO4 claim graph</h1>
+  <p class="lede">Every claim in the report rests on one 112-day orbit, so recovery is the test that matters most. Three of the open gaps, including the two type errors the graph turns up, close with a few hours of computation. After every test has run, three conventions and two judgement calls remain. Confirmed, not novel: the discovery team recognised the co-orbital state in June, and their paper is accepted by ApJ (Sheppard et al., arXiv:2612.00135); our analysis, public on GitHub on 27 Nov, reached it independently. Archive searches: ZTF was inconclusive. Our DECam search found LO4 in a frame from 3 Sep 2015 on 2 Dec, but Hirosh and Gioele had already reported and measured it, with 2015 May and 2022 frames, on the Minor Planet Mailing List on 28 Nov.</p>
+  <div class="meter"><div class="stats" id="stats"></div><div class="cells" id="cells"></div></div>
+ </div>
+</header>
+<section class="band">
+ <div class="wrap">
+  <div class="legend">
+   <span class="lg s-ok"><i></i>Compiles</span>
+   <span class="lg s-wa"><i></i>Rests on a premise still to test</span>
+   <span class="lg s-bad"><i></i>Falls</span>
+   <span class="lg s-ax"><i></i>Convention: chosen, not tested</span>
+   <span class="lg s-ax lg-j"><i></i>Judgement call: accepted for now</span>
+   <span class="hint">Tap any box to see what it rests on and what breaks if it fails.</span>
+  </div>
+  <div class="main">
+   <div id="graph"></div>
+   <aside id="side"><div id="panel" aria-live="polite"></div></aside>
+  </div>
+ </div>
+</section>
+<section class="band zone" id="tests">
+ <div class="wrap">
+  <div class="head2"><h2>Compile plan</h2><p>Each test settles specific premises. They are listed cheapest first. Mark results as they come in and the graph above updates. Costs and timings are my rough estimates.</p></div>
+  <div class="presets" id="presets" role="group" aria-label="Scenarios"></div>
+  <p id="route" class="route"></p>
+  <div id="tlist"></div>
+ </div>
+</section>
+<section class="band">
+ <div class="wrap two">
+  <div>
+   <h2>Two type errors the graph turns up</h2>
+   <article class="fxbox">
+    <h3>C8 says “every other”, but five were measured</h3>
+    <p>MEGNO was computed for 5 of the 21 previously known Venus co-orbitals. The other 16 are taken to be chaotic because they approach Earth, which is the mechanism I2 then concludes, so C8 and I2 partly lean on each other. The fix is to run the same pipeline on all 21 (T1, a few hours).</p>
+    <button type="button" class="btn" data-go="C8">Show C8 in the graph</button>
+   </article>
+   <article class="fxbox">
+    <h3>I2 can’t tell Earth from eccentricity</h3>
+    <p>At Venus’s distance an orbit’s aphelion, a(1+e), passes Earth’s perihelion exactly when e exceeds about 0.36. So every Earth-approaching Venus co-orbital is also a high-eccentricity one, and this sample cannot separate the two causes. The Atira control 2021 PB2 never reaches Earth’s orbit, yet it is the most chaotic object in the table (⟨Y⟩ = 184), so staying clear of Earth is not enough on its own. The fix: rerun the chaotic comparators with Earth’s mass set to zero (T2). In a simulator that is a real intervention, not a correlation.</p>
+    <button type="button" class="btn" data-go="I2">Show I2 in the graph</button>
+   </article>
+  </div>
+  <div>
+   <h2>Where the review’s fixes landed</h2>
+   <p>Before the report was finished, an independent reviewer agent forced these corrections. All but one were at the step from results to claims. The computed numbers were rarely the problem; what was said about them was.</p>
+   <table class="stack">
+    <thead><tr><th>Draft</th><th>What was wrong</th><th>Layer</th></tr></thead>
+    <tbody>
+     <tr><td data-l="Draft">“First Venus horseshoe”</td><td data-l="Problem">The semi-analytic model showed a compound horseshoe–quasi-satellite</td><td data-l="Layer" class="lay">Result → claim</td></tr>
+     <tr><td data-l="Draft">“Largest”</td><td data-l="Problem">The difference in H is inside the error bar</td><td data-l="Layer" class="lay">Result → claim</td></tr>
+     <tr><td data-l="Draft">Clone e-folding times read as chaos</td><td data-l="Problem">Right numbers, wrong meaning: they were linear shear</td><td data-l="Layer" class="lay">Result → claim</td></tr>
+     <tr><td data-l="Draft">MEGNO from one 10-kyr run</td><td data-l="Problem">One orbit generalised; now 8 orbits and ±30 kyr</td><td data-l="Layer" class="lay">Result → claim</td></tr>
+     <tr><td data-l="Draft">“Captured 20 kyr ago”</td><td data-l="Problem">Contradicted by its own nominal timeline</td><td data-l="Layer" class="lay">Result → claim</td></tr>
+     <tr><td data-l="Draft">“Never approaches Earth”</td><td data-l="Problem">Overclaim; now “aphelion inside Earth’s perihelion”</td><td data-l="Layer" class="lay">Result → claim</td></tr>
+     <tr><td data-l="Draft">An exact episode end</td><td data-l="Problem">More precision than the clones support; now 18 ± 1 kyr</td><td data-l="Layer" class="lay">Result → claim</td></tr>
+     <tr><td data-l="Draft">Episodes “gated” by eccentricity</td><td data-l="Problem">A causal word for a correlation; now “coincide”</td><td data-l="Layer" class="lay">Result → claim</td></tr>
+     <tr><td data-l="Draft">The census as main evidence</td><td data-l="Problem">The screen finds only 14 of 20 known; demoted to support</td><td data-l="Layer" class="lay">Result → claim</td></tr>
+     <tr><td data-l="Draft">Counts of known co-orbitals</td><td data-l="Problem">Inconsistent numbers across the draft</td><td data-l="Layer" class="lay res">Results</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
+</section>
+<footer class="band foot"><div class="wrap"><p>Source: the executive summary “2026 LO4: an Atira co-orbital of Venus”, updated 25 Nov 2026 (code in coorb/, not yet public). The graph structure, the split of C1 into two claims, the test costs and the two type errors are my reading of that report. Novelty re-checked on 30 Nov 2026: Bolin et al., arXiv:2611.09884, the newest paper in the report’s references, is about 2025 SC79 and does not mention LO4, and a web search found no other report.</p></div></footer>
+<script>
+{
+const N=[
+{id:"A1",L:"D",k:"test",t:"One real object, clean astrometry",b:"The 30 observations over 112 days belong to a single object and carry no systematic errors (no mis-linkage). Inflating the covariance 30× covers random error only, and the MPC orbit is fitted to the same 30 observations, so it is not independent evidence on this point. The report calls recovery the decisive test; its reviewer put the chance that C1 and C3 survive a second opposition at about 0.8."},
+{id:"D0",L:"D",t:"30 observations, 112-day arc",d:["A1"],b:"Discovered with DECam on 2026 June 7, followed up from Magellan, LCO and Faulkes, and published in MPEC 2026-U62 on 21 Oct 2026. Orbit condition code 4; last observation 27 Sep 2026."},
+{id:"D1",L:"D",t:"JPL orbit and covariance",d:["D0"],b:"JPL SBDB solution 1 with its full covariance (non-gravitational rows dropped). Every clone starts here."},
+{id:"D2",L:"D",t:"MPC orbit (same observations)",d:["D0"],b:"An independent fit by the Minor Planet Center, but to the same observations. It checks the fitting, not the data."},
+{id:"D4",L:"D",t:"Absolute magnitude H ≈ 19.0",d:["D0"],b:"H = 18.98 ± 0.29 (JPL) and 19.04 (MPC), from high-phase-angle data. The brightest previously known Venus co-orbital, 2001 CK32, has H = 19.23."},
+{id:"A2",L:"D",k:"test",t:"Code does what it says",b:"Every result comes from code that is not yet public. Internal cross-checks (two integrators, a semi-analytic model, an adversarial reviewer) shrink this risk without removing it. The review did catch one results-level error: inconsistent counts of known co-orbitals."},
+{id:"A3",L:"D",k:"test",t:"Physics model is adequate",b:"Sun plus 8 planets with the Earth–Moon barycentre, point masses, solar GR. Yarkovsky drift is only bracketed (±4×10⁻⁴ au/Myr) in the long runs. The Earth–Moon split should matter little because LO4 stays more than 0.25 au from Earth."},
+{id:"D3",L:"D",t:"Published census: 21 Venus co-orbitals",b:"20 listed by Carruba et al. (2025) and Pan & Gallardo (2025), plus 2025 TV10 (Carruba et al. 2026). All have aphelion Q ≥ 0.988 au, and only 2020 SB has e < 0.38. Sheppard et al. (2022) found none in 624 deg² of DECam twilight data."},
+{id:"D5",L:"D",t:"Novelty searches",b:"Searches on 21 and 25 Nov 2026 (about 75 in the second round) across arXiv, journals, X, Reddit, Bluesky, Mastodon, public MPML posts, forums and news, plus a separate reviewer agent. The MPML member archive was blocked. Re-checked 30 Nov 2026: the newest paper in the report’s references (Bolin et al., arXiv:2611.09884) is about 2025 SC79 and does not mention LO4, and no other report turned up. Searches cannot see unpublished work: Sheppard et al. (arXiv:2612.00135, accepted by ApJ) appeared on 30 Nov 2026, was found on 2 Dec, and the authors had known of the co-orbital state since June."},
+{id:"R1",L:"R",t:"100/100 clones librate about Venus",d:["D1","A2","A3"],b:"The semimajor axis oscillates between 0.7210 and 0.7257 au around Venus’s over ±3 kyr in all 100 JPL-covariance clones (MERCURIUS, dt 0.005 yr)."},
+{id:"R2",L:"R",t:"Same state under stress tests",d:["D1","D2","A2","A3"],b:"100/100 clones at 10× and 30× the covariance; the MPC orbit gives the same state; Venus-plane frame Δφ ≤ 0.72°; IAS15 against MERCURIUS Δφ ≤ 0.014°; time steps of 0.002 and 0.005 yr agree."},
+{id:"R3",L:"R",t:"Semi-analytic model agrees",d:["D1","A2"],b:"Averaged 1:1 disturbing function: a quasi-satellite well at −1°, a barrier at +21°, tadpole wells at ±62°. The trajectory turns at about +19° and +25° and follows its energy level through φ = 180°, the compound horseshoe–quasi-satellite topology. A pure-horseshoe reading was rejected."},
+{id:"R4",L:"R",t:"Classifier recovers known co-orbitals",d:["D3","A2","A3"],b:"All 11 known co-orbitals of Earth, Venus and Mars get their published states. Of the 20 known Venus co-orbitals tested, 14 are flagged at t = 0 and 18 within ±3 kyr."},
+{id:"R5",L:"R",t:"Aphelion 0.862 au, e = 0.19",d:["D1"],b:"The aphelion sits 0.12 au inside Earth’s perihelion (0.983 au). The lowest eccentricity among previously known Venus co-orbitals was 0.362."},
+{id:"R11",L:"R",t:"Closest approaches to Venus and Earth",d:["D1","A2","A3"],b:"Over the next 800 yr, Venus comes no closer than 0.034 au (about 5 Hill radii) and Earth never within 0.25 au. Venus approaches of 0.04–0.09 au fall in 2036–2043."},
+{id:"R6",L:"R",t:"±50 kyr: exit at 18 ± 1 kyr",d:["D1","A2","A3"],b:"All 48 clones leave the co-orbital state 18 ± 1 kyr from now. The maximum aphelion over the run is 0.954 au."},
+{id:"R7",L:"R",t:"±1 Myr ensemble, 32 + 32 clones",d:["D1","A2","A3"],b:"Co-orbital fraction ≤ 0.19 from −180 to −25 kyr; onset between −25 and −2.75 kyr. Duty cycle 58% ahead and 32% behind (±~10%). Clones exit as e rises to ≈ 0.3 and return at +85–105 kyr as e falls to ≈ 0.17. The first aphelion beyond 0.983 au comes at +200 kyr (−252 kyr backwards); 0 of 32 before then, under 9% at 95% confidence."},
+{id:"R8",L:"R",t:"Yarkovsky drift bracketed",d:["D1","A2","A3"],b:"With ±4×10⁻⁴ au/Myr of drift (16 clones each, 1 Myr): exit still at ~18 kyr, return at ~100 kyr, duty cycle 52% and 58%, first Earth-crossing clone at ≥ 218 kyr."},
+{id:"R9",L:"R",t:"MEGNO: LO4 regular, 5 others chaotic",d:["D1","D3","A2","A3"],b:"At 10 kyr, ⟨Y⟩ = 2.00–2.16 for the nominal and 7 clones (2 means regular); the nominal stays ≈ 2.0 to +24 kyr, then 2.6 at +30 kyr and 6.1 at −30 kyr. Comparators (⟨Y⟩ and Lyapunov time): 2001 CK32 47 and 219 yr, Zoozve 151 and 66 yr, 2020 SB 41 and 223 yr, 2020 CL1 98 and 100 yr, 2024 AF6 37 and 302 yr; the Atira control 2021 PB2 184 and 60 yr."},
+{id:"R10",L:"R",t:"Controls behave as expected",d:["D1","D3","A2","A3"],b:"The nearby Atiras 2021 PB2 (a = 0.7175 au) and 2025 LP (a = 0.7437 au) circulate, and 2025 LP becomes Earth-crossing within 50 kyr. Known Venus co-orbitals decorrelate within 1–2 kyr, while LO4’s clones stay within 1–2°."},
+{id:"L2",L:"L",k:"test",t:"Classifier rejects near-misses",b:"The negative controls sit 0.006 and 0.020 au from Venus’s semimajor axis. No circulating object within 0.002 au was tested, so the false-positive rate right at the boundary is unknown. The semi-analytic check makes a false positive for LO4 itself unlikely."},
+{id:"L1",L:"L",k:"convention",t:"Where the H-QS label boundary sits",b:"The turning points lie within ±4° of the barrier, and borderline windows can flip between H-QS, horseshoe and compound labels. Where to draw that line is a naming convention, not something a measurement settles. The co-orbital/circulating split does not depend on it."},
+{id:"L10",L:"L",k:"judgement",t:"The published census is complete",d:["D3"],b:"“First known” rests on the literature: no other known Venus co-orbital is an Atira. The AI’s own screen recovers only 14 of 20 at t = 0, so it supports the census but cannot replace it."},
+{id:"L11",L:"L",k:"judgement",t:"Nobody reported it first",d:["D5"],b:"Absence of evidence after many searches, with the MPML member archive unchecked. Scoop risk is high: the discovery team includes a Venus co-orbital theorist. This judgment weakens with time, and failing it removes priority, not truth. Failed. The discovery team recognised the co-orbital state within days of discovering LO4 in June 2026, and their paper reporting it (Sheppard et al., arXiv:2612.00135, posted 30 Nov) is accepted by The Astrophysical Journal. Our 27 Nov analysis is an independent confirmation, not a new finding."},
+{id:"L8",L:"L",k:"test",t:"H good to about ±0.5 mag",b:"H comes from high-phase-angle photometry, so the true error is probably ≥ 0.5 mag, while LO4 and 2001 CK32 differ by 0.25. The size, D ≈ 0.4–0.9 km, assumes an albedo of 0.05–0.25. ZTF stacks that should have shown LO4 at a signal-to-noise near 6 show nothing; if the orbit is right, LO4 is at least about 0.2 mag fainter than predicted."},
+{id:"L3",L:"L",k:"convention",t:"Clone ensembles stand in for the future",b:"Clone phases decorrelate after about 18 kyr, so everything past that is ensemble statistics from 32 clones per direction, not a prediction. Standard practice in the field, but still a modelling choice."},
+{id:"L4",L:"L",k:"test",t:"The 58% vs 32% asymmetry is real",b:"The future duty cycle is 58% and the past 32%, each ±~10% from 32 clones. The report calls the asymmetry unexplained; it could be noise or physics."},
+{id:"L5",L:"L",k:"test",t:"Episodes follow a secular cycle",b:"Episodes coincide with eccentricity minima on an ~80–125 kyr cycle that is not yet tied to a secular frequency. The ω (ZLK) behaviour that Carruba et al. (2026) predict for low-e Venus co-orbitals is untested here. Sheppard et al. (2026) find ω librating about 180° (amplitude under 90°) from −200 to +100 kyr, a Kozai–Lidov signature, and the same episode timing as R6 (start ≈ 4 kyr ago, end ≈ 17 kyr ahead)."},
+{id:"L12",L:"L",k:"convention",t:"MEGNO ≈ 2 means regular",b:"MEGNO is a finite-time chaos indicator: ⟨Y⟩ tends to 2 for regular orbits. “No detectable chaos” holds only over the 10–30 kyr that were integrated."},
+{id:"L6",L:"L",k:"test",flag:1,t:"The other 16 are chaotic too",d:["R9"],b:"C8 says LO4 is regular “unlike every other known Venus co-orbital”, but this report computed MEGNO for 5 of the 21. The other 16 are taken to be chaotic because they approach Earth, which is the mechanism I2 then concludes. (Some may be measured in the literature; the report does not cite it.)"},
+{id:"L7",L:"L",k:"test",flag:1,t:"Earth, not eccentricity, drives the chaos",b:"Among Venus co-orbitals (a ≈ 0.723 au), reaching Earth’s perihelion and having e above about 0.36 are the same thing, so this sample cannot separate Earth encounters from high eccentricity. The Atira control 2021 PB2 never reaches Earth’s orbit yet is the most chaotic object in the table (⟨Y⟩ = 184)."},
+{id:"L9",L:"L",k:"test",t:"LO4 is typical (n = 1)",b:"One find at 40–50° elongation fits Carruba et al.’s observing-bias argument, but a single object cannot show that a hidden population exists in numbers."},
+{id:"C1a",L:"C",conf:"High",t:"Currently a co-orbital of Venus",d:["R1","R2","R3","R4","L2"],b:"The first half of the report’s C1. The semimajor axis librates about Venus’s in every clone and every stress test, and an independent semi-analytic model agrees."},
+{id:"C1b",L:"C",conf:"Moderate",t:"Compound horseshoe–quasi-satellite state",d:["C1a","R3","L1"],b:"The second half of C1: the specific state is the compound type known for 3753 Cruithne (Earth) and 2001 CK32 (Venus). The label is marginal because the turning points sit within ±4° of the barrier."},
+{id:"C2",L:"C",conf:"High (one-opposition arc)",t:"Robust to orbit uncertainty and method",d:["R2"],b:"100/100 clones at 1×, 10× and 30× the covariance, with a second orbit, a second frame and a second integrator. Robust to random error in the orbit, not to a wrong orbit: it still rests on A1."},
+{id:"C3",L:"C",conf:"High",t:"First known Venus co-orbital that is an Atira",d:["C1a","R5","D3","L10","L11"],b:"Aphelion 0.862 au lies inside Earth’s perihelion (0.983 au), while every previously reported Venus co-orbital has Q ≥ 0.988 au. Its eccentricity, 0.19, is about half the previous minimum."},
+{id:"C4",L:"C",conf:"Moderate",t:"As bright as the brightest known",d:["D4","L8"],b:"H = 18.98 ± 0.29 against 19.23 for 2001 CK32; D ≈ 0.4–0.9 km."},
+{id:"C5",L:"C",conf:"High to 50 kyr, moderate beyond",t:"Stays inside Earth’s orbit ≥ 200 kyr",d:["R6","R7","R8","R11","L3"],b:"Over ±50 kyr the maximum aphelion is 0.954 au. In the ±1 Myr runs the first clone to reach Earth’s perihelion does so at +200 kyr; none of 32 before then, and 14 of 32 never in 1 Myr."},
+{id:"C6",L:"C",conf:"Moderate to high",t:"Began 3–25 kyr ago, ends in 18 ± 1 kyr",d:["R6","R7","L3"],b:"Backward clones were mostly circulating from −180 to −25 kyr, with onset between −25 and −2.75 kyr. All 48 clones in the ±50 kyr run exit at 18 ± 1 kyr."},
+{id:"C7",L:"C",conf:"Moderate (one cycle; chaotic beyond ~20 kyr)",t:"Co-orbital about half the next Myr",d:["R7","R8","L3","L4","L5"],b:"Duty cycle 58% ahead, 32% behind. Clones leave as e rises to ≈ 0.3 and return at +85–105 kyr as e falls to ≈ 0.17, one coherent cycle that survives Yarkovsky drift."},
+{id:"C8",L:"C",conf:"High (≤ 24 kyr)",flag:1,t:"Regular, unlike every other known one",d:["C1a","R9","R10","L6","L12"],fx:"Scope: “unlike every other” covers 21 objects, and 5 were measured. See L6. Narrowed in the 2 Dec 2026 summary.",b:"MEGNO ⟨Y⟩ = 2.00–2.16 for LO4 over 10 kyr (regular), against 37–151 for five Earth-approaching Venus co-orbitals with Lyapunov times of 66–302 yr."},
+{id:"I1",L:"I",t:"First of the predicted hidden population",d:["C3","L9"],b:"Carruba et al. (2025) argued that low-eccentricity Venus co-orbitals exist but hide at small solar elongations. LO4, found by a deep twilight survey at 40–50°, would be the first, about 0.17 in e below the previous minimum."},
+{id:"I3",L:"I",t:"Some stay clear of Earth ≳ 100 kyr",d:["C1a","C5"],b:"Every previously known Venus co-orbital could reach Earth on kyr timescales. LO4 stays decoupled for ≳ 10⁵ yr. With n = 1, how common that is remains unknown."},
+{id:"I2",L:"I",flag:1,t:"Earth encounters cause their chaos",d:["C8","C5","L7"],fx:"Confound: among Venus co-orbitals, reaching Earth and e > 0.36 are the same thing. See L7. Weakened in the 2 Dec 2026 summary.",b:"The report’s own word is “suggests”: Earth encounters, not Venus, cause the chaos and short lifetimes of known Venus co-orbitals, consistent with de la Fuente Marcos (2013)."}
+];
+const T=[
+{id:"T1",t:"MEGNO for the other 16 Venus co-orbitals",cost:"Hours of compute",when:"Today",x:["L6"],b:"The same pipeline as R9. Turns “unlike every other” from an inference into a measurement."},
+{id:"T2",t:"Counterfactual run with Earth massless",cost:"Hours of compute",when:"Today",x:["L7"],b:"Rerun the five chaotic comparators with Earth’s mass set to zero. If ⟨Y⟩ falls toward 2, Earth encounters cause the chaos; if not, I2 is wrong. It also removes Earth’s secular pull, so read the result with care."},
+{id:"T3",t:"Close-in negative control",cost:"Hours of compute",when:"Today",x:["L2"],b:"Synthetic circulating orbits within 0.002 au of Venus’s semimajor axis, run through the classifier."},
+{id:"T4",t:"More clones, with ω tracked over 1 Myr",cost:"1–3 days of compute",when:"This week",x:["L4","L5"],b:"A few hundred clones per direction would show whether the 58% vs 32% asymmetry is noise, and recording ω tests the ZLK prediction."},
+{id:"T5a",done:3,t:"ZTF precovery (done)",cost:"Done, 1 Dec 2026",when:"Inconclusive",x:["A1","L8"],b:"Frames from 12 nights stacked along LO4’s predicted motion. The best stacks reach r ≈ 20.35 against a predicted r ≈ 20.2, and JPL’s 3σ ellipses (about 9″ × 0.5″ in December 2024) are empty. A miss cannot tell a wrong orbit (A1) from an asteroid a little fainter than predicted (L8): the Duhem–Quine problem in a single test."},
+{id:"T5b",done:1,t:"DECam precovery (done; confirmed by others)",cost:"Done, 2 Dec 2026",when:"Confirms",x:["A1","L8"],b:"Our search found LO4 independently in the DECam frame of 3 Sep 2015: a trailed source 0.37″ from the orbit’s line and 1.1σ along it, with the predicted trail, and nothing that bright in Legacy Survey DR10. Others had reported it first: on 28 Nov Hirosh posted it to the Minor Planet Mailing List with four frames from 2015 May 18, and Gioele measured those and three 2022 frames (8 positions, fit rms 0.08″ with the 30 MPC observations). Our position agrees with Gioele’s to 0.02″. Our search missed the May 2015 frames and wrongly put LO4 off the detectors in 2022."},
+{id:"T5c",done:3,t:"Second 2015 frame (pre-registered; void)",cost:"Done, 2 Dec 2026",when:"Void: spot off the camera",x:["A1","L8"],b:"Predicted before seeing the frame: if the 3 Sep 2015 source is LO4, the frame taken 12.6 minutes later (4 Sep 00:00:50 UTC) shows it at RA 205.28067°, Dec −9.68680° (±0.4″), trailed 2.47″ toward position angle 49° (east of north), and its earlier spot is empty. Result: both spots fell 3.5–4′ beyond the edge of the camera’s sensors (LO4 sat 1° from the frame’s centre). The test neither confirms nor refutes."},
+{id:"T5d",done:1,t:"Refit after recovery (pre-registered)",cost:"Free once recovery data exist",when:"After recovery, early 2027",x:["A1","L8"],b:"Predicted 2 Dec 2026: an orbit refitted with recovery data through early 2027 will place LO4 on 3 Sep 2015 23:48:12 UTC (seen from Cerro Tololo) within 25″ of RA 205.27402°, Dec −9.69241°. Recovery should shrink that position’s along-track error from 49″ to about 7–13″ (1σ). If the refit lands more than 3σ away, the candidate is not LO4. Taken alone, an unrelated object would pass about 18% of the time, so this adds to the trail evidence rather than replacing it. Settled early by others: the 2015 May 18 frames alone predict the September position to 0.8″, and the 8-position archival fit has rms 0.08″ (Minor Planet Mailing List, 28 Nov)."},
+{id:"T6",t:"Recovery, Dec 2026 to Apr 2027",cost:"Hours of twilight telescope time",when:"By April 2027",x:["A1"],b:"Morning twilight (the first summary said evening; corrected 2 Dec 2026), 36–47° from the Sun, V ≈ 20.6–21.0, 3σ position error ≤ 5″; best from Chile after late December. The report’s decisive test: with the longer arc every clone should stay in the same state, with reversals at φ ≈ +17–25°."},
+{id:"T7",t:"Release the code; an outside group re-runs it",cost:"Weeks of someone else’s time",when:"After release",x:["A2","A3"],b:"A different N-body setup (a separate Moon, more perturbers) reproducing R1 to R11."},
+{id:"T8",t:"Photometry and colours on an 8-m telescope",cost:"About one night",when:"Months (proposal cycle)",x:["L8"],b:"Photometry at several phase angles tightens H; colours test a main-belt origin against an inner-planet source."},
+{id:"T9",t:"More low-e Venus co-orbitals in twilight surveys",cost:"Years of survey time",when:"Years",x:["L9"],b:"The report predicts Atira Venus co-orbitals with e ≈ 0.15–0.30 and H ≈ 19–22 from DECam, the Rubin twilight micro-survey or a Venus-trailing telescope."},
+{id:"T10",t:"Venus approaches, 2036–2043",cost:"Waiting",when:"A decade",x:["A1"],b:"Approaches of 0.04–0.09 au, never inside the Hill sphere. Redundant once recovery succeeds."}
+];
+const LAY=[["D","Data and foundations","What was observed, and what everything downstream takes on trust"],["R","Results","What the code computed"],["L","Bridging premises","What it takes to get from a result to a claim"],["C","Claims","The report’s C1 to C8, with C1 split in two"],["I","Implications","What it would mean for the field"]];
+const PR=[["today","Today: nothing run",{},[],"C3"],["compute","Compute checks pass",{T1:1,T2:1,T3:1,T4:1},[],"C8"],["near","All near-term tests pass",{T1:1,T2:1,T3:1,T4:1,T6:1,T7:1,T8:1},[],"C1a"],["scoop","Near-term pass, but scooped",{T1:1,T2:1,T3:1,T4:1,T6:1,T7:1,T8:1},["L11"],"L11"],["mislink","Recovery finds a mis-linked orbit",{T6:2},[],"A1"]];
+const M={},KIDS={};
+N.forEach(n=>{n.d=n.d||[];M[n.id]=n;KIDS[n.id]=[]});
+N.forEach(n=>n.d.forEach(p=>KIDS[p].push(n.id)));
+const walk=(id,f,acc)=>{f(id).forEach(x=>{if(!acc.has(x)){acc.add(x);walk(x,f,acc)}});return acc};
+const ANC={},DESC={};
+N.forEach(n=>{ANC[n.id]=walk(n.id,i=>M[i].d,new Set());DESC[n.id]=walk(n.id,i=>KIDS[i],new Set())});
+const CL=N.filter(n=>n.L==="C"||n.L==="I").map(n=>n.id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const WIDE=matchMedia("(min-width:1240px)");
+const RM=matchMedia("(prefers-reduced-motion: reduce)");
+const BH=()=>RM.matches?"auto":"smooth";
+const G=document.getElementById("graph"),P=document.getElementById("panel");
+const pl=k=>k===1?"premise":"premises";
+const isAx=id=>M[id].k==="convention"||M[id].k==="judgement";
+const cnt=(k,one,many)=>k+" "+(k===1?one:many);
+let sel="C3",ts={},manual=new Set(),preset="today",S=null;
+T.forEach(t=>{ts[t.id]=t.done||0});
+
+G.innerHTML='<svg id="edges" aria-hidden="true"></svg>'+LAY.map(([l,h,s])=>'<section class="layer" data-l="'+l+'"><h3>'+h+"<small>"+s+'</small></h3><div class="cards">'+N.filter(n=>n.L===l).map(n=>'<button type="button" class="card" id="n-'+n.id+'" data-id="'+n.id+'"><span class="id">'+n.id+"<i></i>"+(n.flag?"<em>type error</em>":"")+'</span><span class="tt">'+esc(n.t)+"</span></button>").join("")+"</div></section>").join("");
+document.getElementById("presets").innerHTML=PR.map(r=>'<button type="button" class="btn" data-p="'+r[0]+'">'+r[1]+"</button>").join("");
+document.getElementById("tlist").innerHTML=T.map(t=>{const touch=CL.filter(c=>t.x.some(a=>ANC[c].has(a))).length;return '<div class="trow" id="row-'+t.id+'" data-t="'+t.id+'"><div class="tid">'+t.id+'</div><div class="tmain"><h3>'+esc(t.t)+"</h3><p>"+esc(t.b)+'</p><div class="closes">Closes '+t.x.map(a=>'<button type="button" class="chip" data-id="'+a+'"><b>'+a+"</b></button>").join("")+"<span>("+touch+" of "+CL.length+" claims rest on "+(t.x.length>1?"them":"it")+')</span></div></div><div class="tcost"><b>'+esc(t.cost)+"</b><span>"+esc(t.when)+'</span></div><div class="seg" role="group" aria-label="Result of '+t.id+'">'+["Not run","Confirms","Refutes","Inconclusive"].map((l,i)=>'<button type="button" data-v="'+i+'">'+l+"</button>").join("")+"</div></div>"}).join("");
+
+function calc(){
+ const fail=new Set(manual),disc=new Set();
+ T.forEach(t=>{if(ts[t.id]===2)t.x.forEach(a=>fail.add(a))});
+ T.forEach(t=>{if(ts[t.id]===1)t.x.forEach(a=>{if(!fail.has(a))disc.add(a)})});
+ const st={};
+ N.forEach(n=>{
+  const all=[...ANC[n.id],n.id];
+  const f=all.filter(a=>fail.has(a));
+  const open=all.filter(a=>M[a].k==="test"&&!disc.has(a)&&!fail.has(a));
+  const ax=all.filter(a=>isAx(a)&&!fail.has(a));
+  let s=f.length?"bad":open.length?"wa":"ok";
+  if(s==="ok"&&isAx(n.id))s="ax";
+  st[n.id]={s,f,open,ax};
+ });
+ return {st,fail,disc};
+}
+const own=id=>S.fail.has(id)?"bad":isAx(id)?"ax":M[id].k==="test"?(S.disc.has(id)?"ok":"wa"):S.st[id].s;
+const tag=id=>!M[id].k?"":S.fail.has(id)?"failed":M[id].k==="convention"?"convention":M[id].k==="judgement"?"judgement call":S.disc.has(id)?"verified":"to test";
+const chip=(id,asA)=>'<button type="button" class="chip s-'+(asA?own(id):S.st[id].s)+'" data-id="'+id+'"><b>'+id+"</b> "+esc(M[id].t)+"</button>";
+const stat=(b,s)=>'<div class="stat"><b>'+b+"</b><span>"+s+"</span></div>";
+
+function meter(){
+ const c={ok:0,wa:0,bad:0};
+ CL.forEach(id=>{c[S.st[id].s]++});
+ const open=N.filter(n=>n.k==="test"&&!S.disc.has(n.id)&&!S.fail.has(n.id)).length;
+ const nc=N.filter(n=>n.k==="convention"&&!S.fail.has(n.id)).length, nj=N.filter(n=>n.k==="judgement"&&!S.fail.has(n.id)).length;
+ document.getElementById("stats").innerHTML=stat(c.ok+"/"+CL.length,"claims compile")+stat(open,"to test")+stat(nc,nc===1?"convention":"conventions")+stat(nj,nj===1?"judgement call":"judgement calls")+(c.bad?stat(c.bad,c.bad===1?"claim falls":"claims fall"):"");
+ document.getElementById("cells").innerHTML=CL.map(id=>'<button type="button" class="cell s-'+S.st[id].s+(id===sel?" sel":"")+'" data-id="'+id+'" aria-label="'+id+": "+esc(M[id].t)+'">'+id+"</button>").join("");
+}
+
+function panel(){
+ const n=M[sel],X=S.st[sel];
+ const role=n.L==="L"?"Bridging premise":"Foundation premise";
+ const kind=n.k?role+": "+{test:"to test",convention:"a convention, chosen rather than tested",judgement:"a judgement call, testable in principle but accepted for now"}[n.k]:{D:"Data",R:"Result",L:"Bridging premise",C:"Claim",I:"Implication"}[n.L];
+ let st,cls=X.s;
+ const others=n.k==="test"?X.open.filter(a=>a!==sel).length:0;
+ if(n.k&&S.fail.has(sel)){st=manual.has(sel)?"Fails (supposed)":"Fails: refuted by a test";cls="bad"}
+ else if(X.s==="bad")st="Falls, because "+X.f.join(", ")+" failed";
+ else if(n.k==="test"&&S.disc.has(sel))st="Verified by "+T.filter(t=>ts[t.id]===1&&t.x.includes(sel)).map(t=>t.id).join(", ")+(others?", but it still rests on "+cnt(others,"premise","premises")+" to test":"");
+ else if(n.k==="test")st="To test: not run yet"+(others?", and it rests on "+others+" more":"");
+ else if(X.s==="wa")st="Blocked by "+cnt(X.open.length,"premise","premises")+" still to test";
+ else if(n.k==="convention")st="Convention: agreed, not tested";
+ else if(n.k==="judgement")st="Judgement call: accepted for now";
+ else{const c1=X.ax.filter(a=>M[a].k==="convention").length,c2=X.ax.length-c1;st=X.ax.length?"Compiles, given "+[c1?cnt(c1,"convention","conventions"):"",c2?cnt(c2,"judgement call","judgement calls"):""].filter(Boolean).join(" and "):"Compiles with nothing taken on trust"}
+ const rank={bad:0,wa:1,ok:2,ax:3};
+ const A=[...ANC[sel]].filter(a=>M[a].k).sort((a,b)=>rank[own(a)]-rank[own(b)]||a.localeCompare(b));
+ const down=[...DESC[sel]].filter(x=>CL.includes(x));
+ const by=T.filter(t=>t.x.includes(sel));
+ let h='<p class="kind">'+kind+'</p><h2><span class="pid">'+sel+"</span> "+esc(n.t)+'</h2><p class="st s-'+cls+'">'+st+"</p>";
+ if(n.fx)h+='<p class="fx"><b>Type error.</b> '+esc(n.fx)+"</p>";
+ h+="<p>"+esc(n.b)+"</p>";
+ if(n.conf)h+='<p class="conf">Report’s confidence: <b>'+esc(n.conf)+"</b></p>";
+ if(A.length)h+="<h4>Rests on "+cnt(A.length,"premise","premises")+'</h4><div class="chips">'+A.map(a=>chip(a,1)).join("")+"</div>";
+ if(n.d.length)h+='<h4>Uses directly</h4><div class="chips">'+n.d.map(d=>chip(d,M[d].k)).join("")+"</div>";
+ if(by.length)h+='<h4>Settled by</h4><div class="chips">'+by.map(t=>'<button type="button" class="chip" data-row="'+t.id+'"><b>'+t.id+"</b> "+esc(t.t)+"</button>").join("")+"</div>";
+ h+="<h4>If this fails</h4><p>"+(down.length?down.length+" of "+CL.length+(down.length===1?" claim falls with it.":" claims fall with it."):"No claim depends on it.")+"</p>"+(down.length?'<div class="chips">'+down.map(d=>chip(d)).join("")+"</div>":"");
+ if(n.k){const t=T.find(t=>ts[t.id]===2&&t.x.includes(sel));h+=t?"<p>Refuted by "+t.id+". Set that test back to Not run to restore it.</p>":'<p style="margin-top:14px"><button type="button" class="btn'+(manual.has(sel)?" on":"")+'" id="sup">'+(manual.has(sel)?"Restore "+sel:"Suppose "+sel+" fails")+"</button></p>"}
+ P.innerHTML=h;
+}
+
+function tests(){
+ T.forEach(t=>{const r=document.getElementById("row-"+t.id);r.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.v===ts[t.id]?"true":"false"));r.querySelectorAll(".closes .chip").forEach(b=>{b.className="chip s-"+own(b.dataset.id)})});
+ document.querySelectorAll("#presets .btn").forEach(b=>b.classList.toggle("on",b.dataset.p===preset));
+}
+
+function route(){
+ const need=new Set();CL.forEach(c=>S.st[c].open.forEach(a=>need.add(a)));
+ const pick=new Set();need.forEach(a=>{const t=T.find(t=>t.x.includes(a)&&ts[t.id]!==2&&ts[t.id]!==3);if(t)pick.add(t.id)});
+ const ids=T.filter(t=>pick.has(t.id));
+ const conv=N.filter(n=>n.k==="convention"&&!S.fail.has(n.id)).map(n=>n.id),judg=N.filter(n=>n.k==="judgement"&&!S.fail.has(n.id)).map(n=>n.id);
+ const bad=CL.filter(c=>S.st[c].s==="bad").length;
+ let h=ids.length?"Cheapest route to a clean compile: "+ids.map(t=>'<button type="button" class="chip" data-row="'+t.id+'"><b>'+t.id+"</b> "+esc(t.cost.toLowerCase())+"</button>").join(" ")+(pick.has("T5b")?" (T6 if DECam comes up empty).":"."):"Nothing left to test under the claims.";
+ h+=" After that the graph still rests on "+cnt(conv.length,"convention","conventions")+(conv.length?" ("+conv.join(", ")+")":"")+" and "+cnt(judg.length,"judgement call","judgement calls")+(judg.length?" ("+judg.join(", ")+")":"")+". No test settles those; the conventions play the part that Lean’s three standard axioms play for Mathlib.";
+ if(bad)h+=" "+bad+(bad===1?" claim has fallen; no test brings it back.":" claims have fallen; no test brings them back.");
+ document.getElementById("route").innerHTML=h;
+}
+
+function place(){
+ if(WIDE.matches){if(P.parentNode.id!=="side")document.getElementById("side").appendChild(P)}
+ else{const l=document.getElementById("n-"+sel).closest(".layer");if(l.nextElementSibling!==P)l.after(P)}
+}
+
+function draw(){
+ const s=document.getElementById("edges"),g=G.getBoundingClientRect(),W=G.offsetWidth,H=G.offsetHeight,wide=WIDE.matches;
+ s.setAttribute("width",W);s.setAttribute("height",H);s.setAttribute("viewBox","0 0 "+W+" "+H);
+ const R={};
+ N.forEach(n=>{const r=document.getElementById("n-"+n.id).getBoundingClientRect();R[n.id]={l:r.left-g.left,r:r.right-g.left,t:r.top-g.top,b:r.bottom-g.top,cx:(r.left+r.right)/2-g.left,cy:(r.top+r.bottom)/2-g.top}});
+ const up=new Set([...ANC[sel],sel]),dn=new Set([...DESC[sel],sel]);
+ let base="",hi="";
+ N.forEach(n=>n.d.forEach(p=>{
+  const a=R[p],b=R[n.id];let d;
+  if(wide){
+   if(Math.abs(a.l-b.l)<4){d="M"+a.r+" "+a.cy+"C"+(a.r+26)+" "+a.cy+" "+(b.r+26)+" "+b.cy+" "+b.r+" "+b.cy}
+   else{const k=Math.max(24,(b.l-a.r)/2);d="M"+a.r+" "+a.cy+"C"+(a.r+k)+" "+a.cy+" "+(b.l-k)+" "+b.cy+" "+b.l+" "+b.cy}
+  }else{
+   if(b.t>a.b-2){const k=Math.max(20,(b.t-a.b)/2);d="M"+a.cx+" "+a.b+"C"+a.cx+" "+(a.b+k)+" "+b.cx+" "+(b.t-k)+" "+b.cx+" "+b.t}
+   else{d="M"+a.cx+" "+a.b+"C"+a.cx+" "+(a.b+30)+" "+b.cx+" "+(b.b+30)+" "+b.cx+" "+b.b}
+  }
+  const c=up.has(p)&&up.has(n.id)?"e up":dn.has(p)&&dn.has(n.id)?"e dn":"e";
+  const el='<path class="'+c+'" d="'+d+'"/>';
+  if(c==="e")base+=el;else hi+=el;
+ }));
+ s.innerHTML=base+hi;
+}
+
+function render(){
+ S=calc();
+ const up=new Set([...ANC[sel],sel]),dn=new Set([...DESC[sel],sel]);
+ N.forEach(n=>{
+  const e=document.getElementById("n-"+n.id);
+  e.className="card s-"+S.st[n.id].s+(n.k?" k-"+n.k:"")+(n.id===sel?" sel":"")+(up.has(n.id)||dn.has(n.id)?" on":"");
+  e.setAttribute("aria-pressed",n.id===sel?"true":"false");
+  e.querySelector(".id i").textContent=tag(n.id);
+ });
+ G.classList.add("has");
+ meter();panel();tests();route();place();draw();
+}
+
+function reveal(){
+ if(WIDE.matches){document.getElementById("n-"+sel).scrollIntoView({behavior:BH(),block:"nearest"});return}
+ const r=P.getBoundingClientRect();
+ if(r.top<0||r.top>innerHeight*.55)P.scrollIntoView({behavior:BH(),block:"start"});
+}
+
+function apply(p){const r=PR.find(x=>x[0]===p);T.forEach(t=>{ts[t.id]=r[2][t.id]??(t.done||0)});manual=new Set(r[3]);sel=r[4];preset=p;render()}
+
+document.addEventListener("click",e=>{
+ const b=e.target.closest("#sup,[data-v],[data-p],[data-row],[data-go],[data-id]");
+ if(!b)return;
+ if(b.id==="sup"){if(manual.has(sel))manual.delete(sel);else manual.add(sel);preset="";render();return}
+ if(b.dataset.v!==undefined){ts[b.closest(".trow").dataset.t]=+b.dataset.v;preset="";render();return}
+ if(b.dataset.p){apply(b.dataset.p);return}
+ if(b.dataset.row){document.getElementById("row-"+b.dataset.row).scrollIntoView({behavior:BH(),block:"center"});return}
+ const id=b.dataset.go||b.dataset.id;
+ if(id&&M[id]){const inGraph=!!b.closest("#graph")&&b.classList.contains("card");sel=id;render();if(!(inGraph&&WIDE.matches))reveal()}
+});
+WIDE.addEventListener("change",render);
+const ro=new ResizeObserver(()=>draw());
+ro.observe(G);
+if(document.fonts)document.fonts.ready.then(draw);
+render();
+}
+</script>
+</body>
+</html>

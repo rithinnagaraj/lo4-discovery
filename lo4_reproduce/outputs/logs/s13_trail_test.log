@@ -1,0 +1,10 @@
+empirical PSF from 13 stars (rms width 0.96")
+LO4 predicted: trail 2.46" at sky PA 49.4 deg = pixel angle 131 (grid 130); perpendicular 40
+candidate: chi2(point) - chi2(LO4 trail) = 18.9;  chi2(perpendicular trail) - chi2(LO4 trail) = 40.2;  trailed-model i = 20.65
+free fit: best trail 2.47" at pixel angle 130 (LO4: 2.46" at 131)
+  delta-chi2 by length: 0": 18.9, 0.8": 13.6, 1.6": 4.7, 2.0": 1.3, 2.47": 0.0, 3.0": 2.5, 3.6": 8.9, 4.4": 20.0
+  delta-chi2 by angle (at 2.47"): 100: 10.2, 110: 4.4, 120: 0.8, 130: 0.0, 140: 2.1, 150: 6.7, 160: 13.1
+field sources S/N 7-18: N=62;  fake LO4s at the candidate brightness: N=150
+  pass both thresholds 5/10: fakes 93%, field sources 6/62  (candidate 18.9/40.2)
+  pass both thresholds 10/20: fakes 77%, field sources 3/62  (candidate 18.9/40.2)
+  pass both thresholds 15/30: fakes 49%, field sources 1/62  (candidate 18.9/40.2)

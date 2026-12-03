@@ -1,0 +1,10 @@
+2015-09-02T00:02:36: 30 s, seeing 1.67", motion 2.47"/min at PA 52.9 deg, trail 1.23" (pixel angle 127)
+   i = 20.0: clone positions on working pixels 72/150; recovered 72/72 = 1.00; overall 0.48
+   i = 20.5: clone positions on working pixels 83/150; recovered 83/83 = 1.00; overall 0.55
+   i = 21.0: clone positions on working pixels 89/150; recovered 83/89 = 0.93; overall 0.55
+   i = 21.5: clone positions on working pixels 79/150; recovered 8/79 = 0.10; overall 0.05
+2015-09-03T23:48:12: 60 s, seeing 1.94", motion 2.46"/min at PA 49.4 deg, trail 2.46" (pixel angle 131)
+   i = 20.0: clone positions on working pixels 150/150; recovered 127/150 = 0.85; overall 0.85
+   i = 20.5: clone positions on working pixels 150/150; recovered 138/150 = 0.92; overall 0.92
+   i = 21.0: clone positions on working pixels 150/150; recovered 127/150 = 0.85; overall 0.85
+   i = 21.5: clone positions on working pixels 150/150; recovered 16/150 = 0.11; overall 0.11

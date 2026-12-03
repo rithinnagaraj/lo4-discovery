@@ -1,0 +1,6 @@
+frame 2015-09-03T23:48:12: sky noise (1 sigma) 19.8 ADU, MAGZERO 29.423
+  along  +16.4" (+0.34 sigma)  across -1.14"  i=19.51  S/N  37.1  elongation 1.06  orientation  -67  RA 205.267482 Dec -9.673830
+  along  -54.4" (-1.12 sigma)  across -0.37"  i=21.33  S/N  11.4  elongation 1.49  orientation  -49  RA 205.274019 Dec -9.692412
+expected unrelated sources (i 19-21.7) within +-0.4" of the line over its full extent: 0.19
+expected unrelated sources (i 19-21.7) within +-1.0" of the line over its full extent: 0.47
+expected unrelated sources (i 19-21.7) within +-2.0" of the line over its full extent: 0.93

@@ -1,0 +1,2 @@
+name,date_obs,band,exptime,status,pred_ra,pred_dec,ccd,nominal_on_ccd,file
+2015-09-04T000050_i_60s,2015-09-04T00:00:50,i,60,ok,205.275423,-9.672678,N24,False,decam_cutouts/2015-09-04T000050_i_60s_N24.fits.fz

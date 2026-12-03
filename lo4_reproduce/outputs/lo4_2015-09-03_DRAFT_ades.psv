@@ -1,0 +1,18 @@
+# version=2017
+# observatory
+! mpcCode W84
+# submitter
+! name [YOUR NAME]
+# measurers
+! name [YOUR NAME]
+# telescope
+! design reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line DRAFT - NOT YET SUBMITTED. Single archival position from NOIRLab Astro Data Archive frame
+! line c4d_150903_234938_ooi_i_v1 (proposal 2015B-0314, CCD N20). Position from a trailed-PSF fit on the
+! line archive WCS; it agrees with Legacy Survey DR10 to ~0.15" for 3 nearby sources. Before submission:
+! line re-reduce against Gaia DR3 and set astCat; discuss with the MPC SARC (single archival positions are reviewed).
+permID|provID   |trkSub|mode|stn |obsTime                 |ra          |dec         |rmsRA|rmsDec|astCat|mag  |rmsMag|band|notes|remarks
+      |2026 LO4 |      |CCD |W84 |2015-09-03T23:48:12.69Z| 205.2740278|  -9.6924324| 0.25|  0.25|[SET] |20.65|  0.15|i   |s    |precovery candidate; single frame

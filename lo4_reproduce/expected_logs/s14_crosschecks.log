@@ -1,0 +1,8 @@
+candidate: nearest DR10 source objid 5930 (REX) at 0.93", i = 23.67
+round 19.5-mag source (control): nearest DR10 source objid 5707 (PSF) at 0.17", i = 19.60
+WCS vs DR10: 3 matched sources, median offset RA +0.15" Dec +0.06", scatter 0.05"/0.04"
+candidate position (archive WCS, adopted): RA 205.274028 Dec -9.692432  (+-0.25" per axis)
+  same, shifted by the DR10 offset of 3 sources (for comparison only): RA 205.273985 Dec -9.692450
+2015-09-02T00:02:36: if LO4, at RA 203.700332 Dec -10.912641; nearest working pixel 7" away
+2015-09-04T00:00:50: if LO4, at RA 205.280671 Dec -9.686799; nearest working pixel 210" away
+mid-exposure 2015-09-03T23:48:12.696 UTC; wrote outputs/lo4_2015-09-03_DRAFT_ades.psv

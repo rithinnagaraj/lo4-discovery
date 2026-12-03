@@ -1,0 +1,12 @@
+(a) element shifts if the candidate is LO4 (in JPL sigmas): [ 1.19 -1.19 -0.18 -0.52  1.27 -0.34]
+   2026-12-15: 3-sigma   3.4" now ->  0.9" with the 2015 point
+   2027-02-01: 3-sigma   2.9" now ->  0.8" with the 2015 point
+   2027-03-15: 3-sigma   3.5" now ->  1.1" with the 2015 point
+   2027-04-30: 3-sigma   4.4" now ->  1.4" with the 2015 point
+   2027-08-01: 3-sigma   8.1" now ->  2.6" with the 2015 point
+   2028-03-01: 3-sigma  11.9" now ->  4.1" with the 2015 point
+(b) 2015-09-03 along-track 1-sigma now 48.6"
+   after 2 nights in Jan 2027    : 13.1" (0.3" astrometry), 8.4" (0.15")
+   after 4 nights to Mar 2027    : 11.0" (0.3" astrometry), 7.5" (0.15")
+   after 7 nights to end Apr 2027: 9.5" (0.3" astrometry), 6.6" (0.15")
+   candidate sits -54.4" along; chance an unrelated object passes a +-20" window by luck: 0.18
